@@ -1,0 +1,491 @@
+{
+  "updated": "2026-12-01T11:15:00+09:00",
+  "updatedLabel": "12.01 11:15",
+  "owner": "오예림",
+  "assistant": "지원",
+  "anniversary": {
+    "start": "2026-03-18",
+    "label": "지원 ♥ 예림",
+    "milestones": [
+      {
+        "label": "300일",
+        "date": "2027-01-11"
+      },
+      {
+        "label": "1주년",
+        "date": "2027-03-18"
+      }
+    ]
+  },
+  "trip": {
+    "name": "나고야·게로",
+    "start": "2026-12-08",
+    "end": "2026-12-11",
+    "url": "https://ohyaelim.github.io/movie_app_oyl/nagoya/",
+    "facts": [
+      {
+        "k": "12.08 (화)",
+        "v": "인천 T1 09:10 → 센트레아 10:55 · 히다 13호 14:48"
+      },
+      {
+        "k": "12.09 (수)",
+        "v": "게로 11:00 체크아웃 · 히다 8호 12:22 → 나고야 14:04"
+      },
+      {
+        "k": "12.11 (금)",
+        "v": "여행 마지막 날"
+      }
+    ]
+  },
+  "jobScan": {
+    "scannedAt": "2026-12-01 09:50",
+    "newCount": 12,
+    "urgentCount": 4,
+    "jobs": [
+      {
+        "company": "토스인컴",
+        "title": "DevOps Engineer",
+        "group": "fintech",
+        "terms": [
+          "K8s 네트워크",
+          "CI/CD",
+          "연차 표기 없음"
+        ],
+        "due": "오늘 09:10 게시",
+        "note": "EKS·CoreDNS 경력과 정면으로 맞는 자리 · 초기 멤버",
+        "star": true,
+        "link": "https://www.linkedin.com/jobs/view/4496242295"
+      },
+      {
+        "company": "카카오뱅크",
+        "title": "네트워크 아키텍트",
+        "group": "fintech",
+        "terms": [
+          "5년+",
+          "판교"
+        ],
+        "due": "~12/11",
+        "note": "쿠버네티스 지원과 별개 공고 · 중복 제한 없음",
+        "link": "https://www.wanted.co.kr/wd/400723"
+      },
+      {
+        "company": "한화비전",
+        "title": "Security Engineer",
+        "group": "enterprise",
+        "terms": [
+          "5~10년",
+          "성남"
+        ],
+        "due": "~12/28",
+        "link": "https://career.rememberapp.co.kr/job/posting/357858"
+      },
+      {
+        "company": "인포그랩",
+        "title": "DevOps 엔지니어 (FDE)",
+        "group": "vendor",
+        "terms": [
+          "3년+",
+          "분당"
+        ],
+        "due": "~12/27",
+        "note": "GitLab 파트너사 · SA 경력과 결이 같음",
+        "link": "https://www.wanted.co.kr/wd/400682"
+      },
+      {
+        "company": "SK inc.",
+        "title": "보안 위협분석·침해사고 대응 (CERT)",
+        "group": "enterprise",
+        "terms": [
+          "5년+",
+          "성남 정자"
+        ],
+        "due": "~2027-01-28",
+        "link": "https://www.wanted.co.kr/wd/400837"
+      },
+      {
+        "company": "CoreWeave",
+        "title": "Senior AI Solutions Engineer, APAC",
+        "group": "vendor",
+        "terms": [
+          "서울",
+          "GPU·AI 인프라"
+        ],
+        "due": "9시간 전 게시",
+        "note": "벤더 SA 트랙 · EKS·FinOps를 AI 인프라로 번역",
+        "link": "https://www.linkedin.com/jobs/view/4463777242"
+      },
+      {
+        "company": "CrowdStrike",
+        "title": "Sr. Technical Account Manager",
+        "group": "vendor",
+        "terms": [
+          "재택",
+          "보안 TAM"
+        ],
+        "due": "12시간 전 게시",
+        "link": "https://www.linkedin.com/jobs/view/4494541080"
+      },
+      {
+        "company": "Anthropic",
+        "title": "Applied AI Architect",
+        "group": "vendor",
+        "terms": [
+          "서울",
+          "AI 벤더 SA"
+        ],
+        "due": "11/30 게시",
+        "link": "https://www.linkedin.com/jobs/view/4487684659"
+      },
+      {
+        "company": "크래프톤",
+        "title": "DevSecOps · 공급망 보안 엔지니어",
+        "group": "enterprise",
+        "terms": [
+          "5~8년",
+          "서울"
+        ],
+        "due": "13시간 전 게시",
+        "link": "https://www.linkedin.com/jobs/view/4488826063"
+      },
+      {
+        "company": "CJ ENM",
+        "title": "Security Engineer (취약점 진단·AI 보안)",
+        "group": "enterprise",
+        "terms": [
+          "5년+",
+          "상암"
+        ],
+        "due": "상시",
+        "link": "https://www.wanted.co.kr/wd/400934"
+      },
+      {
+        "company": "셀렉트스타",
+        "title": "Security Research Engineer (AI Security)",
+        "group": "enterprise",
+        "terms": [
+          "5~12년",
+          "강남"
+        ],
+        "due": "상시",
+        "link": "https://career.rememberapp.co.kr/job/posting/357916"
+      },
+      {
+        "company": "오케이포스",
+        "title": "인프라운영팀 사내 보안·IT 기획",
+        "group": "enterprise",
+        "terms": [
+          "3~8년",
+          "강남"
+        ],
+        "due": "~12/13",
+        "link": "https://www.wanted.co.kr/wd/400840"
+      }
+    ],
+    "urgent": [
+      {
+        "company": "GS리테일",
+        "title": "보안전략운영팀 보안성 검토",
+        "terms": [
+          "7~15년"
+        ],
+        "due": "오늘 마감",
+        "dueDate": "2026-12-01",
+        "link": "https://career.rememberapp.co.kr/job/posting/355369"
+      },
+      {
+        "company": "프로써치코리아",
+        "title": "Applied AI Technical Engineer (Infra/Cloud)",
+        "terms": [
+          "5~15년",
+          "연봉 1억~"
+        ],
+        "due": "오늘 마감",
+        "dueDate": "2026-12-01",
+        "link": "https://career.rememberapp.co.kr/job/posting/351120"
+      },
+      {
+        "company": "지마켓",
+        "title": "Technical Program Manager",
+        "terms": [
+          "5~7년"
+        ],
+        "due": "D-1",
+        "dueDate": "2026-12-02",
+        "link": "https://career.rememberapp.co.kr/job/posting/355072"
+      },
+      {
+        "company": "롯데바이오로직스",
+        "title": "정보보호 · 개인정보보호담당",
+        "terms": [
+          "바이오 제조"
+        ],
+        "due": "12/03",
+        "dueDate": "2026-12-03",
+        "link": "https://www.wanted.co.kr/wd/400103"
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": "e01",
+      "date": "2026-12-02",
+      "title": "카카오뱅크 서류 발표",
+      "note": "쿠버네티스 엔지니어 · 12/02 이내 발표 예정",
+      "tag": "지원"
+    },
+    {
+      "id": "e02",
+      "date": "2026-12-06",
+      "title": "비댁스 Security Engineer 마감",
+      "note": "클라우드·인프라 · 2~7년",
+      "tag": "마감"
+    },
+    {
+      "id": "e03",
+      "date": "2026-12-06",
+      "title": "JR 히다 무료취소 마감",
+      "note": "티켓 수령 전 e5489 변경·취소 (2인 수수료 2,240엔)",
+      "tag": "여행"
+    },
+    {
+      "id": "e04",
+      "date": "2026-12-08",
+      "title": "나고야 출발",
+      "note": "인천 T1 09:10 7C1201 → 10:55 센트레아 · 히다 13호 14:48",
+      "tag": "여행"
+    },
+    {
+      "id": "e05",
+      "date": "2026-12-09",
+      "title": "게로 체크아웃 → 나고야",
+      "note": "11:00 카와카미야 카수이테이 · 히다 8호 12:22 → 14:04",
+      "tag": "여행"
+    },
+    {
+      "id": "e06",
+      "date": "2026-12-10",
+      "title": "준아이앤씨 마감",
+      "note": "K8s & Cloud-Native PaaS 컨설팅 리드 · 5년+ · 송파",
+      "tag": "마감"
+    },
+    {
+      "id": "e07",
+      "date": "2026-12-11",
+      "title": "담양 고향사랑 네이버페이 2만P",
+      "note": "15:00 이후 순차 지급",
+      "tag": "혜택"
+    },
+    {
+      "id": "e08",
+      "date": "2026-12-11",
+      "title": "카카오뱅크 네트워크 아키텍트 마감",
+      "note": "5년+ · 판교",
+      "tag": "마감"
+    },
+    {
+      "id": "e09",
+      "date": "2026-12-11",
+      "title": "여행 마지막 날",
+      "note": "나고야·게로 3박 4일",
+      "tag": "여행"
+    },
+    {
+      "id": "e10",
+      "date": "2026-12-22",
+      "title": "케테 볼파르트 크리스마스 마켓 마지막 날",
+      "note": "미드랜드 스퀘어 B1 · 11:00~20:00",
+      "tag": "여행"
+    },
+    {
+      "id": "e11",
+      "date": "2026-12-31",
+      "title": "고향사랑기부 2차 마감",
+      "note": "10만 원 · 네이버페이 2만P 조건 · 실부담 6,000원",
+      "tag": "혜택"
+    },
+    {
+      "id": "e12",
+      "date": "2026-12-31",
+      "title": "연말정산 준비 마감",
+      "note": "기부·카드·의료비 증빙 모으기",
+      "tag": "혜택"
+    },
+    {
+      "id": "e13",
+      "date": "2027-01-11",
+      "title": "사귄 지 300일",
+      "note": "지원 ♥ 예림 · 2026.03.18 시작",
+      "tag": "기념일"
+    },
+    {
+      "id": "e14",
+      "date": "2027-03-18",
+      "title": "1주년",
+      "note": "지원 ♥ 예림",
+      "tag": "기념일"
+    }
+  ],
+  "news": [
+    {
+      "tag": "날씨",
+      "icon": "🌤️",
+      "title": "잠실 낮 12°·미세먼지 '나쁨'",
+      "body": "송파구 PM10 89·PM2.5 51로 둘 다 '나쁨'이에요. 외출할 땐 마스크 챙기고, 오후에 걸어 다닐 일은 줄이는 게 좋아요. 이번 주는 12/5~7 비 소식이 있고 출발일 12/8도 이슬비 61%라 우산을 미리 챙겨 두면 좋겠어요.",
+      "foot": "AirKorea 송파구 관측 10:00 · 최고 12° / 최저 4°"
+    },
+    {
+      "tag": "이직",
+      "icon": "📈",
+      "title": "전통 금융권은 조용, 핀테크·테크는 활발",
+      "body": "한화생명·삼성생명·삼성화재 등 금융·보험권 신규 IT 공고는 오늘 세 플랫폼 모두 0건이에요. 대신 토스인컴 DevOps가 오늘 09:10에 새로 올라왔고 카카오뱅크 네트워크 아키텍트(5년+, 판교)도 신규예요. 리멤버 갱신량이 574건으로 급증해 그동안 놓쳤던 타깃 23건이 한꺼번에 잡혔어요.",
+      "foot": "12/01 09:50 스캔 · 리멤버 574 / 원티드 212 / 링크드인 30"
+    },
+    {
+      "tag": "여행",
+      "icon": "🎄",
+      "title": "히다 예약 그대로 · 크리스마스 마켓 4곳",
+      "body": "특급 히다 2인 왕복은 유지하기로 했고, 취소·변경은 12/6까지예요. 나고야는 지금 크리스마스 마켓 4곳(히사야오도리 공원, 케테 볼파르트 ~12/22, 노리타케의 숲 ~12/25, JR 게이트 타워 트리)이 열려 있어 일정에 넣기 좋아요.",
+      "foot": "나고야 앱 Day 2·3 카드에 반영됨"
+    },
+    {
+      "tag": "마감",
+      "icon": "⏰",
+      "title": "오늘 마감 2건, 내일 지마켓",
+      "body": "GS리테일 보안성 검토(7~15년)와 프로써치 Applied AI(5~15년·연봉 1억~)가 오늘 마감이에요. 지마켓 TPM(5~7년)은 내일까지 접수 중이에요.",
+      "foot": "12/01 09:58 원문 확인"
+    }
+  ],
+  "benefits": [
+    {
+      "icon": "🎁",
+      "title": "담양 고향사랑 1차",
+      "value": "2만P",
+      "state": "12/11 지급",
+      "detail": "네이버페이 2만 원 · 12/11 15:00 이후 순차 지급 · 답례품은 입금확인 완료"
+    },
+    {
+      "icon": "🏛️",
+      "title": "고향사랑기부 2차",
+      "value": "6,000원",
+      "state": "12/31까지",
+      "detail": "10만 원 기부 → 세액공제 44,000원 + 답례품 3만 원 + 네이버페이 2만 원 = 실부담 6,000원. 답례품은 전남광주 남구 오브제 vs 청양 아로마케어"
+    },
+    {
+      "icon": "🇯🇵",
+      "title": "네이버페이 일본 QR 스탬프",
+      "value": "최대 10만P",
+      "state": "12월",
+      "detail": "결제 누적 20만 → 1만P … 120만 → 10만P"
+    },
+    {
+      "icon": "💳",
+      "title": "해외 결제 10% 페이백",
+      "value": "최대 1만P",
+      "state": "12월",
+      "detail": "네이버페이 + 유니온페이 QR 10% 랜덤 즉시할인"
+    },
+    {
+      "icon": "📱",
+      "title": "카카오페이 일본 첫 결제",
+      "value": "50% 할인",
+      "state": "1회",
+      "detail": "최대 1만 원 · 2,400엔 이상 결제 · 카카오페이머니 결제만"
+    },
+    {
+      "icon": "🍽️",
+      "title": "체험단",
+      "value": "250건 종료",
+      "state": "휴식 중",
+      "detail": "레뷰 101 · 카카오 선물하기 149 · 선정 0 · 남은 위시 15건. 새로 모을지는 예림 님이 정하면 돼요"
+    }
+  ],
+  "career": {
+    "profile": {
+      "name": "오예림",
+      "role": "신세계I&C 퍼블릭클라우드팀 · Solutions Architect",
+      "years": "5년 차 (2022.02 ~)",
+      "school": "숙명여대 컴퓨터과학전공",
+      "certs": [
+        "AWS Security – Specialty",
+        "AWS DevOps Engineer – Professional",
+        "AWS SAP on AWS – Specialty"
+      ],
+      "note": "만료 자격(SQLD · 2023.10.01)은 모든 지원 서류에서 제외 완료"
+    },
+    "platforms": [
+      {
+        "name": "리멤버",
+        "state": "ok",
+        "status": "완료",
+        "detail": "경력·스킬 15개·유효 자격 3종 저장"
+      },
+      {
+        "name": "링크드인",
+        "state": "warn",
+        "status": "완료",
+        "detail": "이메일 배너 확인 필요"
+      },
+      {
+        "name": "원티드",
+        "state": "ok",
+        "status": "완료",
+        "detail": "기본 이력서 100% · 신세계 열람 제외"
+      },
+      {
+        "name": "잡코리아·사람인",
+        "state": "todo",
+        "status": "대기",
+        "detail": "로그인·프로필 작업 전"
+      }
+    ],
+    "applications": [
+      {
+        "company": "카카오뱅크",
+        "role": "쿠버네티스 엔지니어",
+        "state": "제출 완료",
+        "date": "2026-11-25",
+        "note": "서류 발표 12/02 이내",
+        "due": "2026-12-02"
+      },
+      {
+        "company": "토스",
+        "role": "클라우드 보안 엔지니어",
+        "state": "제출 완료",
+        "date": "2026-11-15",
+        "note": "8p PDF + 수정 포트폴리오 추가 제출"
+      }
+    ],
+    "docs": [
+      {
+        "name": "카뱅 맞춤 최종본",
+        "meta": "경력기술서 7p · 포트폴리오 4장",
+        "tag": "PDF"
+      },
+      {
+        "name": "토스 클라우드 보안",
+        "meta": "경력기술서 8p · 아키텍처 포트폴리오",
+        "tag": "PDF"
+      },
+      {
+        "name": "Datadog 영문 레주메",
+        "meta": "1p · Commercial SE",
+        "tag": "MD"
+      },
+      {
+        "name": "AWS Korea TAM",
+        "meta": "경력기술서 (제안 작성본)",
+        "tag": "MD"
+      },
+      {
+        "name": "현대오토에버 자소서",
+        "meta": "클라우드 보안",
+        "tag": "MD"
+      },
+      {
+        "name": "DevOps / SRE 범용본",
+        "meta": "기본 경력기술서 · 기본 포트폴리오",
+        "tag": "PDF"
+      }
+    ]
+  }
+}
