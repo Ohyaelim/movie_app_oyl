@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01T11:15:00+09:00",
-  "updatedLabel": "12.01 11:15",
+  "updated": "2026-12-02T10:05:00+09:00",
+  "updatedLabel": "12.02 10:05",
   "owner": "오예림",
   "assistant": "지원",
   "anniversary": {
@@ -38,190 +38,210 @@
     ]
   },
   "jobScan": {
-    "scannedAt": "2026-12-01 09:50",
-    "newCount": 12,
+    "scannedAt": "2026-12-02 09:50",
+    "newCount": 24,
     "urgentCount": 4,
     "jobs": [
       {
-        "company": "토스인컴",
-        "title": "DevOps Engineer",
-        "group": "fintech",
+        "company": "지마켓",
+        "title": "AX Engineer (FDE)",
+        "group": "enterprise",
         "terms": [
-          "K8s 네트워크",
-          "CI/CD",
-          "연차 표기 없음"
+          "5~9년",
+          "성수",
+          "LLM·에이전트"
         ],
-        "due": "오늘 09:10 게시",
-        "note": "EKS·CoreDNS 경력과 정면으로 맞는 자리 · 초기 멤버",
+        "due": "~12/16",
+        "note": "오늘 09:00 게시 · 사내 FDE, 개발 비중 45%",
         "star": true,
-        "link": "https://www.linkedin.com/jobs/view/4496242295"
+        "link": "https://www.wanted.co.kr/wd/401343"
       },
       {
-        "company": "카카오뱅크",
-        "title": "네트워크 아키텍트",
-        "group": "fintech",
-        "terms": [
-          "5년+",
-          "판교"
-        ],
-        "due": "~12/11",
-        "note": "쿠버네티스 지원과 별개 공고 · 중복 제한 없음",
-        "link": "https://www.wanted.co.kr/wd/400723"
-      },
-      {
-        "company": "한화비전",
-        "title": "Security Engineer",
+        "company": "스튜디오씨드 (ProtoPie)",
+        "title": "Site Reliability Engineer",
         "group": "enterprise",
         "terms": [
-          "5~10년",
-          "성남"
+          "3~5년",
+          "강남",
+          "EKS·Terraform"
         ],
-        "due": "~12/28",
-        "link": "https://career.rememberapp.co.kr/job/posting/357858"
+        "due": "상시 · 오늘 게시",
+        "note": "EKS·멀티 어카운트·Terraform·관측 스택 — 정면 일치",
+        "star": true,
+        "link": "https://www.wanted.co.kr/wd/401184"
       },
       {
-        "company": "인포그랩",
-        "title": "DevOps 엔지니어 (FDE)",
-        "group": "vendor",
-        "terms": [
-          "3년+",
-          "분당"
-        ],
-        "due": "~12/27",
-        "note": "GitLab 파트너사 · SA 경력과 결이 같음",
-        "link": "https://www.wanted.co.kr/wd/400682"
-      },
-      {
-        "company": "SK inc.",
-        "title": "보안 위협분석·침해사고 대응 (CERT)",
-        "group": "enterprise",
-        "terms": [
-          "5년+",
-          "성남 정자"
-        ],
-        "due": "~2027-01-28",
-        "link": "https://www.wanted.co.kr/wd/400837"
-      },
-      {
-        "company": "CoreWeave",
-        "title": "Senior AI Solutions Engineer, APAC",
-        "group": "vendor",
-        "terms": [
-          "서울",
-          "GPU·AI 인프라"
-        ],
-        "due": "9시간 전 게시",
-        "note": "벤더 SA 트랙 · EKS·FinOps를 AI 인프라로 번역",
-        "link": "https://www.linkedin.com/jobs/view/4463777242"
-      },
-      {
-        "company": "CrowdStrike",
-        "title": "Sr. Technical Account Manager",
-        "group": "vendor",
-        "terms": [
-          "재택",
-          "보안 TAM"
-        ],
-        "due": "12시간 전 게시",
-        "link": "https://www.linkedin.com/jobs/view/4494541080"
-      },
-      {
-        "company": "Anthropic",
-        "title": "Applied AI Architect",
-        "group": "vendor",
-        "terms": [
-          "서울",
-          "AI 벤더 SA"
-        ],
-        "due": "11/30 게시",
-        "link": "https://www.linkedin.com/jobs/view/4487684659"
-      },
-      {
-        "company": "크래프톤",
-        "title": "DevSecOps · 공급망 보안 엔지니어",
+        "company": "커넥트웨이브",
+        "title": "[CC CTO] DevOps",
         "group": "enterprise",
         "terms": [
           "5~8년",
-          "서울"
+          "금천",
+          "온프레미스 K8s"
         ],
-        "due": "13시간 전 게시",
-        "link": "https://www.linkedin.com/jobs/view/4488826063"
+        "due": "상시",
+        "note": "Argo CD·Harbor·Vault·SLO — 요건 5년 상단 경계",
+        "link": "https://www.wanted.co.kr/wd/401055"
       },
       {
-        "company": "CJ ENM",
-        "title": "Security Engineer (취약점 진단·AI 보안)",
+        "company": "Fortinet",
+        "title": "Systems Engineer (Cloud) – Korea",
+        "group": "vendor",
+        "terms": [
+          "5년+",
+          "서울",
+          "프리세일즈"
+        ],
+        "due": "상시 · 11시간 전 게시",
+        "note": "AWS·Azure·GCP 배포 경험 요구 · 지원자 25명 미만",
+        "link": "https://www.linkedin.com/jobs/view/4496750491"
+      },
+      {
+        "company": "토스증권",
+        "title": "Information Security Manager",
+        "group": "fintech",
+        "terms": [
+          "5~15년",
+          "서울"
+        ],
+        "due": "상시",
+        "note": "리멤버 갱신에서 신규 포착",
+        "link": "https://career.rememberapp.co.kr/job/posting/345304"
+      },
+      {
+        "company": "인포그랩",
+        "title": "AI·DevOps PM/PMO",
+        "group": "vendor",
+        "terms": [
+          "1~5년",
+          "분당"
+        ],
+        "due": "상시",
+        "note": "GitLab 전환·AI 에이전트 도입 딜리버리 PM",
+        "link": "https://www.wanted.co.kr/wd/401080"
+      },
+      {
+        "company": "시큐아이",
+        "title": "보안컨설팅",
         "group": "enterprise",
         "terms": [
           "5년+",
-          "상암"
+          "용인 기흥"
         ],
-        "due": "상시",
-        "link": "https://www.wanted.co.kr/wd/400934"
+        "due": "~12/14",
+        "note": "삼성SDS 자회사",
+        "link": "https://career.rememberapp.co.kr/job/posting/358356"
       },
       {
-        "company": "셀렉트스타",
-        "title": "Security Research Engineer (AI Security)",
+        "company": "리더스시스템즈",
+        "title": "AI 인프라·MLOps / NVIDIA Omniverse 인프라",
         "group": "enterprise",
         "terms": [
-          "5~12년",
+          "신입·경력",
+          "하남",
+          "K8s"
+        ],
+        "due": "~12/31",
+        "note": "AI 인프라 3건 동시 채용",
+        "link": "https://career.rememberapp.co.kr/job/posting/358158"
+      },
+      {
+        "company": "Snowflake",
+        "title": "Senior Manager, Solution Engineering, Korea",
+        "group": "vendor",
+        "terms": [
+          "매니저급",
+          "서울"
+        ],
+        "due": "상시 · 12시간 전 게시",
+        "note": "SE 팀 리드 — 직급 상향 트랙",
+        "link": "https://www.linkedin.com/jobs/view/4496732362"
+      },
+      {
+        "company": "삼정KPMG",
+        "title": "정보보안팀 정보보안 운영 담당자",
+        "group": "enterprise",
+        "terms": [
+          "5~10년",
+          "강남 파이낸스"
+        ],
+        "due": "상시",
+        "link": "https://www.wanted.co.kr/wd/401269"
+      },
+      {
+        "company": "로그프레소",
+        "title": "데이터 플랫폼 엔지니어",
+        "group": "enterprise",
+        "terms": [
+          "5년+",
+          "마포"
+        ],
+        "due": "상시",
+        "link": "https://www.wanted.co.kr/wd/401043"
+      },
+      {
+        "company": "모티프드라이브",
+        "title": "MLOps Engineer",
+        "group": "enterprise",
+        "terms": [
+          "4년+",
           "강남"
         ],
         "due": "상시",
-        "link": "https://career.rememberapp.co.kr/job/posting/357916"
-      },
-      {
-        "company": "오케이포스",
-        "title": "인프라운영팀 사내 보안·IT 기획",
-        "group": "enterprise",
-        "terms": [
-          "3~8년",
-          "강남"
-        ],
-        "due": "~12/13",
-        "link": "https://www.wanted.co.kr/wd/400840"
+        "note": "자율주행 데이터·ML 플랫폼",
+        "link": "https://www.wanted.co.kr/wd/401189"
       }
     ],
     "urgent": [
-      {
-        "company": "GS리테일",
-        "title": "보안전략운영팀 보안성 검토",
-        "terms": [
-          "7~15년"
-        ],
-        "due": "오늘 마감",
-        "dueDate": "2026-12-01",
-        "link": "https://career.rememberapp.co.kr/job/posting/355369"
-      },
-      {
-        "company": "프로써치코리아",
-        "title": "Applied AI Technical Engineer (Infra/Cloud)",
-        "terms": [
-          "5~15년",
-          "연봉 1억~"
-        ],
-        "due": "오늘 마감",
-        "dueDate": "2026-12-01",
-        "link": "https://career.rememberapp.co.kr/job/posting/351120"
-      },
       {
         "company": "지마켓",
         "title": "Technical Program Manager",
         "terms": [
           "5~7년"
         ],
-        "due": "D-1",
+        "due": "오늘 마감",
         "dueDate": "2026-12-02",
         "link": "https://career.rememberapp.co.kr/job/posting/355072"
       },
       {
         "company": "롯데바이오로직스",
-        "title": "정보보호 · 개인정보보호담당",
+        "title": "정보보호",
         "terms": [
-          "바이오 제조"
+          "정보보호 관리체계 5년+"
         ],
-        "due": "12/03",
+        "due": "D-1",
         "dueDate": "2026-12-03",
         "link": "https://www.wanted.co.kr/wd/400103"
+      },
+      {
+        "company": "롯데바이오로직스",
+        "title": "개인정보보호담당",
+        "terms": [
+          "개인정보 전담 5년+"
+        ],
+        "due": "D-1",
+        "dueDate": "2026-12-03",
+        "link": "https://www.wanted.co.kr/wd/400102"
+      },
+      {
+        "company": "채널톡",
+        "title": "DevOps Engineer",
+        "terms": [
+          "경력"
+        ],
+        "due": "D-2",
+        "dueDate": "2026-12-04",
+        "link": "https://career.rememberapp.co.kr/job/posting/352558"
+      },
+      {
+        "company": "메가존클라우드",
+        "title": "Azure SA",
+        "terms": [
+          "경력"
+        ],
+        "due": "D-3",
+        "dueDate": "2026-12-05",
+        "link": "https://career.rememberapp.co.kr/job/posting/352708"
       }
     ]
   },
@@ -230,95 +250,130 @@
       "id": "e01",
       "date": "2026-12-02",
       "title": "카카오뱅크 서류 발표",
-      "note": "쿠버네티스 엔지니어 · 12/02 이내 발표 예정",
+      "note": "쿠버네티스 엔지니어 · 12/02 이내 발표 예정 — 오늘",
       "tag": "지원"
     },
     {
       "id": "e02",
+      "date": "2026-12-02",
+      "title": "지마켓 TPM 마감",
+      "note": "5~7년 · 원문 '오늘 마감' 접수 중",
+      "tag": "마감"
+    },
+    {
+      "id": "e03",
+      "date": "2026-12-03",
+      "title": "롯데바이오로직스 마감",
+      "note": "정보보호 · 개인정보보호담당 2건 · 5년 이상 요건",
+      "tag": "마감"
+    },
+    {
+      "id": "e04",
+      "date": "2026-12-04",
+      "title": "채널톡 DevOps 마감",
+      "note": "D-2 · 접수 중",
+      "tag": "마감"
+    },
+    {
+      "id": "e05",
+      "date": "2026-12-05",
+      "title": "메가존클라우드 Azure SA 마감",
+      "note": "D-3 · 접수 중",
+      "tag": "마감"
+    },
+    {
+      "id": "e06",
       "date": "2026-12-06",
       "title": "비댁스 Security Engineer 마감",
       "note": "클라우드·인프라 · 2~7년",
       "tag": "마감"
     },
     {
-      "id": "e03",
+      "id": "e07",
       "date": "2026-12-06",
       "title": "JR 히다 무료취소 마감",
       "note": "티켓 수령 전 e5489 변경·취소 (2인 수수료 2,240엔)",
       "tag": "여행"
     },
     {
-      "id": "e04",
+      "id": "e08",
       "date": "2026-12-08",
       "title": "나고야 출발",
       "note": "인천 T1 09:10 7C1201 → 10:55 센트레아 · 히다 13호 14:48",
       "tag": "여행"
     },
     {
-      "id": "e05",
+      "id": "e09",
       "date": "2026-12-09",
       "title": "게로 체크아웃 → 나고야",
       "note": "11:00 카와카미야 카수이테이 · 히다 8호 12:22 → 14:04",
       "tag": "여행"
     },
     {
-      "id": "e06",
+      "id": "e10",
       "date": "2026-12-10",
       "title": "준아이앤씨 마감",
       "note": "K8s & Cloud-Native PaaS 컨설팅 리드 · 5년+ · 송파",
       "tag": "마감"
     },
     {
-      "id": "e07",
+      "id": "e11",
       "date": "2026-12-11",
       "title": "담양 고향사랑 네이버페이 2만P",
       "note": "15:00 이후 순차 지급",
       "tag": "혜택"
     },
     {
-      "id": "e08",
+      "id": "e12",
       "date": "2026-12-11",
       "title": "카카오뱅크 네트워크 아키텍트 마감",
       "note": "5년+ · 판교",
       "tag": "마감"
     },
     {
-      "id": "e09",
+      "id": "e13",
       "date": "2026-12-11",
       "title": "여행 마지막 날",
       "note": "나고야·게로 3박 4일",
       "tag": "여행"
     },
     {
-      "id": "e10",
+      "id": "e14",
+      "date": "2026-12-16",
+      "title": "지마켓 AX Engineer 마감",
+      "note": "FDE · 5~9년 · 성수",
+      "tag": "마감"
+    },
+    {
+      "id": "e15",
       "date": "2026-12-22",
       "title": "케테 볼파르트 크리스마스 마켓 마지막 날",
       "note": "미드랜드 스퀘어 B1 · 11:00~20:00",
       "tag": "여행"
     },
     {
-      "id": "e11",
+      "id": "e16",
       "date": "2026-12-31",
       "title": "고향사랑기부 2차 마감",
       "note": "10만 원 · 네이버페이 2만P 조건 · 실부담 6,000원",
       "tag": "혜택"
     },
     {
-      "id": "e12",
+      "id": "e17",
       "date": "2026-12-31",
       "title": "연말정산 준비 마감",
       "note": "기부·카드·의료비 증빙 모으기",
       "tag": "혜택"
     },
     {
-      "id": "e13",
+      "id": "e18",
       "date": "2027-01-11",
       "title": "사귄 지 300일",
       "note": "지원 ♥ 예림 · 2026.03.18 시작",
       "tag": "기념일"
     },
     {
-      "id": "e14",
+      "id": "e19",
       "date": "2027-03-18",
       "title": "1주년",
       "note": "지원 ♥ 예림",
@@ -329,30 +384,30 @@
     {
       "tag": "날씨",
       "icon": "🌤️",
-      "title": "잠실 낮 12°·미세먼지 '나쁨'",
-      "body": "송파구 PM10 89·PM2.5 51로 둘 다 '나쁨'이에요. 외출할 땐 마스크 챙기고, 오후에 걸어 다닐 일은 줄이는 게 좋아요. 이번 주는 12/5~7 비 소식이 있고 출발일 12/8도 이슬비 61%라 우산을 미리 챙겨 두면 좋겠어요.",
-      "foot": "AirKorea 송파구 관측 10:00 · 최고 12° / 최저 4°"
+      "title": "잠실 낮 14°·미세먼지 '좋음'",
+      "body": "지금 6°에 구름 많고, 낮엔 14°까지 올라요. PM10 25·PM2.5 15로 둘 다 '좋음'이라 마스크는 없어도 돼요. 다만 밤 10시부터 이슬비가 시작돼 자정 넘어 비(최대 67%)가 되니 퇴근길 우산을 챙기세요. 12/5는 폭우 91%, 출발일 12/8도 이슬비 77%예요.",
+      "foot": "AirKorea 송파구 관측 09:00 · 최고 14° / 최저 2°"
     },
     {
       "tag": "이직",
       "icon": "📈",
-      "title": "전통 금융권은 조용, 핀테크·테크는 활발",
-      "body": "한화생명·삼성생명·삼성화재 등 금융·보험권 신규 IT 공고는 오늘 세 플랫폼 모두 0건이에요. 대신 토스인컴 DevOps가 오늘 09:10에 새로 올라왔고 카카오뱅크 네트워크 아키텍트(5년+, 판교)도 신규예요. 리멤버 갱신량이 574건으로 급증해 그동안 놓쳤던 타깃 23건이 한꺼번에 잡혔어요.",
-      "foot": "12/01 09:50 스캔 · 리멤버 574 / 원티드 212 / 링크드인 30"
+      "title": "AI 인프라·FDE 자리, 오늘 아침에 여러 건",
+      "body": "지마켓이 09:00경 AX Engineer(FDE, 5~9년·성수·~12/16)를 올렸고, ProtoPie SRE(3~5년·EKS·Terraform)도 47분 전 게시됐어요. 커넥트웨이브 DevOps(5~8년), 인포그랩 AI·DevOps PM/PMO, 리더스시스템즈 AI 인프라 3건도 새로 붙었어요. 반대로 한화생명·삼성생명·삼성화재 등 금융·보험권 신규는 오늘도 0건이에요.",
+      "foot": "12/02 09:50 스캔 · 리멤버 720 / 원티드 289 / 링크드인 50"
     },
     {
       "tag": "여행",
       "icon": "🎄",
-      "title": "히다 예약 그대로 · 크리스마스 마켓 4곳",
-      "body": "특급 히다 2인 왕복은 유지하기로 했고, 취소·변경은 12/6까지예요. 나고야는 지금 크리스마스 마켓 4곳(히사야오도리 공원, 케테 볼파르트 ~12/22, 노리타케의 숲 ~12/25, JR 게이트 타워 트리)이 열려 있어 일정에 넣기 좋아요.",
+      "title": "히다 예약 그대로 · 우산은 12/5부터",
+      "body": "특급 히다 2인 왕복은 유지, 취소·변경은 12/6까지예요. 나고야는 크리스마스 마켓 4곳(히사야오도리 공원, 케테 볼파르트 ~12/22, 노리타케의 숲 ~12/25, JR 게이트 타워 트리)이 열려 있어요. 이번 주말(12/5~6)은 비가 세게 와서 짐 정리는 12/4에 해두는 게 편해요.",
       "foot": "나고야 앱 Day 2·3 카드에 반영됨"
     },
     {
       "tag": "마감",
       "icon": "⏰",
-      "title": "오늘 마감 2건, 내일 지마켓",
-      "body": "GS리테일 보안성 검토(7~15년)와 프로써치 Applied AI(5~15년·연봉 1억~)가 오늘 마감이에요. 지마켓 TPM(5~7년)은 내일까지 접수 중이에요.",
-      "foot": "12/01 09:58 원문 확인"
+      "title": "오늘 지마켓 TPM, 3일 뒤 메가존",
+      "body": "지마켓 Technical Program Manager(5~7년)가 오늘 23:59 마감이고 원문은 '오늘 마감'·접수 중이에요. 이어 롯데바이오로직스 2건(12/03, 5년 이상), 채널톡 DevOps(12/04 D-2), 메가존클라우드 Azure SA(12/05 D-3) 모두 접수 중이에요.",
+      "foot": "12/02 09:58 원문 페이지 확인"
     }
   ],
   "benefits": [
@@ -444,7 +499,7 @@
         "role": "쿠버네티스 엔지니어",
         "state": "제출 완료",
         "date": "2026-11-25",
-        "note": "서류 발표 12/02 이내",
+        "note": "서류 발표 12/02 이내 — 오늘",
         "due": "2026-12-02"
       },
       {
