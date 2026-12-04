@@ -38,10 +38,61 @@
   ]
  },
  "jobScan": {
-  "scannedAt": "2026-12-04 09:58",
-  "newCount": 11,
+  "scannedAt": "2026-12-04 10:12",
+  "newCount": 17,
   "urgentCount": 3,
   "jobs": [
+   {
+    "company": "Mistral",
+    "title": "Founding Program Lead – AI Deployment Strategist, South Korea",
+    "group": "vendor",
+    "terms": [
+     "서울",
+     "AI 배포 전략"
+    ],
+    "due": "상시 · 12/04 게시",
+    "note": "★ 오늘 2시간 전 게시 · 지원자 25명 미만 · 한국 초기 멤버",
+    "star": true,
+    "link": "https://www.linkedin.com/jobs/view/4498254696"
+   },
+   {
+    "company": "Cognition",
+    "title": "Forward Deployed Engineer – South Korea",
+    "group": "vendor",
+    "terms": [
+     "서울",
+     "FDE · Devin"
+    ],
+    "due": "상시 · 12/04 게시",
+    "note": "★ 오늘 2시간 전 게시 · 지원자 25명 미만 · AI 에이전트 배포",
+    "star": true,
+    "link": "https://www.linkedin.com/jobs/view/4498251943"
+   },
+   {
+    "company": "ServiceNow",
+    "title": "Advisory Solution Consultant – Cybersecurity & Risk",
+    "group": "vendor",
+    "terms": [
+     "서울",
+     "보안·리스크 SA"
+    ],
+    "due": "상시 · 12/03 게시",
+    "note": "9시간 전 · 지원자 25명 미만 · SA 트랙",
+    "link": "https://www.linkedin.com/jobs/view/4498168716"
+   },
+   {
+    "company": "우아한형제들",
+    "title": "침해사고 대응(SOC)",
+    "group": "enterprise",
+    "terms": [
+     "경력",
+     "서울",
+     "SOC·CTI"
+    ],
+    "due": "상시 · 12/03 게시",
+    "note": "11시간 전 · 지원자 47명 · AI 기반 탐지·자동화",
+    "link": "https://www.linkedin.com/jobs/view/4473209530"
+   },
    {
     "company": "지마켓",
     "title": "ML Platform Engineer",
@@ -135,6 +186,30 @@
     "due": "~12/14",
     "note": "보안플랫폼팀 3건 동시 채용 · 인프라 운영 색채",
     "link": "https://www.wanted.co.kr/wd/401809"
+   },
+   {
+    "company": "Tencent Cloud",
+    "title": "EdgeOne Senior Product Solution Architect (Korea)",
+    "group": "vendor",
+    "terms": [
+     "서울",
+     "엣지·CDN SA"
+    ],
+    "due": "상시 · 12/03 게시",
+    "note": "CDN·보안 엣지 SA",
+    "link": "https://www.linkedin.com/jobs/view/4460476568"
+   },
+   {
+    "company": "Snowflake",
+    "title": "Senior Solution Engineer",
+    "group": "vendor",
+    "terms": [
+     "서울",
+     "데이터 SA"
+    ],
+    "due": "상시 · 12/03 게시",
+    "note": "데이터 플랫폼 SA",
+    "link": "https://www.linkedin.com/jobs/view/4445945091"
    },
    {
     "company": "쿠팡",
@@ -386,8 +461,8 @@
    "tag": "이직",
    "icon": "🏢",
    "title": "지마켓 ML Platform, LG유플러스 보안 컨설팅",
-   "body": "지마켓 ML Platform Engineer(5~8년·성동·~12/18)와 LG유플러스 정보보안 컨설팅·제안(4년+·~12/16)이 새로 잡혔어요. 채널톡이 Forward Deployed Engineer(강남·~2027-01-01)를 새로 열었고, 현대오토에버 퍼블릭클라우드 보안 TA(3~10년·~12/28)도 접수 중이에요. 전통 은행·보험권 신규는 오늘도 0건이에요.",
-   "foot": "12/04 09:58 스캔 · 리멤버 583 / 원티드 253 / 링크드인 16+"
+   "body": "지마켓 ML Platform Engineer(5~8년·성동·~12/18)와 LG유플러스 정보보안 컨설팅·제안(4년+·~12/16)이 새로 잡혔어요. 채널톡이 Forward Deployed Engineer(강남·~2027-01-01)를 열었고, 링크드인에는 Mistral AI Deployment Strategist·Cognition FDE Korea가 오늘 2시간 전 게시됐어요(둘 다 지원자 25명 미만). 현대오토에버 퍼블릭클라우드 보안 TA(3~10년·~12/28)도 접수 중이에요. 전통 은행·보험권 신규는 오늘도 0건이에요.",
+   "foot": "12/04 10:12 스캔 · 리멤버 583 / 원티드 253 / 링크드인 26"
   },
   {
    "tag": "여행",
