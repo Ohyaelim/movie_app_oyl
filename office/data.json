@@ -79,12 +79,12 @@
     "title": "DevOps/SRE Engineer (경력)",
     "group": "enterprise",
     "terms": [
-     "서울",
-     "DevOps·SRE",
-     "요건 미확인"
+     "3년+",
+     "선릉",
+     "EKS/ECS·Terraform"
     ],
-    "due": "상시 · 12/07 게시",
-    "note": "★ 티빙 DevOps/SRE 경력채용 · 미디어 플랫폼 인프라 · 상세 미확인",
+    "due": "~12/20 23:00",
+    "note": "★ 상세 확인 · 22시간 전 · 지원자 25명 미만 · ECS/EKS 운영·CI/CD 구축·모니터링·장애 RCA · Terraform·K8s/Docker 실무 · 우대 Istio·Python 자동화",
     "star": true,
     "link": "https://www.linkedin.com/jobs/view/4498049142"
    },
@@ -514,8 +514,8 @@
   {
    "id": "e30",
    "date": "2026-12-20",
-   "title": "크몽 정보보안 담당자 마감",
-   "note": "5~8년 · 서초 · ISMS 대응·취약점 점검·보안성 검토 · 신규"
+   "title": "크몽 정보보안·TVING DevOps/SRE 마감",
+   "note": "크몽 5~8년 서초 · TVING 3년+ 선릉 · 둘 다 12/20 23:00"
   },
   {
    "id": "e15",
@@ -586,7 +586,7 @@
    "tag": "이직",
    "icon": "🏢",
    "title": "Toss DevOps·SRE, TVING DevOps/SRE 신규",
-   "body": "링크드인에 **Toss DevOps·SRE**, **Toss 보안(클라우드·네트워크)**, **TVING DevOps/SRE**, **토스인컴 DevOps**, **카카오페이증권 VulnOps**가 새로 올라왔어요. 리멤버에서는 **인핸스 Infra Field Engineer**(3년+)와 **크몽 정보보안**(5~8년·~12/20)이 눈에 띄어요.",
+   "body": "링크드인에 **Toss DevOps·SRE**, **Toss 보안(클라우드·네트워크)**, **TVING DevOps/SRE**(3년+·~12/20), **토스인컴 DevOps**, **카카오페이증권 VulnOps**가 새로 올라왔어요. 리멤버에서는 **인핸스 Infra Field Engineer**(3년+)와 **크몽 정보보안**(5~8년·~12/20)이 눈에 띄어요.",
    "foot": "12/08 10:15 스캔 · 리멤버 10 / 원티드 181 / 링크드인 39"
   },
   {
