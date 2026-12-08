@@ -17,7 +17,7 @@ d['trip']['facts'] = [
 # --- jobScan ---
 js = d['jobScan']
 js['scannedAt'] = '2026-12-08 09:55'
-js['newCount'] = 10
+js['newCount'] = 13
 js['urgentCount'] = 7
 
 js['jobs'] = [
@@ -33,6 +33,18 @@ js['jobs'] = [
   "terms": ["서울", "DevOps·SRE", "요건 미확인"], "due": "상시 · 12/07 게시",
   "note": "★ 티빙 DevOps/SRE 경력채용 · 미디어 플랫폼 인프라 · 상세 미확인",
   "star": True, "link": "https://www.linkedin.com/jobs/view/4498049142"},
+ {"company": "Toss", "title": "Security Engineer (클라우드 보안)", "group": "finance",
+  "terms": ["5년 이상", "서울", "AWS/GCP/Azure 보안 아키텍처"], "due": "상시 · 12/07 게시",
+  "note": "★ 14시간 전 · 지원자 25명 미만 · IAM·WAF·KMS·GuardDuty·Control Tower·SCP, Python/Terraform 자동화, K8s 보안 우대 · 5년 요건 약 2.5개월 부족",
+  "star": True, "link": "https://www.linkedin.com/jobs/view/4498422028"},
+ {"company": "Toss", "title": "Security Engineer (네트워크 보안)", "group": "finance",
+  "terms": ["3년+", "서울", "F/W·WAF·SASE·ZTNA"], "due": "상시 · 12/07 게시",
+  "note": "★ 14시간 전 · 25명 미만 · 기업 보안 실무 3년 이상이라 요건 충족 · 네트워크 보안 솔루션 구축·운영 특화",
+  "star": True, "link": "https://www.linkedin.com/jobs/view/4498406666"},
+ {"company": "카카오페이증권", "title": "VulnOps 담당자 (시니어)", "group": "finance",
+  "terms": ["5년+", "성남", "취약점 재현·자동화"], "due": "상시 · 12/07 게시",
+  "note": "★ 22시간 전 · 25명 미만 · VulnOps 파이프라인 자동화·PoC 검증 · Python/API 자동화 · 금융권 신규 · 5년 요건 경계",
+  "star": True, "link": "https://www.linkedin.com/jobs/view/4499205676"},
  {"company": "인핸스", "title": "Infra Field Engineer", "group": "enterprise",
   "terms": ["3년+", "서울", "인프라 FE"], "due": "상시 · 12/07 등록",
   "note": "★ 경력 하한 3년으로 낮음 · 고객사 인프라 구축·기술지원",
@@ -145,8 +157,8 @@ d['news'] = [
   "foot": "Apple Weather · 나고야 12/08~12/10"},
  {"tag": "이직", "icon": "🏢",
   "title": "Toss DevOps·SRE, TVING DevOps/SRE 신규",
-  "body": "링크드인에 **Toss DevOps Engineer·Site Reliability Engineer**, **TVING DevOps/SRE**, **토스인컴 DevOps**가 새로 올라왔어요. 리멤버에서는 **인핸스 Infra Field Engineer**(3년+)와 **크몽 정보보안**(5~8년·~12/20)이 눈에 띄어요. 링크드인 상세가 429로 막혀 연차 요건은 아직 미확인이에요.",
-  "foot": "12/08 09:55 스캔 · 리멤버 10 / 원티드 181 / 링크드인 29"},
+  "body": "링크드인에 **Toss DevOps·SRE**, **Toss 보안(클라우드·네트워크)**, **TVING DevOps/SRE**, **토스인컴 DevOps**, **카카오페이증권 VulnOps**가 새로 올라왔어요. 리멤버에서는 **인핸스 Infra Field Engineer**(3년+)와 **크몽 정보보안**(5~8년·~12/20)이 눈에 띄어요.",
+  "foot": "12/08 10:15 스캔 · 리멤버 10 / 원티드 181 / 링크드인 39"},
  {"tag": "마감", "icon": "⏰",
   "title": "오늘 3건 마감 — 무하유·푸본현대생명",
   "body": "**무하유 DevOps**(3년+·EKS·FinOps)와 **푸본현대생명 보안 관리 운영**(4~8년)·**보안 기획**(5~10년)이 오늘 마감이에요. 셋 다 원문에 '오늘 마감·간편 지원하기'로 접수 중인 걸 확인했어요. 이어 유니코써치 2건이 내일(D-1) 마감이에요.",

@@ -43,7 +43,7 @@
  },
  "jobScan": {
   "scannedAt": "2026-12-08 09:55",
-  "newCount": 10,
+  "newCount": 13,
   "urgentCount": 7,
   "jobs": [
    {
@@ -87,6 +87,48 @@
     "note": "★ 티빙 DevOps/SRE 경력채용 · 미디어 플랫폼 인프라 · 상세 미확인",
     "star": true,
     "link": "https://www.linkedin.com/jobs/view/4498049142"
+   },
+   {
+    "company": "Toss",
+    "title": "Security Engineer (클라우드 보안)",
+    "group": "finance",
+    "terms": [
+     "5년 이상",
+     "서울",
+     "AWS/GCP/Azure 보안 아키텍처"
+    ],
+    "due": "상시 · 12/07 게시",
+    "note": "★ 14시간 전 · 지원자 25명 미만 · IAM·WAF·KMS·GuardDuty·Control Tower·SCP, Python/Terraform 자동화, K8s 보안 우대 · 5년 요건 약 2.5개월 부족",
+    "star": true,
+    "link": "https://www.linkedin.com/jobs/view/4498422028"
+   },
+   {
+    "company": "Toss",
+    "title": "Security Engineer (네트워크 보안)",
+    "group": "finance",
+    "terms": [
+     "3년+",
+     "서울",
+     "F/W·WAF·SASE·ZTNA"
+    ],
+    "due": "상시 · 12/07 게시",
+    "note": "★ 14시간 전 · 25명 미만 · 기업 보안 실무 3년 이상이라 요건 충족 · 네트워크 보안 솔루션 구축·운영 특화",
+    "star": true,
+    "link": "https://www.linkedin.com/jobs/view/4498406666"
+   },
+   {
+    "company": "카카오페이증권",
+    "title": "VulnOps 담당자 (시니어)",
+    "group": "finance",
+    "terms": [
+     "5년+",
+     "성남",
+     "취약점 재현·자동화"
+    ],
+    "due": "상시 · 12/07 게시",
+    "note": "★ 22시간 전 · 25명 미만 · VulnOps 파이프라인 자동화·PoC 검증 · Python/API 자동화 · 금융권 신규 · 5년 요건 경계",
+    "star": true,
+    "link": "https://www.linkedin.com/jobs/view/4499205676"
    },
    {
     "company": "인핸스",
@@ -572,8 +614,8 @@
    "tag": "이직",
    "icon": "🏢",
    "title": "Toss DevOps·SRE, TVING DevOps/SRE 신규",
-   "body": "링크드인에 **Toss DevOps Engineer·Site Reliability Engineer**, **TVING DevOps/SRE**, **토스인컴 DevOps**가 새로 올라왔어요. 리멤버에서는 **인핸스 Infra Field Engineer**(3년+)와 **크몽 정보보안**(5~8년·~12/20)이 눈에 띄어요. 링크드인 상세가 429로 막혀 연차 요건은 아직 미확인이에요.",
-   "foot": "12/08 09:55 스캔 · 리멤버 10 / 원티드 181 / 링크드인 29"
+   "body": "링크드인에 **Toss DevOps·SRE**, **Toss 보안(클라우드·네트워크)**, **TVING DevOps/SRE**, **토스인컴 DevOps**, **카카오페이증권 VulnOps**가 새로 올라왔어요. 리멤버에서는 **인핸스 Infra Field Engineer**(3년+)와 **크몽 정보보안**(5~8년·~12/20)이 눈에 띄어요.",
+   "foot": "12/08 10:15 스캔 · 리멤버 10 / 원티드 181 / 링크드인 39"
   },
   {
    "tag": "마감",
