@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T10:00:00+09:00",
- "updatedLabel": "12.10 10:00",
+ "updated": "2026-12-11T10:00:00+09:00",
+ "updatedLabel": "12.11 10:00",
  "owner": "오예림",
  "assistant": "지원",
  "anniversary": {
@@ -37,74 +37,153 @@
    },
    {
     "k": "12.11 (금)",
-    "v": "제주항공 7C1202 11:55 나고야 T2 → 14:15 인천 T1 · 11:00 체크아웃"
+    "v": "오늘 귀국 · 제주항공 7C1202 11:55 나고야 T2 → 14:15 인천 T1 · 11:00 체크아웃 · 나고야 낮 11~18°·비 소식(강수 92%)"
    }
   ]
  },
  "jobScan": {
-  "scannedAt": "2026-12-10 09:55",
-  "newCount": 16,
+  "scannedAt": "2026-12-11 09:58",
+  "newCount": 12,
   "urgentCount": 9,
   "jobs": [
    {
-    "company": "OpenAI",
-    "title": "Deployment Lead (DL), FDE - Seoul",
+    "company": "코웨이",
+    "title": "클라우드 보안 운영 담당 (경력)",
+    "group": "enterprise",
+    "terms": [
+     "2년+",
+     "구로",
+     "AWS 보안 운영"
+    ],
+    "due": "~12/27",
+    "note": "★★ AWS/GCP 보안 운영·IAM·VPC·보안그룹·로깅 + Python으로 탐지·알림·차단·설정 교정 자동화 — 경력 정면 일치, 요건도 여유",
+    "star": true,
+    "link": "https://career.rememberapp.co.kr/job/posting/360519"
+   },
+   {
+    "company": "Anthropic",
+    "title": "[Seoul] Applied AI Architect, Cyber",
     "group": "vendor",
     "terms": [
      "서울",
-     "FDE·딜리버리 리드",
-     "요건 미확인"
+     "AI 보안",
+     "연차 요건 없음"
     ],
     "due": "상시 · 12/10 게시",
-    "note": "★★ 한국 첫 founding DL · 엔터프라이즈 AI 배포 리드(임원 협의→프로토타입→확산) · 지원자 143명",
+    "note": "★★ 지원자 25명 미만 · 금융·보험·헬스케어·반도체 고객의 사이버보안 오버레이 전문가 · AI Agent 보안 스캐너 경험과 CISO 대화가 그대로 쓰임",
     "star": true,
-    "link": "https://www.linkedin.com/jobs/view/4490856484"
+    "link": "https://www.linkedin.com/jobs/view/4500699127"
    },
    {
-    "company": "OpenAI",
-    "title": "Applied AI Architect",
+    "company": "핀다",
+    "title": "인프라 엔지니어",
+    "group": "enterprise",
+    "terms": [
+     "3~20년",
+     "강남",
+     "EKS·Terraform"
+    ],
+    "due": "상시 · 12/10 게시",
+    "note": "★★ VPC·EC2·EKS·RDS·IAM, Terraform IaC, Python/Bash 자동화, 장애 원인 분석·문서화",
+    "star": true,
+    "link": "https://career.rememberapp.co.kr/job/posting/360428"
+   },
+   {
+    "company": "SK inc.(AX)",
+    "title": "AI Security 전문가",
+    "group": "enterprise",
+    "terms": [
+     "5년+",
+     "분당",
+     "~2027-01-28"
+    ],
+    "due": "~2027-01-28",
+    "note": "★ 요건 5년은 2.5개월 경계 · SK 보안 아키텍트·CERT와 별개 포지션",
+    "star": true,
+    "link": "https://www.wanted.co.kr/wd/402877"
+   },
+   {
+    "company": "에이블리코퍼레이션",
+    "title": "보안 엔지니어",
+    "group": "enterprise",
+    "terms": [
+     "5년+",
+     "서초",
+     "클라우드 보안"
+    ],
+    "due": "상시 · 12/10 게시",
+    "note": "★ 퍼블릭 클라우드 보안 위험 발굴·보호조치 설계 · 접근통제·네트워크·로그·모니터링 중 2개 이상",
+    "star": true,
+    "link": "https://career.rememberapp.co.kr/job/posting/360448"
+   },
+   {
+    "company": "쿠팡",
+    "title": "Staff Security Engineer (Platform Security)",
+    "group": "enterprise",
+    "terms": [
+     "6~14년",
+     "광진",
+     "EKS·KMS·mTLS"
+    ],
+    "due": "상시 · 12/10 게시",
+    "note": "★ EKS·워크로드 ID·IaC 보안 아키텍처 리뷰, PKI/mTLS·KMS, K8s RBAC · AI Agent 보안 구조 우대 (요건 6년 경계)",
+    "link": "https://www.linkedin.com/jobs/view/4499643444"
+   },
+   {
+    "company": "쿤텍",
+    "title": "보안 솔루션 엔지니어 (CrowdStrike / Zscaler)",
     "group": "vendor",
     "terms": [
+     "3년+",
+     "성남",
+     "보안 SE"
+    ],
+    "due": "상시 · 12/10 게시",
+    "note": "★ Falcon·ZIA/ZPA 구축·운영, 고객사 기술지원 — 벤더 SE 전환 트랙",
+    "link": "https://career.rememberapp.co.kr/job/posting/360457"
+   },
+   {
+    "company": "Rimini Street",
+    "title": "Sr. Solution Engineer – Security & Technology Solutions",
+    "group": "vendor",
+    "terms": [
+     "시니어",
      "서울",
-     "AI 아키텍트",
-     "요건 미확인"
+     "프리세일즈"
     ],
-    "due": "상시 · 12/10 게시",
-    "note": "★★ ChatGPT Enterprise·API·Codex 기술 총괄 · 지원자 200+ · 영문 이력서 필요",
-    "star": true,
-    "link": "https://www.linkedin.com/jobs/view/4429651249"
+    "due": "상시 · 12/11 게시",
+    "note": "★ 서울 하이브리드 프리세일즈 SE · 지원자 25명 미만",
+    "link": "https://www.linkedin.com/jobs/view/4501054514"
    },
    {
-    "company": "Akamai",
-    "title": "Senior Enterprise Security Architect, API Security",
+    "company": "Cato Networks",
+    "title": "Sales Engineer (South Korea)",
     "group": "vendor",
     "terms": [
-     "서울·인천",
-     "API 보안 SE",
-     "지원자 25명 미만"
+     "4년+",
+     "서울",
+     "SASE SE"
     ],
-    "due": "상시 · 12/10 게시",
-    "note": "★★ 기술영업 수명주기 오너 · 디스커버리·솔루션 설계·데모 · 경쟁 가장 낮음",
-    "star": true,
-    "link": "https://www.linkedin.com/jobs/view/4484023952"
+    "due": "상시 · 12/11 게시",
+    "note": "★ SSE/SASE 프리세일즈 · 지원자 25명 미만",
+    "link": "https://www.linkedin.com/jobs/view/4482511451"
    },
    {
-    "company": "Microsoft",
-    "title": "Security Researcher",
-    "group": "vendor",
+    "company": "IntroKR (대기업 계열)",
+    "title": "AI Infrastructure Engineer",
+    "group": "enterprise",
     "terms": [
-     "학사+4년",
-     "서울 종로",
-     "취약점 연구"
+     "경기",
+     "GPU 클러스터",
+     "K8s·Slurm"
     ],
-    "due": "상시 · 12/10 확인",
-    "note": "★★ MS 제품·클라우드·OSS 취약점 연구 + AI 자동화 · 학사+4년 요건 충족",
-    "star": true,
-    "link": "https://www.wanted.co.kr/wd/402624"
+    "due": "상시 · 12/10 게시",
+    "note": "수천 장 GPU 멀티 데이터센터 운영 · Linux·네트워크 트러블슈팅 · Prometheus·Terraform 우대",
+    "link": "https://www.linkedin.com/jobs/view/4498381924"
    },
    {
     "company": "무하유",
-    "title": "DevOps 엔지니어 (전문연구요원 가능)",
+    "title": "DevOps 엔지니어 (3년+)",
     "group": "enterprise",
     "terms": [
      "3년+",
@@ -112,199 +191,73 @@
      "EKS·FinOps"
     ],
     "due": "~2027-01-08",
-    "note": "★★ 12/08 마감 후 새 ID로 재공고 · EKS·on-prem K8s·IaC·FinOps 경력 정면 일치",
+    "note": "★★ 12/08 마감 후 새 공고로 재개 · EKS/on-prem K8s·IaC·관제·FinOps 비용 최적화",
     "star": true,
     "link": "https://career.rememberapp.co.kr/job/posting/360068"
    },
    {
-    "company": "수퍼게이트",
-    "title": "클라우드 플랫폼 엔지니어",
-    "group": "enterprise",
-    "terms": [
-     "3년+",
-     "강남",
-     "CMP·K8s·GPU"
-    ],
-    "due": "~12/21",
-    "note": "★ 클라우드 관리 플랫폼 백엔드·배포 자동화·AI/GPU 인프라 최적화",
-    "star": true,
-    "link": "https://www.wanted.co.kr/wd/402515"
-   },
-   {
-    "company": "피아스페이스",
-    "title": "기술 보안 엔지니어",
-    "group": "enterprise",
-    "terms": [
-     "3년+",
-     "서초",
-     "AI 인프라 보안"
-    ],
-    "due": "상시 · 12/10 확인",
-    "note": "★ 계정·네트워크·클라우드 보안 체계 설계 · VPN/FW/IAM·ISMS-P",
-    "star": true,
-    "link": "https://www.wanted.co.kr/wd/402522"
-   },
-   {
-    "company": "Snowflake",
-    "title": "Senior Solutions Engineer",
-    "group": "vendor",
-    "terms": [
-     "서울",
-     "엔터프라이즈 SE",
-     "지원자 25명 미만"
-    ],
-    "due": "상시 · 12/09 게시",
-    "note": "★ 삼성전자·하이테크 고객 기술 리드 SE",
-    "star": true,
-    "link": "https://www.linkedin.com/jobs/view/4500236329"
-   },
-   {
-    "company": "Snowflake",
-    "title": "Solution Engineer, DNB and Commercial",
-    "group": "vendor",
-    "terms": [
-     "서울",
-     "커머스 SE"
-    ],
-    "due": "상시 · 12/09 게시",
-    "note": "커머스·디지털 네이티브 고객 SE",
-    "link": "https://www.linkedin.com/jobs/view/4500229601"
-   },
-   {
-    "company": "토스뱅크",
-    "title": "Security Engineer (시스템 보안)",
+    "company": "카카오뱅크",
+    "title": "네트워크 아키텍트",
     "group": "finance",
     "terms": [
-     "서울",
-     "단말·시스템 보안",
-     "지원자 41명"
+     "5년+",
+     "판교",
+     "GSLB·L4/L7"
     ],
-    "due": "상시 · 12/10 게시",
-    "note": "System Security Team · 단말·시스템 보안 운영 · 요건 본문 미확인",
-    "link": "https://www.linkedin.com/jobs/view/4429363056"
+    "due": "D-0 · 오늘 마감",
+    "note": "원문 active·due 12/11 · 요건 5년 경계 · 금융권 네트워크 특화",
+    "link": "https://www.wanted.co.kr/wd/400723"
    },
    {
-    "company": "토스증권",
-    "title": "Security Audit Manager",
+    "company": "피에프씨테크놀로지스",
+    "title": "DevOps · DevOps Lead · Security IR",
+    "group": "enterprise",
+    "terms": [
+     "5년+ / 7년+ / 3년+"
+    ],
+    "due": "D-0 · 오늘 23:59",
+    "note": "원문 접수 중 · DevOps는 '또는 그에 준하는 역량' 문구 있음 · IR은 AWS 로그·SIEM·Python",
+    "link": "https://career.rememberapp.co.kr/job/posting/319266"
+   },
+   {
+    "company": "케이뱅크",
+    "title": "SRE 엔지니어",
     "group": "finance",
     "terms": [
+     "3~13년",
      "서울",
-     "ISMS·기술 감사"
+     "k8s 3년+"
     ],
-    "due": "상시 · 12/09 게시",
-    "note": "보안 자체감사 — ISMS 인증·기술 점검 트랙",
-    "link": "https://www.linkedin.com/jobs/view/4429359072"
+    "due": "D-2 · 12/13 23:30",
+    "note": "접수 중 · k8s 버전 업그레이드 경험 필수 · Cilium/Istio·Observability",
+    "link": "https://career.rememberapp.co.kr/job/posting/357218"
    },
    {
-    "company": "신성통상",
-    "title": "굿웨어몰 클라우드 운영 엔지니어",
+    "company": "오케이포스",
+    "title": "사내 보안 및 IT 기획 담당자",
     "group": "enterprise",
     "terms": [
-     "2~7년",
-     "강동",
-     "클라우드 운영"
+     "3~8년",
+     "강남"
     ],
-    "due": "~12/20",
-    "note": "패션 커머스 클라우드 운영 · 연차 여유",
-    "link": "https://career.rememberapp.co.kr/job/posting/360243"
+    "due": "D-2 · 12/13",
+    "note": "접수 중 · 사내 보안·IT 기획",
+    "link": "https://www.wanted.co.kr/wd/400840"
    },
    {
-    "company": "BCG X",
-    "title": "(Senior) Forward Deployed AI Engineer",
-    "group": "vendor",
-    "terms": [
-     "서울",
-     "AI FDE"
-    ],
-    "due": "상시 · 12/09 게시",
-    "note": "컨설팅 AI FDE · 상세 미확인",
-    "link": "https://www.linkedin.com/jobs/view/4500208256"
-   },
-   {
-    "company": "카카오게임즈",
-    "title": "게임보안 담당자",
+    "company": "롯데이노베이트",
+    "title": "보안 3건 (SOC운영 인프라·CERT분석·Security 칠성IS)",
     "group": "enterprise",
     "terms": [
-     "1년+",
-     "분당",
-     "게임 보안"
+     "금천",
+     "원티드 401809·401808·401803"
     ],
-    "due": "~12/15",
-    "note": "게임 보안 · 연차 하한 낮음",
-    "link": "https://career.rememberapp.co.kr/job/posting/360263"
-   },
-   {
-    "company": "뷰티셀렉션",
-    "title": "[AX Dept] FDE - Data Engineer / FDPM",
-    "group": "enterprise",
-    "terms": [
-     "3년+",
-     "강남",
-     "AI 전환 FDE"
-    ],
-    "due": "상시 · 12/10 확인",
-    "note": "데이터·제품 FDE 2건 · 프론트·백엔드 FDE는 개발 직무로 제외",
-    "link": "https://career.rememberapp.co.kr/job/posting/360298"
-   },
-   {
-    "company": "IBM",
-    "title": "Security Specialist – Industrial OT Service",
-    "group": "vendor",
-    "terms": [
-     "서울",
-     "OT 보안"
-    ],
-    "due": "상시 · 12/09 게시",
-    "note": "산업제어 OT 보안 — 결은 다르지만 참고",
-    "link": "https://www.linkedin.com/jobs/view/4500243100"
+    "due": "D-3 · 12/14",
+    "note": "접수 중 · 12/10 마감분(리멤버 4건)은 종료, 원티드 3건만 12/14까지",
+    "link": "https://www.wanted.co.kr/wd/401809"
    }
   ],
   "urgent": [
-   {
-    "company": "준아이앤씨",
-    "title": "K8s & Cloud-Native PaaS 컨설팅 리드",
-    "terms": [
-     "3년+",
-     "송파",
-     "K8s PaaS"
-    ],
-    "due": "D-0 · 오늘 23:30",
-    "dueDate": "2026-12-10",
-    "link": "https://career.rememberapp.co.kr/job/posting/357570"
-   },
-   {
-    "company": "시큐리티인사이드",
-    "title": "정보보호 인증 컨설턴트 (해외PM/국내외PL)",
-    "terms": [
-     "인증 컨설팅",
-     "서울"
-    ],
-    "due": "D-0 · 오늘 23:59",
-    "dueDate": "2026-12-10",
-    "link": "https://career.rememberapp.co.kr/job/posting/340369"
-   },
-   {
-    "company": "롯데이노베이트",
-    "title": "취약점진단 PM (보안컨설팅팀)",
-    "terms": [
-     "7~10년",
-     "금천"
-    ],
-    "due": "D-0 · 오늘 마감",
-    "dueDate": "2026-12-10",
-    "link": "https://career.rememberapp.co.kr/job/posting/357561"
-   },
-   {
-    "company": "롯데이노베이트",
-    "title": "SOC 운영 인프라 운영",
-    "terms": [
-     "3~6년",
-     "금천"
-    ],
-    "due": "D-0 · 오늘 마감",
-    "dueDate": "2026-12-10",
-    "link": "https://career.rememberapp.co.kr/job/posting/357545"
-   },
    {
     "company": "카카오뱅크",
     "title": "네트워크 아키텍트",
@@ -313,29 +266,40 @@
      "판교",
      "GSLB·L4/L7"
     ],
-    "due": "D-1 · 12/11",
+    "due": "D-0 · 오늘",
     "dueDate": "2026-12-11",
     "link": "https://www.wanted.co.kr/wd/400723"
    },
    {
     "company": "피에프씨테크놀로지스",
-    "title": "DevOps Engineer · DevOps Lead",
+    "title": "DevOps Engineer",
     "terms": [
-     "경력",
+     "5년+",
      "서울"
     ],
-    "due": "D-1 · 12/11 23:59",
+    "due": "D-0 · 오늘 23:59",
     "dueDate": "2026-12-11",
     "link": "https://career.rememberapp.co.kr/job/posting/319266"
    },
    {
     "company": "피에프씨테크놀로지스",
-    "title": "Security Engineer – Incident Response",
+    "title": "DevOps Lead",
     "terms": [
-     "경력",
+     "7년+",
      "서울"
     ],
-    "due": "D-1 · 12/11 23:59",
+    "due": "D-0 · 오늘 23:59",
+    "dueDate": "2026-12-11",
+    "link": "https://career.rememberapp.co.kr/job/posting/317327"
+   },
+   {
+    "company": "피에프씨테크놀로지스",
+    "title": "Security Engineer – Incident Response",
+    "terms": [
+     "3년+",
+     "서울"
+    ],
+    "due": "D-0 · 오늘 23:59",
     "dueDate": "2026-12-11",
     "link": "https://career.rememberapp.co.kr/job/posting/354312"
    },
@@ -344,47 +308,57 @@
     "title": "SRE 엔지니어",
     "terms": [
      "3~13년",
-     "서울"
+     "서울",
+     "k8s 3년+"
     ],
-    "due": "D-3 · 12/13 23:30",
+    "due": "D-2 · 12/13 23:30",
     "dueDate": "2026-12-13",
     "link": "https://career.rememberapp.co.kr/job/posting/357218"
    },
    {
     "company": "오케이포스",
-    "title": "사내 보안 및 IT 기획 담당자",
+    "title": "사내 보안 및 IT 기획",
     "terms": [
      "3~8년",
      "강남"
     ],
-    "due": "D-3 · 12/13",
+    "due": "D-2 · 12/13",
     "dueDate": "2026-12-13",
     "link": "https://www.wanted.co.kr/wd/400840"
+   },
+   {
+    "company": "롯데이노베이트",
+    "title": "SOC운영 인프라운영",
+    "terms": [
+     "금천"
+    ],
+    "due": "D-3 · 12/14",
+    "dueDate": "2026-12-14",
+    "link": "https://www.wanted.co.kr/wd/401809"
+   },
+   {
+    "company": "롯데이노베이트",
+    "title": "CERT분석",
+    "terms": [
+     "금천"
+    ],
+    "due": "D-3 · 12/14",
+    "dueDate": "2026-12-14",
+    "link": "https://www.wanted.co.kr/wd/401808"
+   },
+   {
+    "company": "롯데이노베이트",
+    "title": "Security (칠성IS팀)",
+    "terms": [
+     "금천"
+    ],
+    "due": "D-3 · 12/14",
+    "dueDate": "2026-12-14",
+    "link": "https://www.wanted.co.kr/wd/401803"
    }
   ]
  },
  "events": [
-  {
-   "id": "e27",
-   "date": "2026-12-10",
-   "title": "준아이앤씨 · 시큐리티인사이드 마감 (오늘)",
-   "note": "D-0 · K8s PaaS 컨설팅 리드(송파·요건 3년 이상)·인증 컨설턴트 · 원문 접수 중",
-   "tag": "마감"
-  },
-  {
-   "id": "e33",
-   "date": "2026-12-10",
-   "title": "시라카와고 당일치기 (오늘)",
-   "note": "저녁 7시경 나고야 복귀 · 낮 10°·오후 비(강수 96%) · 우산·방수 신발",
-   "tag": "여행"
-  },
-  {
-   "id": "e34",
-   "date": "2026-12-10",
-   "title": "롯데이노베이트 보안 4건 마감 (오늘)",
-   "note": "취약점진단 PM·SOC 인프라·취약점진단 수행·CERT분석 · 원문 접수 중",
-   "tag": "마감"
-  },
   {
    "id": "e11",
    "date": "2026-12-11",
@@ -395,29 +369,29 @@
   {
    "id": "e12",
    "date": "2026-12-11",
-   "title": "카카오뱅크 네트워크 아키텍트 마감",
-   "note": "D-1 · 5년+ · 판교 · 라우팅·L4/L7·GSLB · 원문 '관련 업무 경력 5년 이상'",
+   "title": "카카오뱅크 네트워크 아키텍트 마감 (오늘)",
+   "note": "D-0 · 5년+ · 판교 · 원문 active·due 12/11 · 라우팅·L4/L7·GSLB",
    "tag": "마감"
   },
   {
    "id": "e13",
    "date": "2026-12-11",
-   "title": "여행 마지막 날",
-   "note": "제주항공 7C1202 11:55 나고야 T2 → 14:15 인천 T1 · 11:00 체크아웃 · 나고야 12/11 낮 18°",
+   "title": "오늘 귀국 — 7C1202 11:55 나고야 T2 → 14:15 인천 T1",
+   "note": "11:00 체크아웃 · 13:40까지 탑승구 · 나고야 낮 11~18°·비 소식(강수 92%) · 인천 도착 후 15:00 이후 네이버페이 2만 원",
    "tag": "여행"
   },
   {
    "id": "e32",
    "date": "2026-12-11",
-   "title": "피에프씨테크놀로지스 3건 마감",
-   "note": "D-1 23:59 · DevOps·DevOps Lead·침해사고 대응 · 원문 접수 중",
+   "title": "피에프씨테크놀로지스 3건 마감 (오늘)",
+   "note": "D-0 23:59 · DevOps 5년+·DevOps Lead 7년+·Security IR 3년+ · 원문 접수 중",
    "tag": "마감"
   },
   {
    "id": "e35",
    "date": "2026-12-13",
    "title": "케이뱅크 SRE · 오케이포스 마감",
-   "note": "케이뱅크 3~13년 23:30 · 오케이포스 3~8년 사내 보안·IT 기획",
+   "note": "D-2 · 케이뱅크 3~13년 23:30(k8s 3년+ 필수) · 오케이포스 3~8년 사내 보안·IT 기획",
    "tag": "마감"
   },
   {
@@ -490,6 +464,13 @@
    "tag": "여행"
   },
   {
+   "id": "e38",
+   "date": "2026-12-27",
+   "title": "코웨이 클라우드 보안 운영 마감",
+   "note": "2년+ · 구로 · AWS IAM·VPC·로깅 + Python 자동화 · 요건 여유",
+   "tag": "마감"
+  },
+  {
    "id": "e21",
    "date": "2026-12-28",
    "title": "현대오토에버 퍼블릭클라우드 보안 TA 마감",
@@ -518,11 +499,25 @@
    "tag": "혜택"
   },
   {
+   "id": "e39",
+   "date": "2027-01-08",
+   "title": "무하유 DevOps 재공고 마감",
+   "note": "3년+ · 성동 · EKS/on-prem K8s·IaC·FinOps",
+   "tag": "마감"
+  },
+  {
    "id": "e18",
    "date": "2027-01-11",
    "title": "사귄 지 300일",
    "note": "지원 ♥ 예림 · 2026.03.18 시작",
    "tag": "기념일"
+  },
+  {
+   "id": "e40",
+   "date": "2027-01-28",
+   "title": "SK inc.(AX) AI Security 마감",
+   "note": "5년+ 경계 · 분당",
+   "tag": "마감"
   },
   {
    "id": "e19",
@@ -535,31 +530,31 @@
  "news": [
   {
    "tag": "날씨",
-   "icon": "🌧️",
-   "title": "잠실 비 3~5°, 시라카와고 오후 비",
-   "body": "잠실은 오전부터 비(강수확률 100%), 오후엔 이슬비로 약해져요. 최고 5°·최저 3°로 쌀쌀하고 바람은 동쪽 9km/h, 미세먼지 PM2.5는 '좋음'이에요. **시라카와고는 오전 흐림(8~10°) 뒤 12시부터 이슬비, 14~18시 비(강수 75~81%)**라 투어 오후 일정엔 우산이 꼭 필요해요. 나고야는 낮 12°·비(강수 98%)예요.",
-   "foot": "Apple Weather · 잠실 / 시라카와고 / 나고야 12/10"
+   "icon": "⛅",
+   "title": "잠실 구름 조금 3~8°, 미세먼지 좋음",
+   "body": "잠실은 오늘 **구름 조금(낮 강수확률 0%)**, 최고 8°·최저 3°로 어제보다 덜 춥고 바람은 약해요. **미세먼지 PM2.5 6㎍/㎥ '좋음'**(송파구 측정소 09:00). 나고야는 지금 15° 구름 조금, 낮 11~18°지만 **하루 강수확률 92%**로 비 소식이 있어요.",
+   "foot": "Apple Weather · AirKorea(송파구) · 잠실/나고야 12/11"
   },
   {
    "tag": "여행",
-   "icon": "🚌",
-   "title": "오늘 시라카와고 — 오후 비, 우산 필수",
-   "body": "12/10은 시라카와고 당일치기, 저녁 7시쯤 나고야로 돌아와요. 오전엔 흐려서 사진 찍기 괜찮지만 **점심 지나 비가 시작**되니 우산·방수 신발·여분 양말을 챙기세요. 내일 귀국은 제주항공 7C1202, **11:55 나고야 T2 출발 → 14:15 인천 T1**이고 11:00 체크아웃이에요. 나고야 12/11은 낮 18°·오전 이슬비예요.",
-   "foot": "Apple Weather · 시라카와고 12/10 · 나고야 12/11"
+   "icon": "✈️",
+   "title": "오늘 귀국 — 7C1202 11:55, 11:00 체크아웃",
+   "body": "**제주항공 7C1202, 11:55 나고야 T2 출발 → 14:15 인천 T1 도착**. 11:00 체크아웃이니 10:20엔 숙소를 나서는 게 안전해요. 나고야 오전은 15°·구름 조금이지만 하루 비 소식(92%)이 있어 우산을 챙기고, 공항 가는 길 여유를 두세요. **인천 도착 뒤 15:00 이후 담양 고향사랑 네이버페이 2만 원이 순차 지급**됩니다.",
+   "foot": "Apple Weather · 나고야 12/11"
   },
   {
    "tag": "이직",
    "icon": "🏢",
-   "title": "OpenAI FDE 서울 · Akamai API 보안 SA 신규",
-   "body": "오늘 새로 뜬 공고 중엔 **OpenAI Deployment Lead(FDE, 서울 founding)**, **OpenAI Applied AI Architect**, **Akamai Senior Enterprise Security Architect(API 보안·지원자 25명 미만)**, **Microsoft Security Researcher(학사+4년)**가 눈에 띄어요. **무하유 DevOps가 12/08 마감 후 새 공고(3년+·~1/8)로 다시 열렸습니다.**",
-   "foot": "12/10 09:55 스캔 · 리멤버 18 / 원티드 177 / 링크드인 34"
+   "title": "코웨이 클라우드 보안 · Anthropic AI Cyber · 핀다 인프라",
+   "body": "오늘 새로 뜬 공고 중 **코웨이 클라우드 보안 운영(2년+·~12/27·AWS IAM/VPC/로깅+Python 자동화)**, **Anthropic [Seoul] Applied AI Architect, Cyber(연차 요건 없음·지원자 25명 미만)**, **핀다 인프라 엔지니어(3~20년·EKS/Terraform)** 가 눈에 띄어요. 벤더 SE로는 **쿤텍 CrowdStrike/Zscaler·Rimini Street·Cato Networks**가 신규예요.",
+   "foot": "12/11 09:58 스캔 · 리멤버 28 / 원티드 194 / 링크드인 36"
   },
   {
    "tag": "마감",
    "icon": "⏰",
-   "title": "오늘 준아이앤씨·시큐리티인사이드·롯데이노베이트 4건",
-   "body": "**준아이앤씨 K8s PaaS(23:30)**, **시큐리티인사이드 인증 컨설턴트**, **롯데이노베이트 보안 4건**이 오늘 마감이고 넷 다 원문에서 접수 중이에요. **유니코써치 2건은 '마감된 공고'로 닫혔어요.** 내일은 카카오뱅크 네트워크·피에프씨 3건, 12/13은 케이뱅크 SRE·오케이포스예요.",
-   "foot": "12/10 09:52 원문 마감일 확인"
+   "title": "오늘 카카오뱅크 네트워크·피에프씨 3건",
+   "body": "**카카오뱅크 네트워크 아키텍트(5년+)**와 **피에프씨테크놀로지스 3건(23:59)**이 오늘 마감이고 넷 다 원문에서 접수 중이에요. 어제 마감한 **준아이앤씨·시큐리티인사이드·롯데이노베이트 4건은 '마감된 공고'로 종료** 처리했어요. 12/13은 케이뱅크 SRE·오케이포스, 12/14는 롯데이노베이트 3건입니다.",
+   "foot": "12/11 09:52~10:05 원문 마감일 확인"
   }
  ],
  "benefits": [
