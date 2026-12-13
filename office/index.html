@@ -372,7 +372,7 @@ input:focus{border-color:#F3A7BE;box-shadow:0 0 0 3px rgba(243,167,190,.22)}
     <div class="tiles">
       <button class="tile" data-goto="schedule" type="button"><span class="ti">📅</span><span><span class="tt">일정</span><span class="ts">12월 타임라인</span></span></button>
       <button class="tile" data-goto="news" type="button"><span class="ti">📰</span><span><span class="tt">뉴스 · 혜택</span><span class="ts">오늘 브리핑</span></span></button>
-      <button class="tile" data-goto="career" type="button"><span class="ti">💼</span><span><span class="tt">이직 · 서류</span><span class="ts">오늘 공고 12건</span></span></button>
+      <button class="tile" data-goto="career" type="button"><span class="ti">💼</span><span><span class="tt">이직 · 서류</span><span class="ts" id="kJobsTile">오늘 공고</span></span></button>
       <a class="tile" href="https://ohyaelim.github.io/movie_app_oyl/nagoya/" target="_blank" rel="noopener"><span class="ti">🗺️</span><span><span class="tt">나고야 앱</span><span class="ts">일정 · 지도</span></span></a>
     </div>
 
@@ -407,7 +407,7 @@ input:focus{border-color:#F3A7BE;box-shadow:0 0 0 3px rgba(243,167,190,.22)}
       <div style="font-size:12.5px;font-weight:800;letter-spacing:-.2px;margin-bottom:5px">🎀 지원의 한마디</div>
       <div style="font-size:12px;color:#7C6A62;line-height:1.6">일본 결제는 네이버페이 QR을 먼저 열고 결제하면 스탬프가 같이 쌓여요. 2차 고향사랑은 오브제(전남광주 남구)랑 아로마케어(청양) 중에 고르면 바로 진행할게요 — 12/31까지예요.</div>
     </div>
-    <p class="foot">날씨·미세먼지 출처 아래 표기 · 나머지는 12/01 오전 브리핑 기준이에요.
+    <p class="foot">날씨·미세먼지 출처 아래 표기 · 나머지는 <span id="footBase">최근 스캔</span> 기준이에요.
       <span class="attr" id="attrLine"></span>
     </p>
   </section>
@@ -571,6 +571,7 @@ input:focus{border-color:#F3A7BE;box-shadow:0 0 0 3px rgba(243,167,190,.22)}
 
     var jobCount = (DATA.jobScan.jobs || []).length;
     $('#kJobs').innerHTML = jobCount + '<span class="u">건</span>';
+    if ($('#kJobsTile')) $('#kJobsTile').textContent = '신규 ' + jobCount + ' · 임박 ' + (DATA.jobScan.urgent || []).length;
     $('#kJobsSub').textContent = '마감 임박 ' + (DATA.jobScan.urgent || []).length + '건 · ' + (DATA.jobScan.scannedAt || '').slice(11) + ' 스캔';
 
     // bubble
@@ -909,6 +910,7 @@ input:focus{border-color:#F3A7BE;box-shadow:0 0 0 3px rgba(243,167,190,.22)}
     renderCareer();
     initForm();
     $('#footTime').textContent = DATA.updatedLabel || '';
+    if ($('#footBase')) $('#footBase').textContent = DATA.updatedLabel || '최근 스캔';
     var hash = (location.hash || '').replace('#', '');
     if (['home', 'schedule', 'news', 'career'].indexOf(hash) !== -1) go(hash, true);
   }
