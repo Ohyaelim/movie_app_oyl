@@ -718,7 +718,9 @@ input:focus{border-color:#F3A7BE;box-shadow:0 0 0 3px rgba(243,167,190,.22)}
       top.innerHTML = '<span class="ntag">' + esc(n.icon || '') + ' ' + esc(n.tag) + '</span>';
       card.appendChild(top);
       card.appendChild(el('div', 'ntitle', n.title));
-      card.appendChild(el('div', 'nbody', n.body));
+      var nb = el('div', 'nbody');
+      nb.innerHTML = esc(n.body).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+      card.appendChild(nb);
       if (n.foot) {
         var f = el('div', 'nfoot', n.foot);
         card.appendChild(f);
