@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13T10:00:00+09:00",
- "updatedLabel": "12.13 10:00",
+ "updated": "2026-12-14T10:00:00+09:00",
+ "updatedLabel": "12.14 10:00",
  "owner": "오예림",
  "assistant": "지원",
  "anniversary": {
@@ -34,197 +34,242 @@
   ]
  },
  "jobScan": {
-  "scannedAt": "2026-12-13 10:00",
-  "newCount": 5,
-  "urgentCount": 5,
+  "scannedAt": "2026-12-14 10:00",
+  "newCount": 6,
+  "urgentCount": 8,
   "jobs": [
    {
-    "company": "토스페이먼츠",
-    "title": "Information Security Manager",
-    "group": "fintech",
-    "terms": [
-     "최소 1년+",
-     "서울",
-     "전자금융 규제"
-    ],
-    "due": "상시 · 12/12 게시",
-    "note": "★★ Security Policy Team · 요건이 '관련 경험 최소 1년 이상'으로 문턱 낮음 · ISMS·ISO27001·PCI-DSS 심사 대응, 취약점 분석·평가, 신규 서비스·클라우드/SaaS/AI 보안성 검토, 전자금융거래법 준거성 · 'Public·Private 클라우드 인프라 이해' 우대 · 지원자 25명 미만",
-    "star": true,
-    "link": "https://www.linkedin.com/jobs/view/4484583564"
-   },
-   {
-    "company": "SK쉴더스",
-    "title": "[EQST Lab] AI 보안 연구원",
+    "company": "CJ올리브영",
+    "title": "SRE",
     "group": "enterprise",
     "terms": [
      "표기 없음",
-     "성남 분당",
-     "~12/21"
-    ],
-    "due": "~12/21 23:59",
-    "note": "★ EQST Lab AI 파트 · 생성AI·AI Agent·LLM 취약점 분석, AI Security/Safety Red Teaming, MCP·RAG 위협 분석, Python PoC · 단 취약점 발굴·리버싱 연구 색채가 강함 · 25명 미만",
-    "star": true,
-    "link": "https://career.rememberapp.co.kr/job/posting/347322"
-   },
-   {
-    "company": "Elastic",
-    "title": "Principal Solution Architect (Partner SA)",
-    "group": "vendor",
-    "terms": [
-     "5년+",
      "서울",
-     "영어"
+     "지원자 200+"
     ],
-    "due": "상시 · 12/12 게시",
-    "note": "★경계 Security·Observability·AI 도메인 기술 솔루션 5년+ → 4년 9개월로 2.5개월 부족 · 파트너 SI·MSSP 기술 역량 육성·파이프라인 목표 · Principal 직급, 영어 전제",
+    "due": "상시 · 12/13 게시",
+    "note": "★★ 옴니채널·글로벌 매장 시스템 SRE · 연차 숫자 요건 없음 · AWS/GCP/OCI 구축·설계·운영, 클라우드-IDC 전용선 연동과 네트워크 아키텍처(VPC·라우팅·VPN·Direct Connect)·DR 설계, 대규모 트래픽 모니터링·장애 대응 · 우대: 컨테이너 오케스트레이션 설계/운영, IaC · 경력 정면 일치",
     "star": true,
-    "link": "https://www.linkedin.com/jobs/view/4492966000"
+    "link": "https://www.linkedin.com/jobs/view/4404075794"
    },
    {
-    "company": "토스증권",
-    "title": "Systems Engineer",
+    "company": "롯데이노베이트",
+    "title": "[보안] SOC 운영 인프라 운영",
+    "group": "enterprise",
+    "terms": [
+     "3~6년",
+     "금천",
+     "~12/31"
+    ],
+    "due": "~12/31 23:59",
+    "note": "★ 보안플랫폼팀 · 요건 3~6년으로 충족 · 정보보호 규정·ISMS-P/ISO 인증기준 이해, 보안시스템 설치·구성, 정보보안 아키텍처 분석, 장애대응 · 오늘 마감이던 원티드 401809와 별개로 12/31까지 새로 올라온 재공고",
+    "star": true,
+    "link": "https://career.rememberapp.co.kr/job/posting/360803"
+   },
+   {
+    "company": "롯데이노베이트",
+    "title": "[보안] 취약점진단 수행",
+    "group": "enterprise",
+    "terms": [
+     "2~10년",
+     "금천",
+     "~12/31"
+    ],
+    "due": "~12/31 23:59",
+    "note": "★ 보안 취약점 분석·대응, 자동화 스크립트 작성, 모의해킹/침투 수행, 정보통신기반시설 취약점 분석·평가 · 요건 2~10년 충족 · 12/31 마감 재공고",
+    "star": true,
+    "link": "https://career.rememberapp.co.kr/job/posting/360787"
+   },
+   {
+    "company": "롯데이노베이트",
+    "title": "[보안직무] 관제·CERT분석",
+    "group": "enterprise",
+    "terms": [
+     "2~10년",
+     "금천",
+     "~12/31"
+    ],
+    "due": "~12/31 23:59",
+    "note": "★ 보안관제·보안운영 3년 이상, AWS/FW/IPS/WAF/DDoS/APT/EDR 이벤트·로그 분석, SIEM 쿼리 추적 · 다만 24X365 교대근무 가능자 조건 · 12/31 마감 재공고",
+    "star": true,
+    "link": "https://career.rememberapp.co.kr/job/posting/360790"
+   },
+   {
+    "company": "토스뱅크",
+    "title": "Security Researcher (취약점진단·모의해킹)",
     "group": "fintech",
     "terms": [
      "연차 표기 없음",
      "서울",
-     "온프렘+클라우드"
+     "지원자 93"
     ],
-    "due": "상시 · 12/12 게시",
-    "note": "★ '경력 기간보다 해결한 문제를 중시' · Linux/OS/SAN/스토리지·백업 설계·운영, 온프레미스 GPU 클러스터 구축·운영, 장애 근본원인 분석, Shell/Python/Go 자동화 · 클라우드 비중은 낮고 시스템 색채 · 지원자 58명",
+    "due": "상시 · 12/13 게시",
+    "note": "★ Security Red Team · 인프라(서버·네트워크·DBMS) 취약점 진단, 전자금융기반시설·주요정보통신기반시설 취약점 분석·평가, 자체 진단 도구 개발(Python/Django·Shell) · 결은 진단·모의해킹 쪽이라 클라우드 SA 경력과 부분 일치",
     "star": true,
-    "link": "https://www.linkedin.com/jobs/view/4467512318"
+    "link": "https://www.linkedin.com/jobs/view/4439985035"
    },
    {
-    "company": "Penguin Solutions",
-    "title": "Sr. DevOps Engineer",
-    "group": "vendor",
+    "company": "토스증권",
+    "title": "IDC Infrastructure Engineer (Network & System)",
+    "group": "fintech",
     "terms": [
-     "성남",
-     "AI 팩토리",
-     "영어"
+     "네트워크 5년+",
+     "IDC 상주",
+     "경계"
     ],
-    "due": "상시 · 12/12 게시",
-    "note": "★ Nasdaq PENG · AI Factory Managed Services 원격 Linux 운영 · 연차 요건은 본문 절단으로 미확인 · 지원자 42명",
-    "star": true,
-    "link": "https://www.linkedin.com/jobs/view/4440523316"
+    "due": "상시 · 12/13 게시",
+    "note": "경계 Spinc-Leaf·NIC·광모듈 등 IDC 네트워크 HW 아키텍처 중심이고 'IDC 등 대규모 인프라 5년 이상' 요건 → 4년 9개월로 2.5개월 부족 · 주 근무지가 데이터센터, 클라우드 비중 낮음 · 지원자 82",
+    "star": false,
+    "link": "https://www.linkedin.com/jobs/view/4429364048"
    }
   ],
   "urgent": [
-   {
-    "company": "케이뱅크",
-    "title": "SRE 엔지니어",
-    "terms": [
-     "3~13년",
-     "강남",
-     "23:30"
-    ],
-    "due": "오늘 마감",
-    "dueDate": "2026-12-13",
-    "link": "https://career.rememberapp.co.kr/job/posting/357218"
-   },
-   {
-    "company": "오케이포스",
-    "title": "사내 보안 및 IT 기획",
-    "terms": [
-     "3~8년",
-     "강남"
-    ],
-    "due": "오늘 마감",
-    "dueDate": "2026-12-13",
-    "link": "https://www.wanted.co.kr/wd/400840"
-   },
-   {
-    "company": "롯데이노베이트",
-    "title": "보안 3건 — SOC운영·CERT분석·Security",
-    "terms": [
-     "금천",
-     "3건"
-    ],
-    "due": "내일 (D-1)",
-    "dueDate": "2026-12-14",
-    "link": "https://www.wanted.co.kr/wd/401809"
-   },
    {
     "company": "시큐아이",
     "title": "보안컨설팅",
     "terms": [
      "5년+",
      "용인",
-     "경계"
+     "23:00"
     ],
-    "due": "내일 (D-1)",
+    "due": "오늘 마감",
     "dueDate": "2026-12-14",
     "link": "https://career.rememberapp.co.kr/job/posting/358356"
    },
    {
-    "company": "12/16 마감 4건",
-    "title": "지마켓 AX FDE · 카뱅 ClickHouse · LG유플러스 · 교원",
+    "company": "롯데이노베이트",
+    "title": "보안 3건 — SOC운영·CERT분석·Security(칠성IS)",
     "terms": [
-     "12/16",
-     "4건",
-     "D-3"
+     "금천",
+     "3건",
+     "active"
     ],
-    "due": "D-3",
+    "due": "오늘 마감",
+    "dueDate": "2026-12-14",
+    "link": "https://www.wanted.co.kr/wd/401809"
+   },
+   {
+    "company": "카카오게임즈",
+    "title": "게임보안 담당자",
+    "terms": [
+     "1년+",
+     "분당",
+     "리버싱"
+    ],
+    "due": "내일 (D-1)",
+    "dueDate": "2026-12-15",
+    "link": "https://career.rememberapp.co.kr/job/posting/360263"
+   },
+   {
+    "company": "지마켓",
+    "title": "AX Engineer (FDE)",
+    "terms": [
+     "5~10년",
+     "성수",
+     "경계"
+    ],
+    "due": "D-2 (12/16)",
     "dueDate": "2026-12-16",
     "link": "https://www.wanted.co.kr/wd/401343"
+   },
+   {
+    "company": "카카오뱅크",
+    "title": "ClickHouse 엔지니어",
+    "terms": [
+     "3년+",
+     "판교",
+     "active"
+    ],
+    "due": "D-2 (12/16)",
+    "dueDate": "2026-12-16",
+    "link": "https://www.wanted.co.kr/wd/401358"
+   },
+   {
+    "company": "LG유플러스",
+    "title": "정보보안 컨설팅 및 제안",
+    "terms": [
+     "4년+",
+     "강서",
+     "충족"
+    ],
+    "due": "D-2 (12/16) 23:00",
+    "dueDate": "2026-12-16",
+    "link": "https://career.rememberapp.co.kr/job/posting/359110"
+   },
+   {
+    "company": "교원그룹",
+    "title": "정보보안기획",
+    "terms": [
+     "4~12년",
+     "종로",
+     "충족"
+    ],
+    "due": "D-2 (12/16) 23:00",
+    "dueDate": "2026-12-16",
+    "link": "https://career.rememberapp.co.kr/job/posting/360003"
+   },
+   {
+    "company": "HD한국조선해양",
+    "title": "AI 보안 거버넌스·보안관제·DevSecOps 4건",
+    "terms": [
+     "5년+",
+     "분당",
+     "4건"
+    ],
+    "due": "D-3 (12/17)",
+    "dueDate": "2026-12-17",
+    "link": "https://career.rememberapp.co.kr/job/posting/358892"
    }
   ]
  },
  "events": [
   {
-   "id": "e35",
-   "date": "2026-12-13",
-   "title": "케이뱅크 SRE · 오케이포스 마감",
-   "note": "오늘(D-0) · 케이뱅크 3~13년 23:30(k8s 운영 3년+·프로덕션 버전 업그레이드 필수) · 오케이포스 3~8년 사내 보안·IT 기획 · 둘 다 원문 접수 중",
-   "tag": "마감"
-  },
-  {
    "id": "e22",
    "date": "2026-12-14",
    "title": "롯데이노베이트 보안 3건 마감",
-   "note": "내일(D-1) · SOC운영 인프라·CERT분석·Security(칠성IS) · 원티드 401809·401808·401803 · 셋 다 active",
+   "note": "오늘(D-0) · SOC운영 인프라·CERT분석·Security(칠성IS) · 원티드 401809·401808·401803 셋 다 active · 같은 3개 직무가 12/31 마감으로도 새로 올라옴(리멤버 360803·360787·360790)",
    "tag": "마감"
   },
   {
    "id": "e44",
    "date": "2026-12-14",
    "title": "시큐아이 보안컨설팅 마감",
-   "note": "내일(D-1) · 5년+ 경계 · 용인 · 원문 D-1 접수 중",
+   "note": "오늘(D-0) 23:00 · 5년+ 경계 · 용인 · 원문 '오늘 마감' 접수 중",
    "tag": "마감"
   },
   {
    "id": "e36",
    "date": "2026-12-15",
    "title": "카카오게임즈 게임보안 마감",
-   "note": "D-2 · 1년+ · 분당 · 리버스 엔지니어링(IDA/Ghidra) 직무라 적합도 낮음",
+   "note": "내일(D-1) 23:59 · 1년+ · 분당 · 리버스 엔지니어링(IDA/Ghidra) 직무라 적합도 낮음",
    "tag": "마감"
   },
   {
    "id": "e14",
    "date": "2026-12-16",
    "title": "지마켓 AX Engineer 마감",
-   "note": "D-3 · FDE · 5~10년 · 성수 · 5년 요건 경계(4년 9개월)",
+   "note": "D-2 · FDE · 5~10년 · 성수 · 5년 요건 경계(4년 9개월)",
    "tag": "마감"
   },
   {
    "id": "e20",
    "date": "2026-12-16",
    "title": "카카오뱅크 ClickHouse 엔지니어 마감",
-   "note": "D-3 · 3년+ · 판교 · 금융권",
+   "note": "D-2 · 3년+ · 판교 · 금융권 · 원티드 active",
    "tag": "마감"
   },
   {
    "id": "e24",
    "date": "2026-12-16",
    "title": "LG유플러스 정보보안 컨설팅 마감",
-   "note": "D-3 · 4년+ 요건 충족 · 강서",
+   "note": "D-2 23:00 · 4년+ 요건 충족(4년 9개월) · 강서 · 원문 접수 중",
    "tag": "마감"
   },
   {
    "id": "e28",
    "date": "2026-12-17",
    "title": "HD한국조선해양 4건 마감",
-   "note": "12/20 → 12/17로 단축 · AI 보안 거버넌스·보안관제·DevSecOps",
+   "note": "D-3 · 12/20 → 12/17로 단축 · AI 보안 거버넌스·보안관제·SDV OT·DevSecOps 4건 모두 접수 중",
    "tag": "마감"
   },
   {
@@ -232,6 +277,13 @@
    "date": "2026-12-18",
    "title": "채널톡 DevOps·Security 마감",
    "note": "12/04에서 12/18로 연장 · 3~10년 · 3~8년",
+   "tag": "마감"
+  },
+  {
+   "id": "e46",
+   "date": "2026-12-18",
+   "title": "채널톡 CISO 지원 마감",
+   "note": "12/18 23:30 · 사내 정보보호·개인정보보호 5년+ 경계 · 강남",
    "tag": "마감"
   },
   {
@@ -290,6 +342,13 @@
    "tag": "혜택"
   },
   {
+   "id": "e45",
+   "date": "2026-12-31",
+   "title": "롯데이노베이트 보안 3건 재공고 마감",
+   "note": "3~6년 SOC운영 인프라 · 2~10년 취약점진단 · 2~10년 관제/CERT(교대) · 금천",
+   "tag": "마감"
+  },
+  {
    "id": "e39",
    "date": "2027-01-08",
    "title": "무하유 DevOps 재공고 마감",
@@ -336,30 +395,30 @@
   {
    "tag": "날씨",
    "icon": "☁️",
-   "title": "잠실 흐림 2~7°, 밤엔 이슬비",
-   "body": "잠실은 오늘 **흐림(낮 구름 많음, 강수확률 0%)**, 최저 2°·최고 7°예요. 지금 4°·습도 76%로 쌀쌀해요. **밤 11시부터 이슬비가 시작**(강수 49%)되니 늦게 들어오시면 우산을 챙기세요. **PM2.5 18㎍/㎥ '보통'**, PM10 23㎍/㎥ '좋음'(송파구 09:00). 내일은 이슬비 58%·4~7°예요.",
-   "foot": "Apple Weather · AirKorea(송파구) · 잠실 12/13"
+   "title": "잠실 흐림 3~7°, 이슬비 가능성",
+   "body": "잠실은 오늘 **흐림**에 최저 3°·최고 7°로 어제보다 쌀쌀해요. 낮 한때 **이슬비가 스칠 수 있으니** 우산 하나 챙기시는 게 좋아요. 공기는 아주 깨끗해요 — **송파구 PM10 5㎍/㎥·PM2.5 1㎍/㎥ '좋음'**.",
+   "foot": "Apple Weather · AirKorea(송파구) · 잠실 12/14"
   },
   {
    "tag": "이직",
-   "icon": "🛡️",
-   "title": "토스페이먼츠 InfoSec Manager — 요건 '최소 1년'",
-   "body": "오늘 새로 뜬 **토스페이먼츠 Information Security Manager**는 Security Policy Team으로, 요건이 **'관련 경험 최소 1년 이상'**이에요. ISMS·ISO27001·PCI-DSS 심사 대응, 신규 서비스·클라우드/SaaS/AI 보안성 검토, 전자금융거래법 준거성까지 맡고 **클라우드 인프라 이해를 우대**해요. 함께 **SK쉴더스 EQST Lab AI 보안 연구원(~12/21)**, **Elastic Partner SA(5년+ 경계)**, **토스증권 Systems Engineer(연차 요건 없음)** 도 눈에 띄어요.",
-   "foot": "12/13 10:00 스캔 · 리멤버 1 / 원티드 0 / 링크드인 28"
+   "icon": "🟢",
+   "title": "CJ올리브영 SRE — 요건 숫자 없이 경력 정면",
+   "body": "오늘 새로 뜬 **CJ올리브영 SRE**(12/13 게시·지원자 200+)가 이번 주 가장 잘 맞아요. 연차 숫자 요건 없이 **AWS/GCP/OCI 구축·설계·운영, 클라우드-IDC 전용선 연동과 VPC·라우팅·VPN·Direct Connect 네트워크 아키텍처, DR 설계, 대규모 트래픽 모니터링·장애 대응**을 봐요. 우대는 컨테이너 오케스트레이션과 IaC예요. 함께 **롯데이노베이트 보안 3건이 12/31 마감으로 새로 올라왔어요**(SOC운영 인프라 3~6년·취약점진단 2~10년·관제/CERT 2~10년).",
+   "foot": "12/14 10:00 스캔 · 리멤버 6 / 원티드 0 / 링크드인 28"
   },
   {
    "tag": "마감",
    "icon": "⏰",
-   "title": "오늘 케이뱅크 23:30·오케이포스, 내일 롯데이노베이트 3건",
-   "body": "**오늘(D-0) 케이뱅크 SRE(3~13년·23:30, k8s 운영 3년+·프로덕션 버전 업그레이드 필수)와 오케이포스(3~8년)**, **내일(D-1) 롯데이노베이트 보안 3건과 시큐아이(5년+ 경계)** 가 마감이에요. 12/16에는 지마켓 AX·카카오뱅크 ClickHouse·LG유플러스(4년+)·교원그룹(4년+) 4건이 몰려 있어요. 9건 모두 원문에서 접수 중인 걸 확인했어요.",
-   "foot": "12/13 09:55~10:00 원문 마감일 확인"
+   "title": "오늘 시큐아이 23:00·롯데이노베이트 3건, 12/16엔 4건",
+   "body": "**오늘(D-0)** 시큐아이 보안컨설팅(5년+ 경계·23:00)과 롯데이노베이트 원티드 3건이 마감이에요. **12/16(D-2)** 에 지마켓 AX FDE(5~10년 경계)·카카오뱅크 ClickHouse(3년+)·**LG유플러스 정보보안 컨설팅(4년+ 충족)**·교원그룹 정보보안기획(4~12년) 4건이 몰려 있고, **12/17(D-3)** HD한국조선해양 4건이 있어요. 8건 모두 원문에서 접수 중인 걸 확인했어요.",
+   "foot": "12/14 09:52~09:56 원문 마감일·공고 상태 확인"
   },
   {
    "tag": "이직",
    "icon": "🔍",
-   "title": "미확인 2건 정리 — NVIDIA 부적합, 토스증권 요건 없음",
-   "body": "계속 429로 막혔던 **NVIDIA Solutions Architect(Pre/Post-training)** 는 요건이 **MS/PhD + AI 모델 전체 수명주기 5년+** 라 이번엔 제외로 정리했어요(지원자 200+). 반대로 **토스증권 Systems Engineer** 는 '경력 기간보다 해결한 문제를 중시'로 **연차 요건이 없다**는 걸 확인했어요. CJ올리브영 IT기획·SoftwareOne Azure Engineer 본문은 오늘도 429로 미확인이에요.",
-   "foot": "12/13 링크드인 상세 · 429 재시도 포함"
+   "title": "경계로 정리한 3건 — 토스증권 IDC·채널톡 CISO·Anthropic",
+   "body": "**토스증권 IDC Infrastructure Engineer**는 IDC 네트워크 HW 아키텍처 중심에 '대규모 인프라 5년 이상' 요건이라 2.5개월 부족으로 **경계**. **채널톡 CISO**는 5년+ 사내 정보보호 실무·ISMS 대응·팀 빌딩이라 리더십 트랙이고, **Anthropic Manager, Applied AI Architect**는 프리세일즈 조직 관리자 포지션이에요. **토스뱅크 Security Researcher**는 취약점 진단·모의해킹(Red Team)이라 결이 조금 달라요.",
+   "foot": "12/14 링크드인 상세(429 재시도 포함)"
   }
  ],
  "benefits": [
