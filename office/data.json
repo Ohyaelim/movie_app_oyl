@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T10:00:00+09:00",
- "updatedLabel": "12.16 10:00",
+ "updated": "2026-12-17T10:00:00+09:00",
+ "updatedLabel": "12.17 10:00",
  "owner": "오예림",
  "assistant": "지원",
  "anniversary": {
@@ -34,186 +34,138 @@
   ]
  },
  "jobScan": {
-  "scannedAt": "2026-12-16 10:00",
+  "scannedAt": "2026-12-17 10:00",
   "newCount": 9,
-  "urgentCount": 7,
+  "urgentCount": 5,
   "jobs": [
    {
-    "company": "신한은행",
-    "title": "AI 보안(AX Security) 경력직",
+    "company": "채널톡",
+    "title": "DevOps Engineer (재공고)",
+    "group": "enterprise",
+    "terms": [
+     "3~10년",
+     "강남",
+     "~2027-01-15"
+    ],
+    "due": "~2027-01-15 23:59",
+    "note": "★★ 12/16 14:23 closed된 352558의 재공고(새 ID 361492) · Kubernetes 프로덕션 클러스터 운영·트러블슈팅 + Terraform IaC + 프로그래밍 언어 숙련 + CS 기초 — 요건 충족 · 마감이 2027-01-15로 연장",
+    "star": true,
+    "link": "https://career.rememberapp.co.kr/job/posting/361492"
+   },
+   {
+    "company": "채널톡",
+    "title": "DevOps Engineer, On-Premises",
+    "group": "enterprise",
+    "terms": [
+     "4~10년",
+     "강남",
+     "~2027-01-15"
+    ],
+    "due": "~2027-01-15 23:59",
+    "note": "★★ DevOps/인프라 4년 이상 · K8s 프로덕션 운영 · Helm chart 작성·관리 · Linux·네트워크(TCP/IP·DNS·TLS·프록시·LB·방화벽) · Terraform·Ansible · 전 계층 장애 원인 분석 · 고객사 인프라/보안 담당자 소통 및 고객사 출장 가능 — 요건 충족",
+    "star": true,
+    "link": "https://career.rememberapp.co.kr/job/posting/361493"
+   },
+   {
+    "company": "오케이포스",
+    "title": "인프라운영팀 보안 및 IT기획 담당자",
+    "group": "enterprise",
+    "terms": [
+     "3~8년",
+     "강남",
+     "~2027-01-03"
+    ],
+    "due": "~2027-01-03 23:59",
+    "note": "★ 12/13 마감 400840의 재공고 · 자사 서비스·사내 IT 운영 조직 3년 이상 실무(개발·인프라·보안·IT 기획 무관) · 법령·규정·기술 문서를 '할 일'로 정리, 부서 간 이슈 추적·완료 · 보안성 검토·IT 기획 트랙 — 요건 충족",
+    "star": true,
+    "link": "https://career.rememberapp.co.kr/job/posting/361467"
+   },
+   {
+    "company": "센트비",
+    "title": "Cybersecurity Engineering Manager",
     "group": "fintech",
     "terms": [
-     "3년+ 충족",
-     "중구 세종대로",
-     "~12/28 22:00"
-    ],
-    "due": "접수 12/14~12/28 22:00",
-    "note": "★★★ 어제 원문 미확인이던 자격요건 확인 완료 — 'AI 보안 통제 아키텍처 설계 및 보안 솔루션 운영 실무 경력 3년 이상'으로 요건 충족 · AI 정보보호 체계·전략 수립, AI 서비스·모델 보안 프로세스·솔루션 구축·운영, 클라우드 기반 플랫폼 보안 운영 · 우대: 클라우드 기반 AI/데이터 플랫폼 보안 경험, 금융 규제 · ⚠️ 정보보호 6개 분야 중복지원 불가(보안 인프라 아키텍트는 5년 이상) · 정규직(전문직)·정보보호본부",
-    "star": true,
-    "link": "https://shinhandigital.recruiter.co.kr/career/jobs/137336"
-   },
-   {
-    "company": "오픈소스컨설팅",
-    "title": "DevOps엔지니어",
-    "group": "enterprise",
-    "terms": [
-     "3~14년",
-     "강남 삼성동",
-     "상시"
-    ],
-    "due": "상시 · 12/15 게시",
-    "note": "★★ 컨테이너 환경 CI/CD 구축 경력 4년 이상 · GitHub/GitLab/Bitbucket + Jenkins 필수 · 솔루션 간 API 연동·Python/Shell 자동화 · 쿠버네티스 전문 컨설팅사 · 어제 검토한 403382(5~18년)와 별개 신규로 요건 3년으로 하향 · 요건 충족",
-    "star": true,
-    "link": "https://www.wanted.co.kr/wd/403386"
-   },
-   {
-    "company": "크래프트테크놀로지스",
-    "title": "Infra Engineer (Data ML Platform)",
-    "group": "enterprise",
-    "terms": [
-     "5~8년",
+     "3~8년",
      "영등포",
      "상시"
     ],
-    "due": "상시",
-    "note": "★★ K8s 서비스 배포·운영·장애 처리 + AWS VPC·IAM·컴퓨팅 + Terraform IaC + Python/Shell + Linux·TCP/IP·DNS·라우팅·VPN — JD가 경력과 정면 일치. 단 '직무 유관 5년 이상'이라 2.5개월 부족 경계 · 사무실·IDC 현장 작업 포함",
+    "due": "상시 · 9/10 등록분 첫 포착",
+    "note": "★ 인프라·네트워크·보안 운영 3~5년 · Linux 서버·방화벽·VPN 구조 · DLP·백신·PMS·MDM·접근통제·모니터링 솔루션 운영·개선 · 취약점 위험도 파악·개선 조치 — 보안 운영 결, 요건 충족",
     "star": true,
-    "link": "https://career.rememberapp.co.kr/job/posting/361177"
+    "link": "https://career.rememberapp.co.kr/job/posting/340085"
    },
    {
-    "company": "트러스트옵스랩스",
-    "title": "Forward Deployed Engineer",
+    "company": "티냅스",
+    "title": "AI Agent Engineer (FDE)",
     "group": "enterprise",
     "terms": [
-     "3~7년",
-     "성동 뚝섬",
+     "3년+",
+     "강남 삼성동",
      "상시"
     ],
     "due": "상시",
-    "note": "★ 백엔드·풀스택·시스템/인프라 3~7년 프로덕션 운영 + LLM·에이전트(CLI 에이전트·Tool Use·MCP·멀티에이전트) 실무 적용 경험 · 고객 대면 문제 구조화 — AI Agent 보안 스캐너 경험과 접점 · 요건 충족",
-    "star": true,
-    "link": "https://www.wanted.co.kr/wd/403283"
-   },
-   {
-    "company": "아타드",
-    "title": "클라우드 · DevOps 엔지니어",
-    "group": "enterprise",
-    "terms": [
-     "1년+",
-     "서초",
-     "~2027-01-05"
-    ],
-    "due": "~2027-01-05 23:59",
-    "note": "★ 클라우드 구축·운영·자동화 1년 이상 · AWS/Azure/GCP/OCI · Docker·K8s · Terraform·Ansible · ELK·Prometheus·Grafana · 비용·보안·운영 트레이드오프 설명력 강조 · 소규모 회사라 다운레벨 소지 · 요건 충족",
-    "star": true,
-    "link": "https://career.rememberapp.co.kr/job/posting/361333"
-   },
-   {
-    "company": "LG유플러스",
-    "title": "[정보보안센터] 침해사고 예방 및 대응",
-    "group": "enterprise",
-    "terms": [
-     "5년+",
-     "서울",
-     "~2027-01-04"
-    ],
-    "due": "~2027-01-04 23:00",
-    "note": "통신사 보안센터 신규(12/15 게시) · 다만 요건이 '개인정보보호 관리체계 관련 직무 5년 이상'·개인정보보호법·AI기본법 거버넌스라 개인정보 트랙 · 5년 요건 경계",
+    "note": "★ LLM 기반 AI Agent·RAG를 실제 서비스·고객 환경에 적용한 경험, 고객 요구사항을 일정 안에 결과로 만드는 경험 · AI Agent 보안 스캐너 경험과 접점 · ⚠️ 고객사 현장 상주 근무 상시 가능 조건 — 상주 경계",
     "star": false,
-    "link": "https://career.rememberapp.co.kr/job/posting/311172"
+    "link": "https://career.rememberapp.co.kr/job/posting/361578"
    },
    {
-    "company": "토스플레이스",
-    "title": "Security Engineer (이벤트 분석/위협 대응)",
+    "company": "미래에셋증권",
+    "title": "정보보호 경력직 — Specialist",
     "group": "fintech",
     "terms": [
-     "5~15년",
-     "서초",
-     "~2027-01-10"
+     "요건 미확인",
+     "서울",
+     "12/16 게시"
     ],
-    "due": "~2027-01-10",
-    "note": "인하우스 위협 탐지·대응/CERT, 보안관제체계 구축 5년 이상 · 탐지 룰·시나리오 직접 설계 — 보안관제 결이라 경계 · 같은 팀 Security Researcher(403375)·Privacy Manager(403376)도 신규",
+    "due": "요건·마감 미확인",
+    "note": "금융사 신규(12/16 게시) · 링크드인 상세 API 429로 자격요건·마감일 원문 미확인 — 확인 필요",
     "star": false,
-    "link": "https://www.wanted.co.kr/wd/403374"
+    "link": "https://www.linkedin.com/jobs/view/4492151083"
    },
    {
-    "company": "오늘의집",
-    "title": "AI 보안전문가(Red)",
+    "company": "TVING",
+    "title": "보안정책 및 Compliance 담당",
     "group": "enterprise",
     "terms": [
-     "5년+",
+     "요건 미확인",
      "서울",
-     "수시"
+     "12/16 게시"
     ],
-    "due": "수시 채용",
-    "note": "LLM·AI 에이전트 모의해킹(프롬프트 인젝션·데이터 유출)·RAG/MCP/도구 호출 구조 점검·AI 보안 평가 기준 수립 — AI 보안 접점은 크지만 5년 이상 모의해킹·취약점 진단 경력 요구 · 경계",
+    "due": "요건·마감 미확인",
+    "note": "12/16 게시 신규 · TVING DevOps/SRE와 같은 회사(공고에 진행 중 공고 중복지원 불가 명시) · 상세 429로 요건·마감 미확인",
     "star": false,
-    "link": "https://www.linkedin.com/jobs/view/4493994368"
+    "link": "https://www.linkedin.com/jobs/view/4493406861"
    },
    {
-    "company": "CJ올리브네트웍스",
-    "title": "네트워크/OT 보안 엔지니어",
-    "group": "enterprise",
+    "company": "GitLab",
+    "title": "Senior Solutions Architect (South Korea)",
+    "group": "vendor",
     "terms": [
-     "5년+",
-     "서울",
-     "경력"
+     "연차 미확인",
+     "대한민국",
+     "18시간 전"
     ],
-    "due": "수시",
-    "note": "대규모 네트워크보안·OT 보안 설계·운영 5년 이상 · DDoS·IPS·WAF 등 장비 운영, IEC 62443 우대 — 네트워크/OT 장비 결 · 경계",
+    "due": "게시 18시간 전 · 25명 미만",
+    "note": "AI-powered DevSecOps 플랫폼 프리세일즈 SA · 대기업(Chaebol) 고객 경험 우대 · 연차 요건은 본문 절단으로 미확인",
     "star": false,
-    "link": "https://www.linkedin.com/jobs/view/4449982961"
+    "link": "https://www.linkedin.com/jobs/view/4503036908"
+   },
+   {
+    "company": "넷앱",
+    "title": "AI Solutions Architect (APAC)",
+    "group": "vendor",
+    "terms": [
+     "연차 미확인",
+     "서울",
+     "17시간 전"
+    ],
+    "due": "게시 17시간 전 · 25명 미만",
+    "note": "AI 인프라·데이터 프리세일즈 SA · 인프라·DB·코딩 기술 배경 필수 · 연차 요건 미확인",
+    "star": false,
+    "link": "https://www.linkedin.com/jobs/view/4503039922"
    }
   ],
   "urgent": [
-   {
-    "company": "LG유플러스",
-    "title": "정보보안 컨설팅 및 제안",
-    "terms": [
-     "4년+",
-     "강서",
-     "충족"
-    ],
-    "due": "오늘 (D-0) 23:00",
-    "dueDate": "2026-12-16",
-    "link": "https://career.rememberapp.co.kr/job/posting/359110"
-   },
-   {
-    "company": "교원그룹",
-    "title": "정보보안기획",
-    "terms": [
-     "4~12년",
-     "종로",
-     "충족"
-    ],
-    "due": "오늘 (D-0) 23:00",
-    "dueDate": "2026-12-16",
-    "link": "https://career.rememberapp.co.kr/job/posting/360003"
-   },
-   {
-    "company": "카카오뱅크",
-    "title": "ClickHouse 엔지니어",
-    "terms": [
-     "3년+",
-     "판교",
-     "충족"
-    ],
-    "due": "오늘 (D-0)",
-    "dueDate": "2026-12-16",
-    "link": "https://www.wanted.co.kr/wd/401358"
-   },
-   {
-    "company": "지마켓",
-    "title": "AX Engineer (FDE)",
-    "terms": [
-     "5~10년",
-     "성수",
-     "경계"
-    ],
-    "due": "오늘 (D-0)",
-    "dueDate": "2026-12-16",
-    "link": "https://www.wanted.co.kr/wd/401343"
-   },
    {
     "company": "HD한국조선해양",
     "title": "AI 보안 거버넌스·보안관제·SDV OT·DevSecOps 4건",
@@ -222,91 +174,80 @@
      "분당",
      "4건"
     ],
-    "due": "내일 (D-1)",
+    "due": "오늘 (D-0) 23:59",
     "dueDate": "2026-12-17",
     "link": "https://career.rememberapp.co.kr/job/posting/358892"
    },
    {
-    "company": "채널톡",
-    "title": "DevOps Engineer",
+    "company": "크몽",
+    "title": "정보보안 담당자",
     "terms": [
-     "3~10년",
-     "강남",
-     "충족"
+     "5~8년",
+     "서초",
+     "경계"
     ],
-    "due": "D-2 (12/18)",
-    "dueDate": "2026-12-18",
-    "link": "https://career.rememberapp.co.kr/job/posting/352558"
+    "due": "D-3 (12/20) 23:59",
+    "dueDate": "2026-12-20",
+    "link": "https://career.rememberapp.co.kr/job/posting/359560"
    },
    {
-    "company": "채널톡",
-    "title": "Security Engineer",
+    "company": "TVING",
+    "title": "DevOps/SRE Engineer",
     "terms": [
-     "3~8년",
-     "강남",
+     "3년+",
+     "강남 선릉",
      "충족"
     ],
-    "due": "D-2 (12/18)",
-    "dueDate": "2026-12-18",
-    "link": "https://career.rememberapp.co.kr/job/posting/349137"
+    "due": "D-3 (12/20) 23:00",
+    "dueDate": "2026-12-20",
+    "link": "https://www.linkedin.com/jobs/view/4498049142"
+   },
+   {
+    "company": "신성통상",
+    "title": "굿웨어몰 클라우드 운영 엔지니어",
+    "terms": [
+     "2~7년",
+     "서울",
+     "충족"
+    ],
+    "due": "D-3 (12/20) 23:59",
+    "dueDate": "2026-12-20",
+    "link": "https://career.rememberapp.co.kr/job/posting/360243"
+   },
+   {
+    "company": "SK ecoplant",
+    "title": "사내 정보보호 담당자 (물리+IT보안)",
+    "terms": [
+     "3년+",
+     "종로",
+     "물리+IT"
+    ],
+    "due": "D-3 (12/20)",
+    "dueDate": "2026-12-20",
+    "link": "https://www.wanted.co.kr/wd/403180"
    }
   ]
  },
  "events": [
   {
-   "id": "e14",
-   "date": "2026-12-16",
-   "title": "지마켓 AX Engineer 마감",
-   "note": "오늘(D-0) 마감 · FDE · 5~10년 · 성수 · 5년 요건 경계(4년 10개월) · 원티드 active 확인",
-   "tag": "마감"
-  },
-  {
-   "id": "e20",
-   "date": "2026-12-16",
-   "title": "카카오뱅크 ClickHouse 엔지니어 마감",
-   "note": "오늘(D-0) 마감 · 3년+ · 판교 · 요건 충족 · 원티드 active 확인",
-   "tag": "마감"
-  },
-  {
-   "id": "e24",
-   "date": "2026-12-16",
-   "title": "LG유플러스 정보보안 컨설팅 마감",
-   "note": "오늘(D-0) 23:00 마감 · 4년+ · 강서 · 요건 충족 · 페이지 '오늘 마감' 접수 중",
-   "tag": "마감"
-  },
-  {
-   "id": "e53",
-   "date": "2026-12-16",
-   "title": "교원그룹 정보보안기획 마감",
-   "note": "오늘(D-0) 23:00 · 4~12년 · 종로 · 요건 충족 · 정보보호 관리체계 심사 대응·AI 보안 위협 대응 · 페이지 '오늘 마감'",
-   "tag": "마감"
-  },
-  {
    "id": "e28",
    "date": "2026-12-17",
    "title": "HD한국조선해양 4건 마감",
-   "note": "내일(D-1) · 12/20 → 12/17 단축 · AI 보안 거버넌스 5년+·보안관제 5년+·SDV OT 7년+·DevSecOps 5년+ (네 건 모두 5년 이상 요건) · 전부 접수 중",
+   "note": "오늘(D-0) 23:59 · AI 보안 거버넌스 5년+·보안관제 5년+·SDV OT 7년+·DevSecOps 5년+ (네 건 모두 5년 이상 요건) · 페이지 '오늘 마감' 접수 중",
    "tag": "마감"
   },
   {
-   "id": "e23",
-   "date": "2026-12-18",
-   "title": "채널톡 DevOps·Security 마감",
-   "note": "D-2 · DevOps 3~10년·Security 3~8년 · 둘 다 요건 충족 · 접수 중",
-   "tag": "마감"
-  },
-  {
-   "id": "e46",
-   "date": "2026-12-18",
-   "title": "채널톡 CISO 지원 마감",
-   "note": "D-2 23:30 · 5년+ 사내 정보보호·ISMS·팀빌딩 · 경계",
-   "tag": "마감"
+   "id": "e57",
+   "date": "2026-12-17",
+   "title": "KBS 더 시즌즈 방청 당첨 발표 (17:00 이후)",
+   "note": "2026 KBS 라이브 뮤직 프로젝트 더 시즌즈 #9 <성시경의 고막남친> 크리스마스 특집 · 12/22(화) 19:00 KBS 신관공개홀 · 2인 1매 지정석 접수 · 당첨자에게 등록 연락처 문자 발표",
+   "tag": "일정"
   },
   {
    "id": "e30",
    "date": "2026-12-20",
    "title": "크몽 정보보안·TVING DevOps/SRE 마감",
-   "note": "크몽 5~8년 서초 · TVING 3년+ 선릉 · SK ecoplant 사내 정보보호 3년+(물리+IT보안) · 12/20 23:00"
+   "note": "D-3 · 크몽 5~8년 경계 · TVING 3년+ 충족 · 신성통상 2~7년 충족 · SK ecoplant 3년+ · 12/20 23:00 — 넷 다 접수 중"
   },
   {
    "id": "e37",
@@ -358,6 +299,13 @@
    "tag": "마감"
   },
   {
+   "id": "e46",
+   "date": "2026-12-31",
+   "title": "채널톡 CISO 지원 마감",
+   "note": "23:30 · 5년+·정보보호/IT 10년 요건 경계 · 12/18 → 12/31 연장",
+   "tag": "마감"
+  },
+  {
    "id": "e16",
    "date": "2026-12-31",
    "title": "고향사랑기부 2차 마감",
@@ -376,6 +324,20 @@
    "date": "2026-12-31",
    "title": "롯데이노베이트 보안 3건 재공고 마감",
    "note": "3~6년 SOC운영 인프라 · 2~10년 취약점진단 · 2~10년 관제/CERT(교대) · 금천 · 원티드 12/14분은 종료",
+   "tag": "마감"
+  },
+  {
+   "id": "e60",
+   "date": "2026-12-31",
+   "title": "채널톡 Security Engineer 마감 (연장)",
+   "note": "3~8년 충족 · AWS 보안 운영(IAM·VPC)·보안 업무 코드 자동화 · 12/18 → 12/31 23:59 연장",
+   "tag": "마감"
+  },
+  {
+   "id": "e58",
+   "date": "2027-01-03",
+   "title": "오케이포스 보안·IT기획 담당자 마감",
+   "note": "3~8년 · 강남 · 12/13 400840 재공고 · 요건 충족",
    "tag": "마감"
   },
   {
@@ -435,6 +397,13 @@
    "tag": "마감"
   },
   {
+   "id": "e23",
+   "date": "2027-01-15",
+   "title": "채널톡 DevOps 2건 마감 (재공고)",
+   "note": "352558 closed → 361492 DevOps(3~10년)·361493 On-Premises(4~10년) 재공고 · ~2027-01-15 23:59 · 요건 충족",
+   "tag": "마감"
+  },
+  {
    "id": "e40",
    "date": "2027-01-28",
    "title": "SK inc.(AX) AI Security 마감",
@@ -466,31 +435,31 @@
  "news": [
   {
    "tag": "날씨",
-   "icon": "🌧️",
-   "title": "잠실 이슬비 4~6°, 오후엔 제법 오는 비",
-   "body": "10시 현재 **이슬비에 4°·체감 3°**(습도 85%)예요. 오늘 최저 4°·최고 6°, **하루 강수확률 100%**로 낮(10~18시) 98%예요. 시간대별로는 09~14시가 이슬비, **15~19시가 비(강수 79~82%)**로 가장 세요 — 퇴근길 우산 챙기세요. 미세먼지는 깨끗해요 — **송파구 PM10 9㎍/㎥·PM2.5 7㎍/㎥ '좋음'**(09:00). **내일도 비 96%에 2~6°**, 모레(12/18)는 구름 많고 -3~2°로 급격히 추워져요.",
-   "foot": "Apple Weather · AirKorea(송파구) · 잠실 12/16"
+   "icon": "🌫️",
+   "title": "잠실 아침 이슬비 지나고 흐림 4~6°, 미세먼지 좋음",
+   "body": "아침에 내리던 **이슬비는 곧 그치고 낮은 흐린 하늘**이에요. 오늘 최저 4°·최고 6°로 어제와 비슷하고, 바람은 약해 체감도 크게 떨어지지 않아요. 미세먼지는 아주 깨끗해요 — **송파구 PM10 4㎍/㎥·PM2.5 3㎍/㎥ '좋음'**(09:00). 내일(12/18)부터는 기온이 뚝 떨어지니 외투 꼭 챙기세요.",
+   "foot": "Apple Weather · AirKorea(송파구) · 잠실 12/17"
   },
   {
    "tag": "이직",
    "icon": "🟢",
-   "title": "신규 9건 — 신한은행 AI 보안 요건 충족 확인",
-   "body": "어제 원문을 못 읽었던 **신한은행 AI 보안(AX Security)**의 자격요건을 채용 사이트에서 확인했어요 — **'AI 보안 통제 아키텍처 설계 및 보안 솔루션 운영 실무 경력 3년 이상'으로 요건 충족**이고, 업무가 AI 서비스·모델 보안 프로세스와 **클라우드 기반 플랫폼 보안 운영**이라 경력과 정면으로 맞아요(~12/28 22:00, 중구, 정규직 전문직, 6개 분야 중복지원 불가). 함께 뜬 신규는 **오픈소스컨설팅 DevOps엔지니어**(3~14년·상시·삼성동, 컨테이너 CI/CD 4년+·Jenkins → 요건 충족), **크래프트테크놀로지스 Infra Engineer**(5~8년·영등포, K8s·AWS VPC/IAM·Terraform — JD 정면 일치, 5년 요건 2.5개월 부족), **트러스트옵스랩스 FDE**(3~7년, LLM·MCP 실무), 아타드 클라우드·DevOps(~2027-01-05), LG유플러스 보안센터(~2027-01-04), 토스플레이스 보안 2건(~2027-01-10)이에요.",
-   "foot": "12/16 10:00 스캔 · 리멤버 398 / 원티드 185 / 링크드인 39 · 신한은행 원문 확인"
+   "title": "채널톡 DevOps 재공고·On-Premises 신규 — 요건 충족",
+   "body": "어제 D-1이던 **채널톡 DevOps**가 12/16 14:23 마감되고 **새 ID로 재공고**됐어요 — DevOps(3~10년)와 **On-Premises(4~10년, Helm·Linux 네트워크·고객사 출장)** 모두 **~2027-01-15**까지 열려 있고 요건 충족이에요. **채널톡 Security는 12/31로 연장**(CISO도 12/31). 함께 **오케이포스 보안·IT기획**(3~8년, ~2027-01-03, 재공고), **센트비 Cybersecurity Engineering Manager**(3~8년, 영등포), **티냅스 AI Agent FDE**(상주 조건 경계)가 새로 떴고, 금융권은 **미래에셋증권 정보보호 Specialist**, 벤더는 **GitLab Senior SA**·**넷앱 AI SA**·Databricks SA가 올라왔어요(셋 다 요건 미확인).",
+   "foot": "12/17 10:00 스캔 · 리멤버 407 / 원티드 214 / 링크드인 40"
   },
   {
    "tag": "마감",
    "icon": "⏰",
-   "title": "오늘 4건 마감 — 넷 다 접수 중",
-   "body": "**오늘(D-0)** 마감은 **LG유플러스 정보보안 컨설팅·제안**(4년+ 충족, 23:00), **교원그룹 정보보안기획**(4~12년 충족, 23:00), **카카오뱅크 ClickHouse 엔지니어**(3년+ 충족), **지마켓 AX FDE**(5~10년 경계)예요 — 네 건 모두 원문에서 접수 중으로 확인했어요. **내일(12/17)** HD한국조선해양 4건, **12/18** 채널톡 DevOps(3~10년)·Security(3~8년)는 요건 충족이에요. 12/15 카카오게임즈는 종료됐어요.",
-   "foot": "12/16 원문 확인 · 리멤버·원티드"
+   "title": "오늘 HD한국조선해양 4건 마감, 12/20 넷은 D-3",
+   "body": "어제 마감한 **LG유플러스·교원그룹·카카오뱅크 ClickHouse·지마켓 AX 4건은 모두 종료**됐어요. **오늘(D-0) 23:59** 마감은 **HD한국조선해양 4건**(AI 보안 거버넌스·보안관제·DevSecOps·SDV OT — 모두 5년 이상 요건 경계, 페이지 '오늘 마감' 접수 중)이에요. **12/20(D-3)**에는 **크몽**(5~8년 경계)·**TVING DevOps/SRE**(3년+ 충족)·**신성통상 클라우드 운영**(2~7년 충족)·**SK ecoplant**(3년+)가 접수 중이에요.",
+   "foot": "12/17 원문 확인 · 리멤버·원티드·링크드인"
   },
   {
-   "tag": "데이트",
-   "icon": "🎂",
-   "title": "크리스마스이브는 눈발 0~5°, 클래스 시간엔 비 없음",
-   "body": "12/24(목) 잠실은 **최저 0°·최고 5°에 눈발(Flurries) 30%**인데, **낮 시간대(케이크 클래스 12:00~13:40)는 구름 많고 강수 0%**예요. 눈발은 밤에 몰려 있어서 **캠백 포토부스 → 버터플레이어 클래스 → 저녁** 동선에 우산 부담은 적어 보여요. 다만 0°까지 떨어지니 **따뜻한 외투**는 꼭 챙기세요. 12/25는 이슬비 60%에 -5°까지 내려가요.",
-   "foot": "Apple Weather · 잠실 12/24 예보(12/16 10시 기준)"
+   "tag": "KBS",
+   "icon": "🎤",
+   "title": "오늘 오후 5시, 더 시즌즈 방청 당첨 발표",
+   "body": "**오늘 17:00 이후** KBS <더 시즌즈 #9 성시경의 고막남친> 크리스마스 특집(12/22 화 19:00 KBS 신관공개홀) **방청 당첨자가 등록 연락처 문자로 발표**돼요. 2인 1매 지정석으로 접수했으니 오후 5시 이후 **문자함을 확인**해 주세요.",
+   "foot": "2026 KBS 라이브 뮤직 프로젝트 더 시즌즈 · 접수 12/15"
   }
  ],
  "benefits": [
