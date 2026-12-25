@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T10:00:00+09:00",
- "updatedLabel": "12.24 10:00",
+ "updated": "2026-12-25T10:00:00+09:00",
+ "updatedLabel": "12.25 10:00",
  "owner": "오예림",
  "assistant": "지원",
  "anniversary": {
@@ -34,121 +34,107 @@
   ]
  },
  "jobScan": {
-  "scannedAt": "2026-12-24 10:00",
-  "newCount": 8,
-  "urgentCount": 2,
+  "scannedAt": "2026-12-25 10:00",
+  "newCount": 7,
+  "urgentCount": 6,
   "jobs": [
    {
-    "company": "케이뱅크",
-    "title": "SRE 엔지니어",
-    "group": "fintech",
-    "terms": [
-     "3~13년",
-     "중구",
-     "~2027-01-06"
-    ],
-    "due": "~2027-01-06",
-    "note": "★★ 신규 · k8s 운영 3년+(Production 버전 업그레이드 필수)·OS/네트워크 이슈 분석·GitOps/IaC·CI/CD·CNI/Service Mesh(Cilium·Istio)·Observability — 3년+ 충족",
-    "star": true,
-    "link": "https://career.rememberapp.co.kr/job/posting/362638"
-   },
-   {
-    "company": "롯데백화점",
-    "title": "정보보호 담당자",
+    "company": "카카오픽코마",
+    "title": "DevOps엔지니어",
     "group": "enterprise",
     "terms": [
-     "2~7년",
-     "중구",
-     "~12/28 17:00"
-    ],
-    "due": "~2026-12-28 17:00",
-    "note": "★★ 신규 · AWS IAM 권한 설계·VPC 보안(SG·NACL·Transit Gateway)·GuardDuty·Security Hub·CloudTrail·WAF·하이브리드 방화벽 — 2년+ 충족, 정면 일치 · D-4",
-    "star": true,
-    "link": "https://career.rememberapp.co.kr/job/posting/362507"
-   },
-   {
-    "company": "한국신용데이터",
-    "title": "[SRE팀] Offensive Cloud Engineer",
-    "group": "fintech",
-    "terms": [
-     "2~7년",
-     "강남",
+     "3~10년",
+     "판교",
      "상시"
     ],
-    "due": "상시 · 12/23 등재",
-    "note": "★★ 신규 · Cloud/SRE/DevOps/보안 유관 2년+·AWS 실무·Linux·Docker/K8s·Python/Shell/Go 스크립팅·OWASP Top 10 — 충족 · 취약점 점검 자동화 색채 (원티드 404904 동일)",
+    "due": "상시 · 12/24 등재",
+    "note": "★★ 신규 · AWS 멀티 계정·네트워크 아키텍처(IDC 연동)·Terraform/Ansible IaC·Python/Shell 자동화·Linux/네트워크·관측·접근통제 — 3~10년 충족, 정면 일치",
     "star": true,
-    "link": "https://career.rememberapp.co.kr/job/posting/362776"
+    "link": "https://www.wanted.co.kr/wd/404935"
    },
    {
-    "company": "그래파이",
-    "title": "클라우드 보안 엔지니어 (Cloud Platform & Security)",
+    "company": "브레이브모바일(숨고)",
+    "title": "Security Engineer",
     "group": "enterprise",
     "terms": [
      "3년+",
-     "서초",
-     "상시"
+     "강남",
+     "~2027-01-08 23:30"
     ],
-    "due": "상시 · 12/23 등재",
-    "note": "★★ 신규 · 클라우드 인프라·보안·DevOps/SRE 3년+·AWS 서비스 설계·운영·IAM·네트워크 분리·비밀값 관리·로깅·Docker/K8s·Terraform·Python/Go/Shell 자동화 — 정면 일치",
+    "due": "~2027-01-08 23:30",
+    "note": "★ 신규 · 3년+ 충족 · MDM/UEM(Kandji·Intune)·ZeroTrust 인증·접근통제·Okta/AD·OS 패치 — 사내 IT·엔드포인트 운영 색채 (원티드 404964 동일)",
     "star": true,
-    "link": "https://www.wanted.co.kr/wd/404724"
+    "link": "https://career.rememberapp.co.kr/job/posting/362865"
    },
    {
-    "company": "뱅크샐러드",
-    "title": "Security Engineer (보안 엔지니어)",
-    "group": "fintech",
-    "terms": [
-     "3~10년",
-     "마포",
-     "상시"
-    ],
-    "due": "상시 · 12/23 등재",
-    "note": "★ 신규 · 정보보안 3년+·위협 탐지/취약점 점검/보안 솔루션 운영 중 하나·AWS·네트워크·웹앱 보안 — 충족 (원티드 404907 동일)",
-    "star": true,
-    "link": "https://career.rememberapp.co.kr/job/posting/362786"
-   },
-   {
-    "company": "롯데이노베이트",
-    "title": "[멤버스IS팀] 보안운영 직무 경력",
+    "company": "지란지교소프트",
+    "title": "[판교] 보안솔루션 구축 PM (3년 이상/외근직)",
     "group": "enterprise",
     "terms": [
-     "3~6년",
-     "중구",
-     "~2027-01-05"
+     "3~8년",
+     "판교",
+     "상시"
     ],
-    "due": "~2027-01-05",
-    "note": "★ 신규 · 보안/내부감사 대응·계정/권한·보안 통제요소·보안 장비·로그 분석 — 3년+ 충족",
-    "star": true,
-    "link": "https://career.rememberapp.co.kr/job/posting/362591"
+    "due": "상시 · 12/24 등재",
+    "note": "★ 신규 · 3년+ 충족 · DLP(Endpoint·Server·Web)·AI-OCR 솔루션 구축 프로젝트 PM·정책 설계·AD/SSO 연동 — 구축 PM·외근직 색채",
+    "star": false,
+    "link": "https://www.wanted.co.kr/wd/404952"
    },
    {
-    "company": "케이뱅크",
-    "title": "엔드포인트 보안 운영 담당자",
-    "group": "fintech",
-    "terms": [
-     "3~10년",
-     "중구",
-     "~2027-01-06"
-    ],
-    "due": "~2027-01-06",
-    "note": "★ 신규 · 엔드포인트 보안 3년+·EDR·DLP·NAC·문서보안·SIEM/SOAR — 충족(엔드포인트 색채)",
-    "star": true,
-    "link": "https://career.rememberapp.co.kr/job/posting/362637"
-   },
-   {
-    "company": "KAYTUS",
-    "title": "Pre-sales engineer",
+    "company": "Denodo",
+    "title": "Technical Consultant",
     "group": "vendor",
     "terms": [
-     "3년+",
+     "3~15년",
      "서울",
      "25명 미만"
     ],
-    "due": "수시 · 12/23 게시 · 25명 미만",
-    "note": "★ 신규 · 서버·데이터센터 인프라 프리세일즈 3년+·PoC·데모·RFP — 하드웨어 벤더 색채",
+    "due": "수시 · 12/24 게시 · 25명 미만",
+    "note": "★ 신규 · Data Virtualization 벤더 기술 컨설턴트 3~15년 · 하이브리드·클라우드 데이터 플랫폼 구현 — 참고",
     "star": false,
-    "link": "https://www.linkedin.com/jobs/view/4505903759"
+    "link": "https://www.linkedin.com/jobs/view/4504996785"
+   },
+   {
+    "company": "Siemens",
+    "title": "Technical Account Manager - Enterprise AI and Data (Korea)",
+    "group": "vendor",
+    "terms": [
+     "연차 미명시",
+     "종로",
+     "25명 미만"
+    ],
+    "due": "수시 · 12/24 게시 · 25명 미만",
+    "note": "★ 신규 · Mendix·Graph Studio·AI Cloud(ICX) 제품 TAM · 도입·확장·CIO/CTO 관계·프로토타입 — 연차 숫자 미명시, 제품 특화 TAM 색채",
+    "star": false,
+    "link": "https://www.wanted.co.kr/wd/405059"
+   },
+   {
+    "company": "토스증권",
+    "title": "Security Audit Manager (정보보호관리체계 및 기술 담당)",
+    "group": "fintech",
+    "terms": [
+     "연차 미명시",
+     "서울",
+     "25명 미만"
+    ],
+    "due": "수시 · 12/24 게시 · 25명 미만",
+    "note": "★ 신규 · 정보보호 자체감사(연간 감사·IT 인프라·보안 시스템·MSA·k8s·Cloud 보안 감사·ISMS-P·ISO27001) — 연차 미명시, 감사 트랙·리더십 경험 요구",
+    "star": false,
+    "link": "https://www.linkedin.com/jobs/view/4504971239"
+   },
+   {
+    "company": "휴롬엘에스",
+    "title": "감사(정보보호 포함, 서울 근무)",
+    "group": "enterprise",
+    "terms": [
+     "2~10년",
+     "강남",
+     "상시"
+    ],
+    "due": "상시 · 12/24 등재",
+    "note": "★ 신규 · 감사 60%·정보보호 거버넌스 30%(기술 미수행)·사규 10%·해외법인 출장 — 연차 충족하나 감사·거버넌스 경계",
+    "star": false,
+    "link": "https://career.rememberapp.co.kr/job/posting/362895"
    },
    {
     "company": "케이비핀테크",
@@ -223,18 +209,6 @@
   ],
   "urgent": [
    {
-    "company": "우리홈쇼핑",
-    "title": "정보보안 담당자",
-    "terms": [
-     "5~7년",
-     "서울",
-     "경계"
-    ],
-    "due": "오늘 (D-0) 12/24 23:59",
-    "dueDate": "2026-12-24",
-    "link": "https://career.rememberapp.co.kr/job/posting/360945"
-   },
-   {
     "company": "코웨이",
     "title": "클라우드 보안 운영 담당 경력직",
     "terms": [
@@ -242,88 +216,127 @@
      "구로",
      "충족"
     ],
-    "due": "D-3 (12/27) 23:59",
+    "due": "D-2 (12/27) 23:59",
     "dueDate": "2026-12-27",
     "link": "https://career.rememberapp.co.kr/job/posting/360519"
+   },
+   {
+    "company": "롯데백화점",
+    "title": "정보보호 담당자",
+    "terms": [
+     "2~7년",
+     "중구",
+     "충족"
+    ],
+    "due": "D-3 (12/28) 17:00",
+    "dueDate": "2026-12-28",
+    "link": "https://career.rememberapp.co.kr/job/posting/362507"
+   },
+   {
+    "company": "현대오토에버",
+    "title": "[Tech] Infra Security Engineer - 퍼블릭클라우드 보안 Technical Architect",
+    "terms": [
+     "3~10년",
+     "강남",
+     "충족"
+    ],
+    "due": "D-3 (12/28) 23:59",
+    "dueDate": "2026-12-28",
+    "link": "https://career.rememberapp.co.kr/job/posting/354883"
+   },
+   {
+    "company": "KB증권",
+    "title": "상시 취약점 진단 분야 경력직(연봉계약직)",
+    "terms": [
+     "3~10년",
+     "영등포",
+     "충족"
+    ],
+    "due": "D-3 (12/28) 23:59",
+    "dueDate": "2026-12-28",
+    "link": "https://career.rememberapp.co.kr/job/posting/361849"
+   },
+   {
+    "company": "신한은행",
+    "title": "AI 보안(AX Security) 경력직",
+    "terms": [
+     "3년+",
+     "중구",
+     "충족"
+    ],
+    "due": "D-3 (12/28) 22:00",
+    "dueDate": "2026-12-28",
+    "link": "https://shinhandigital.recruiter.co.kr/career/jobs/137336"
+   },
+   {
+    "company": "LG유플러스",
+    "title": "[정보보안센터] 보안사업지원TF 리더",
+    "terms": [
+     "4년+",
+     "강서",
+     "경계"
+    ],
+    "due": "D-3 (12/28) 23:00",
+    "dueDate": "2026-12-28",
+    "link": "https://career.rememberapp.co.kr/job/posting/361615"
    }
   ]
  },
  "events": [
   {
-   "id": "e52",
-   "date": "2026-12-24",
-   "title": "캠백 강남점 포토부스 — 케이크 클래스 전",
-   "note": "워크인 · 예약 없이 · 서울 강남구 강남대로102길 22 1층 · 12:00 버터플레이어 클래스 전에 들르기",
-   "tag": "데이트"
-  },
-  {
-   "id": "e47",
-   "date": "2026-12-24",
-   "title": "크리스마스이브 데이트 — 강남 버터플레이어 케이크 원데이클래스",
-   "note": "12:00~13:40 · 눈사람 마시멜로 케이크 원데이클래스 · 서울 강남구 강남대로118길 21 (논현동, 석광빌딩) 4층 버터플레이어 · 예매 확정",
-   "tag": "데이트"
-  },
-  {
-   "id": "e69",
-   "date": "2026-12-24",
-   "title": "우리홈쇼핑 정보보안 담당자 마감",
-   "note": "오늘(D-0) 23:59 · 5~7년 경계(2.5개월 부족) · 인프라 보안(AWS·온프렘) · 리멤버 published 12/24 확인",
-   "tag": "마감"
-  },
-  {
    "id": "e71",
    "date": "2026-12-25",
    "title": "제주 가족여행 시작 (12/25~28)",
-   "note": "4인 가족 3박 4일 · 제주 프로포즈풀빌라 복층-I동 확정(제주시 구좌읍 세화 · 12/25 16:00 입실) · 유동룡미술관·숙성도 예약 대기",
+   "note": "4인 가족 3박 4일 · 오늘 12:55 집 출발 → 15:40 김포→제주(7C129) → 17:00 렌터카 → 17:30 어신횟집 → 제주 프로포즈풀빌라 복층-I동(제주시 구좌읍 세화 · 12/25 16:00 입실) · 유동룡미술관·숙성도 예약 대기",
    "tag": "여행"
   },
   {
    "id": "e38",
    "date": "2026-12-27",
    "title": "코웨이 클라우드 보안 운영 마감",
-   "note": "D-3 23:59 · 2년+ 충족 · 구로 · AWS IAM·VPC·로깅 + Python 자동화 · 리멤버 published 12/24 확인",
+   "note": "D-2 23:59 · 2년+ 충족 · 구로 · AWS IAM·VPC·로깅 + Python 자동화 · 리멤버 published 12/25 확인",
    "tag": "마감"
   },
   {
    "id": "e21",
    "date": "2026-12-28",
    "title": "현대오토에버 퍼블릭클라우드 보안 TA 마감",
-   "note": "D-4 23:59 · 3~10년 · 강남 · 연차 요건 충족 · 리멤버 published 12/24 확인",
+   "note": "D-3 23:59 · 3~10년 · 강남 · 연차 요건 충족 · 리멤버 published 12/25 확인",
    "tag": "마감"
   },
   {
    "id": "e48",
    "date": "2026-12-28",
    "title": "신한은행 정보보호 경력직 접수 마감",
-   "note": "22:00 · 6개 분야 중복지원 불가 · **AI 보안(AX Security) 요건 3년 이상 = 충족**(AI 서비스·모델 보안 프로세스 + 클라우드 플랫폼 보안 운영, 원문 확인) / 보안 인프라 아키텍트는 5년 이상 경계 · 취약점진단·보안위협분석·개인정보·관제 오케스트레이터 · 서울 중구 세종대로 67 정보보호본부 · D-7 접수중",
+   "note": "D-3 22:00 · 6개 분야 중복지원 불가 · **AI 보안(AX Security) 요건 3년 이상 = 충족**(AI 서비스·모델 보안 프로세스 + 클라우드 플랫폼 보안 운영, 원문 확인) / 보안 인프라 아키텍트는 5년 이상 경계 · 12/25 브라우저 원문 확인(지원하기 활성·마감 12/28 22:00)",
    "tag": "마감"
   },
   {
    "id": "e65",
    "date": "2026-12-28",
    "title": "KB증권 취약점 진단 경력직 마감",
-   "note": "D-4 23:59 · 본문 3~10년 · 영등포 · 연봉계약직 · 모의해킹·취약점 진단 보안점검 트랙 · 리멤버 published 12/24 확인",
+   "note": "D-3 23:59 · 본문 3~10년 · 영등포 · 연봉계약직 · 모의해킹·취약점 진단 보안점검 트랙 · 리멤버 published 12/25 확인",
    "tag": "마감"
   },
   {
    "id": "e70",
    "date": "2026-12-28",
    "title": "LG유플러스 보안사업지원TF 리더 마감",
-   "note": "D-4 23:00 · 관련직무 4년+(충족)이나 조직 운영(리더) 경험 요건 — 경계 · 강서 · 리멤버 published 12/24 확인",
+   "note": "D-3 23:00 · 관련직무 4년+(충족)이나 조직 운영(리더) 경험 요건 — 경계 · 강서 · 리멤버 published 12/25 확인",
    "tag": "마감"
   },
   {
    "id": "e72",
    "date": "2026-12-28",
    "title": "제주 가족여행 마지막 날",
-   "note": "3박 4일 일정 종료 · 11:00 퇴실 · 귀가",
+   "note": "3박 4일 일정 종료 · 11:00 퇴실 · 17:00 렌터카 반납 · 18:50 제주→김포(LJ6410)",
    "tag": "여행"
   },
   {
    "id": "e75",
    "date": "2026-12-28",
    "title": "롯데백화점 정보보호 담당자 마감",
-   "note": "17:00 · 2~7년 충족 · AWS IAM·VPC 보안·GuardDuty·Security Hub·WAF 정면 · 중구 · 리멤버 362507 · 12/24 published 확인",
+   "note": "D-3 17:00 · 2~7년 충족 · AWS IAM·VPC 보안·GuardDuty·Security Hub·WAF 정면 · 중구 · 리멤버 362507 · 12/25 published 확인",
    "tag": "마감"
   },
   {
@@ -432,6 +445,13 @@
    "tag": "마감"
   },
   {
+   "id": "e78",
+   "date": "2027-01-08",
+   "title": "브레이브모바일(숨고) Security Engineer 마감",
+   "note": "23:30 · 3년+ 충족 · 강남 · MDM/UEM(Kandji·Intune)·ZeroTrust·Okta/AD — 사내 IT·엔드포인트 운영 색채 · 리멤버 362865·원티드 404964",
+   "tag": "마감"
+  },
+  {
    "id": "e56",
    "date": "2027-01-10",
    "title": "토스플레이스 Security Engineer·Researcher 마감",
@@ -513,30 +533,30 @@
   {
    "tag": "날씨",
    "icon": "☁️",
-   "title": "잠실 흐림 1°·체감 1° / 송파 미세먼지 보통·초미세먼지 나쁨",
-   "body": "**흐림** 한 겨울 날씨예요. 잠실 현재 **1°(체감 1°)**, 최저 **-1°**·최고 **5°**, 강수 확률 **0%**예요. 미세먼지는 **송파구 PM10 57㎍/㎥ '보통'**, **PM2.5 44㎍/㎥**로 1시간 기준·24시간 기준 모두 '나쁨'이에요.",
-   "foot": "Apple Weather · AirKorea(송파구) · 잠실 12/24 09:49"
+   "title": "잠실 흐림 0°·체감 -4° / 송파 미세먼지 보통·초미세먼지 나쁨",
+   "body": "**흐림** 한 겨울 날씨예요. 잠실 현재 **0°(체감 -4°)**, 최저 **-11°**·최고 **3°**, 강수 확률 **0%**예요. 미세먼지는 **송파구 PM10 56㎍/㎥ '보통'**, **PM2.5 40㎍/㎥**로 1시간 기준·24시간 기준 모두 '나쁨'이에요. 제주 세화는 4~13°·강수 100%·강풍이니 출발 전 운항 알림을 확인하세요.",
+   "foot": "Apple Weather · AirKorea(송파구) · 잠실 12/25 09:42"
   },
   {
    "tag": "이직",
    "icon": "🟢",
-   "title": "목요일 신규 — 케이뱅크 SRE·롯데백화점 정보보호·한국신용데이터·그래파이 클라우드 보안",
-   "body": "**요건 충족 신규**: **케이뱅크 SRE 엔지니어**(3~13년·중구·~2027-01-06, k8s 운영·GitOps/IaC·Cilium/Istio) ★★, **롯데백화점 정보보호 담당자**(2~7년·중구·~12/28 17:00, AWS IAM·VPC 보안·GuardDuty·WAF) ★★, **한국신용데이터 Offensive Cloud Engineer**(2~7년·강남·상시) ★★, **그래파이 클라우드 보안 엔지니어**(3년+·서초·상시, AWS·Terraform·K8s) ★★, **뱅크샐러드 Security Engineer**(3~10년·마포·상시) ★, **롯데이노베이트 멤버스IS 보안운영**(3~6년·~2027-01-05) ★, **케이뱅크 엔드포인트 보안 운영**(3~10년·~2027-01-06) ★, **KAYTUS Pre-sales**(3년+·서울) ★. 경계: AIA생명 AI & Cloud Security(5년+), 카카오게임즈 개인정보(5년+), 케이비핀테크 리더급(7~15년).",
-   "foot": "12/24 10:00 스캔 · 리멤버 421 / 원티드 178 / 링크드인 26"
+   "title": "금요일 신규 — 카카오픽코마 DevOps·숨고 Security Engineer·지란지교소프트·Denodo",
+   "body": "**요건 충족 신규**: **카카오픽코마 DevOps엔지니어**(3~10년·판교·상시, AWS 멀티 계정·Terraform/Ansible·관측·접근통제) ★★, **브레이브모바일(숨고) Security Engineer**(3년+·강남·~2027-01-08, MDM/UEM·ZeroTrust·Okta/AD — 사내 IT·엔드포인트 색채) ★, **지란지교소프트 보안솔루션 구축 PM**(3~8년·판교·외근직, DLP·AI-OCR 구축) ★, **Denodo Technical Consultant**(3~15년·서울, 데이터 가상화) ★. 참고: 지멘스 TAM(연차 미명시), 토스증권 Security Audit Manager(연차 미명시·감사), 휴롬엘에스 감사(거버넌스 경계). 제외: TVING 클라우드 보안(7년+), 컬리(7~13년), 하이브 Lead(10년+).",
+   "foot": "12/25 10:00 스캔 · 리멤버 283 / 원티드 140 / 링크드인 26"
   },
   {
    "tag": "마감",
    "icon": "⏰",
-   "title": "오늘(D-0) 우리홈쇼핑 — 12/27 코웨이, 12/28 롯데백화점 신규 진입",
-   "body": "**오늘(D-0) 12/24 23:59** **우리홈쇼핑 정보보안 담당자**(5~7년 경계)가 마감돼요. 어제 12/23 마감 **롯데홈쇼핑은 `close` 종료**됐고 **12/25·12/26 신규 진입은 없어요**. 다음은 **12/27 코웨이**(2년+ 충족), **12/28** **롯데백화점 정보보호**(신규·2~7년 충족·17:00)·**현대오토에버 TA**·**KB증권**·**LG유플러스 보안사업지원TF**(경계), **12/31 채널톡 Security·CISO**예요.",
-   "foot": "12/24 09:51~09:52 원문 확인 · 리멤버·원티드"
+   "title": "어제(D-0) 우리홈쇼핑 종료 — D-2 코웨이, D-3 롯데백화점·현대오토에버·KB증권·신한은행·LG유플러스",
+   "body": "**어제(D-0) 12/24 23:59** **우리홈쇼핑 정보보안 담당자**는 리멤버 `closed` 종료를 확인했어요. 오늘 12/25·26 신규 진입은 없고, 다음은 **12/27(D-2) 코웨이**(2년+ 충족·23:59), **12/28(D-3)** **롯데백화점 정보보호**(2~7년 충족·17:00)·**현대오토에버 TA**(3년+ 충족·23:59)·**KB증권**(3~10년·23:59)·**신한은행 AI 보안 AX Security**(3년+ 충족·22:00 원문 확인)·**LG유플러스 보안사업지원TF 리더**(4년+·리더 경험 요건 경계·23:00)예요.",
+   "foot": "12/25 09:50~09:55 원문 확인 · 리멤버·원티드·브라우저"
   },
   {
    "tag": "일정",
    "icon": "🎄",
-   "title": "오늘 크리스마스이브 — 버터플레이어 케이크 클래스 12:00·캠백 강남점, 내일부터 제주 가족여행",
-   "body": "**오늘(12/24 목) 12:00~13:40** 강남 **버터플레이어** 크리스마스이브 눈사람 마시멜로 케이크 원데이클래스, 전에 **캠백 강남점** 포토부스(워크인). **12/25(금)~28(월)** **제주 4인 가족여행** 3박 4일 — 숙소 **제주 프로포즈풀빌라 복층-I동** 확정(제주시 구좌읍 세화, 12/25 16:00 입실·12/28 11:00 퇴실). 유동룡미술관·숙성도 예약 대기.",
-   "foot": "2026-12-24 기준 · 비서실 일정"
+   "title": "오늘 크리스마스 — 제주 가족여행 출발 12:55 집 출발 → 15:40 김포→제주",
+   "body": "**오늘(12/25 금) 12:55 집 출발 → 15:40 김포→제주**(7C129) → **17:00 렌터카 인수** → **17:30 어신횟집** → 제주 프로포즈풀빌라 복층-I동(제주시 구좌읍 세화). **12/25~28 제주 4인 가족여행** 3박 4일 — 12/28 18:50 제주→김포(LJ6410). 제주 세화 오늘 4~13°·강수 100%·강풍이니 방한·우산 챙기세요.",
+   "foot": "2026-12-25 기준 · 비서실 일정"
   }
  ],
  "benefits": [
