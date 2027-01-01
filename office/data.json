@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T10:00:00+09:00",
- "updatedLabel": "12.31 10:00",
+ "updated": "2027-01-01T10:00:00+09:00",
+ "updatedLabel": "01.01 10:00",
  "owner": "오예림",
  "assistant": "지원",
  "anniversary": {
@@ -34,10 +34,136 @@
   ]
  },
  "jobScan": {
-  "scannedAt": "2026-12-31 10:00",
-  "newCount": 6,
-  "urgentCount": 14,
+  "scannedAt": "2027-01-01 10:00",
+  "newCount": 1,
+  "urgentCount": 11,
   "jobs": [
+   {
+    "company": "아정네트웍스(아정당)",
+    "title": "[아정당] 보안시스템 운영 담당자 (서울)",
+    "group": "enterprise",
+    "terms": [
+     "3~7년",
+     "강남",
+     "상시"
+    ],
+    "due": "상시 · 원티드 405758",
+    "note": "★ 신규 · 12/31 등재 — 정보보안 실무 3~7년, EDR·DLP·NAC 중 하나 이상 구축·운영, Windows·macOS 단말 에이전트 트러블슈팅, 보안시스템 운영·정책 관리",
+    "star": "★",
+    "link": "https://www.wanted.co.kr/wd/405758"
+   },
+   {
+    "company": "지신",
+    "title": "[ML Application] MLOps Engineer",
+    "group": "enterprise",
+    "terms": [
+     "3~10년",
+     "강남",
+     "~2027-01-04 23:59"
+    ],
+    "due": "~2027-01-04 23:59",
+    "note": "★ D-3 신규 포착 · 리멤버 359913 · MLOps·DevOps·백엔드 3년+ 또는 준하는 역량, Docker 배포·Kubernetes 이해, Python, ML 학습·서빙 이해, 장애 RCA, CI/CD 파이프라인 — 고객사 온프렘·에어갭 제조 현장",
+    "star": "★",
+    "link": "https://career.rememberapp.co.kr/job/posting/359913"
+   },
+   {
+    "company": "에너자이",
+    "title": "ML Platform(Infra) Engineer",
+    "group": "enterprise",
+    "terms": [
+     "3~10년",
+     "강남",
+     "~2027-01-03 23:59"
+    ],
+    "due": "~2027-01-03 23:59",
+    "note": "★ 경계 D-2 · 리멤버 359869 · 서버·인프라 3년+, Docker/K8s, 모니터링, Python·Shell 자동화, Linux — 단 GPU 서버 구축·운영(NVIDIA 드라이버·CUDA) 필수 요건",
+    "star": "★",
+    "link": "https://career.rememberapp.co.kr/job/posting/359869"
+   },
+   {
+    "company": "롯데이노베이트",
+    "title": "[바이오로직스IS팀] 보안솔루션 운영",
+    "group": "enterprise",
+    "terms": [
+     "4~6년",
+     "인천 연수구",
+     "~2027-01-04 23:59"
+    ],
+    "due": "~2027-01-04 23:59",
+    "note": "★ 참고 D-3 · 리멤버 362283 · 엔드포인트·서버보안 솔루션 운영, 보안점검·모니터링, 보안 진단·감사 대응, 보안솔루션 설계·구축 — 온프렘 바이오 제조 IS",
+    "star": "★",
+    "link": "https://career.rememberapp.co.kr/job/posting/362283"
+   },
+   {
+    "company": "롯데이노베이트",
+    "title": "[바이오로직스IS팀] 인프라 운영",
+    "group": "enterprise",
+    "terms": [
+     "3~6년",
+     "인천 연수구",
+     "~2027-01-04 23:59"
+    ],
+    "due": "~2027-01-04 23:59",
+    "note": "★ 참고 D-3 · 리멤버 362281 · 온프렘·클라우드 서버 구성안 설계, DB·미들웨어·서버 운영, 백업·DR, SAP 인프라 아키텍처 이해 우대",
+    "star": "★",
+    "link": "https://career.rememberapp.co.kr/job/posting/362281"
+   },
+   {
+    "company": "아정네트웍스(아정당)",
+    "title": "[아정당] 클라우드 보안 담당자 (서울)",
+    "group": "enterprise",
+    "terms": [
+     "7~10년(본문 5년+)",
+     "강남",
+     "상시"
+    ],
+    "due": "상시 · 원티드 405764",
+    "note": "★ 경계 · AWS IAM·네트워크·로깅·암호화 설계·운영, WAF·CloudTrail·GuardDuty·Security Hub 탐지·분석, 클라우드 보안 정책·모니터링 — 5년 요건 3개월 부족, JD는 정면 일치",
+    "star": "★",
+    "link": "https://www.wanted.co.kr/wd/405764"
+   },
+   {
+    "company": "아정네트웍스(아정당)",
+    "title": "[아정당] 네트워크 보안 담당자 (서울)",
+    "group": "enterprise",
+    "terms": [
+     "7~10년(본문 5년+)",
+     "강남",
+     "상시"
+    ],
+    "due": "상시 · 원티드 405762",
+    "note": "★ 경계 · L2/L3 스위칭·라우팅(VLAN·STP·OSPF·BGP), 방화벽 정책·IPsec/SSL VPN, 거점 네트워크 운영",
+    "star": "★",
+    "link": "https://www.wanted.co.kr/wd/405762"
+   },
+   {
+    "company": "아로아랩스",
+    "title": "AI 국제 물류 스타트업 Forward Deployed Engineer (FDE)",
+    "group": "enterprise",
+    "terms": [
+     "2~7년",
+     "종로",
+     "~2027-03-31"
+    ],
+    "due": "~2027-03-31",
+    "note": "★ 경계 · 원티드 405725 · 웹 FE+BE 개발 경험 필수, AI 도구 활용 개발 → 개발 색채 경계",
+    "star": "★",
+    "link": "https://www.wanted.co.kr/wd/405725"
+   },
+   {
+    "company": "토스증권",
+    "title": "Network Security Engineer (5년 미만)",
+    "group": "fintech",
+    "terms": [
+     "5년 미만",
+     "서울",
+     "접수중"
+    ],
+    "due": "1일 전 게시 · 지원자 62명",
+    "note": "★ 경계 · 링크드인 4429347080(12/31 429 이월분 상세 확보) · 온프렘·클라우드 네트워크 보안, VPC 설계·인라인 트래픽 검사·세그멘테이션, Fortinet 방화벽·VPN·DDoS·NPB 운영, API·Python·Terraform·Ansible 자동화, AI/GPU 워크로드 트래픽 통제 — 네트워크 보안 장비 운영 경험 관건",
+    "star": "★",
+    "link": "https://www.linkedin.com/jobs/view/4429347080"
+   },
    {
     "company": "채널톡",
     "title": "Security Engineer (재공고)",
@@ -48,7 +174,7 @@
      "~2027-01-28 23:59"
     ],
     "due": "~2027-01-28 23:59",
-    "note": "★★ 신규 · 리멤버 363658 · 12/30 349137 closed(13:40) 후 새 ID 재공고 — AWS 보안(IAM·VPC·보안그룹)·GuardDuty·Security Hub·Config·WAF, Terraform IaC 보안 정책 코드화, 보안 점검·증적 수집 자동화·CI/CD SAST/DAST/SCA, 사고 대응·탐지 룰, ISMS-P·ISO 27001 대응",
+    "note": "★★ 유지 · 리멤버 363658 · 12/30 349137 closed 후 새 ID 재공고 — AWS 보안(IAM·VPC·보안그룹)·GuardDuty·Security Hub·Config·WAF, Terraform IaC 보안 정책 코드화, 보안 점검·증적 자동화·CI/CD SAST/DAST/SCA, 사고 대응·탐지 룰, ISMS-P·ISO 27001 대응 · 01/01 published 확인",
     "star": "★★",
     "link": "https://career.rememberapp.co.kr/job/posting/363658"
    },
@@ -61,8 +187,8 @@
      "강남 파르나스타워",
      "상시"
     ],
-    "due": "상시 · 12/30 등재",
-    "note": "★★ 신규 · 리멤버 363667 · 원티드 405582 · Security Engineering/DevSecOps — Secure SDLC(SAST·DAST·SCA/SBOM·Secret/Container Scanning), Production Access Control·Logging·Egress·Hardening, Zero Trust(MDM·SASE)·DLP, AI 제품(Agent)·LLM Threat Modeling·Security Review·Prompt Injection 차단, AI 활용 Security Automation",
+    "due": "상시 · 원티드 405582",
+    "note": "★★ 유지 · 리멤버 363667 · 원티드 405582 · Secure SDLC(SAST·DAST·SCA/SBOM·Secret/Container Scanning), Production Access Control·Logging·Egress·Hardening, Zero Trust(MDM·SASE)·DLP, AI 제품(Agent)·LLM Threat Modeling·Security Review·Prompt Injection 차단, AI 활용 Security Automation · 01/01 published 확인",
     "star": "★★",
     "link": "https://career.rememberapp.co.kr/job/posting/363667"
    },
@@ -76,7 +202,7 @@
      "상시"
     ],
     "due": "상시 · 원티드 405533",
-    "note": "★★ 신규 · AI 영상분석(VLM) 스타트업 — AI 인프라·서버실 접근통제·네트워크 분리·Endpoint 보안 체계 구축·운영, VPN·Firewall·IAM·Endpoint Security 운영·자동화(Python/Go/Shell), 로그·모니터링·이벤트 대응, 고객사 보안 점검·감사 대응, ISMS-P·ISO 27001",
+    "note": "★★ 유지 · AI 영상분석(VLM) 스타트업 — AI 인프라·네트워크 분리·Endpoint 보안, VPN·Firewall·IAM·Endpoint Security 운영·자동화(Python/Go/Shell), 로그·모니터링, 고객사 보안 점검·감사 대응 · 01/01 active 확인",
     "star": "★★",
     "link": "https://www.wanted.co.kr/wd/405533"
    },
@@ -90,7 +216,7 @@
      "게시 12/30"
     ],
     "due": "게시 12/30 · 지원자 25명 미만",
-    "note": "★★ 신규 · 링크드인 4507527685 · Kubernetes+Slurm으로 수천 GPU 클러스터 운영, 장애 모니터링·진단, Python/Shell 자동화, GPU Quota·분산 학습 환경 설계 — Linux·Docker/K8s·네트워크·Python 정면 일치, 다만 대규모 GPU·Slurm 색채",
+    "note": "★★ 유지 · 링크드인 4507527685 · Kubernetes+Slurm으로 수천 GPU 클러스터 운영, 장애 모니터링·진단, Python/Shell 자동화, GPU Quota·분산 학습 환경 설계 — Linux·Docker/K8s·네트워크·Python 정면 일치",
     "star": "★★",
     "link": "https://www.linkedin.com/jobs/view/4507527685"
    },
@@ -104,7 +230,7 @@
      "~2027-01-10 23:59"
     ],
     "due": "~2027-01-10 23:59",
-    "note": "★ 신규 · 리멤버 363807 · 정보보호·개인정보보호 경력 3년+ — 개인정보보호법·정보통신망법·AI기본법 정책 수립·운영, ISMS·ISMS-P·ISO 27001·SOC 2 인증 대응, 감사·실사 대응, 위험평가 · 같은 날 정보보안 Lead(클라우드 보안) 363808은 8년+ 경계",
+    "note": "★ 유지 · 리멤버 363807 · 원티드 405699 · 개인정보보호법·정보통신망법·AI기본법 정책, ISMS·ISMS-P·ISO 27001·SOC 2 인증 대응, 감사·실사 · 01/01 published 확인",
     "star": "★",
     "link": "https://career.rememberapp.co.kr/job/posting/363807"
    },
@@ -117,150 +243,10 @@
      "강동",
      "상시"
     ],
-    "due": "상시 · 12/30 등재",
-    "note": "★ 신규 · 리멤버 363783 · 개인정보보호 관리체계 운영·점검·진단, 개인정보 내부관리계획·처리방침·수탁사 점검, 신규/변경 서비스 개인정보 보안성 검토, ISMS-P 인증심사 대응 · 개인정보·컴플라이언스 트랙",
+    "due": "상시 · 리멤버 363783",
+    "note": "★ 유지 · 개인정보 관리체계 운영·점검·진단, 내부관리계획·처리방침·수탁사 점검, ISMS-P 인증심사 대응 · 01/01 published 확인",
     "star": "★",
     "link": "https://career.rememberapp.co.kr/job/posting/363783"
-   },
-   {
-    "company": "라포랩스",
-    "title": "DevOps Engineer",
-    "group": "enterprise",
-    "terms": [
-     "6~12년",
-     "강남",
-     "상시"
-    ],
-    "due": "상시 · 원티드 405669",
-    "note": "★ 경계 · 리멤버 363782 · 원티드 405669 · 6년+ 1년 3개월 부족 — AWS·EKS/GKE·Istio, Terraform·ArgoCD GitOps, Karpenter, FinOps 비용 최적화, Victoria·Grafana 관측, Ray Serve·K8s Operator, 인프라 보안 오너십 · JD는 정면 일치",
-    "star": "★",
-    "link": "https://www.wanted.co.kr/wd/405669"
-   },
-   {
-    "company": "SK일렉링크",
-    "title": "Information Security",
-    "group": "enterprise",
-    "terms": [
-     "5년+",
-     "강남",
-     "상시"
-    ],
-    "due": "상시 · 12/30 등재",
-    "note": "★ 경계 · 리멤버 363682 · 정보보호 실무 5년+ 경계 — 정보보호 정책·내부관리계획, ISMS-P 인증 대응, NAC·DLP·DB 접근제어·방화벽·VPN 정책 설정, AWS 보안구조 검토, 로그 기반 이상징후 대응",
-    "star": "★",
-    "link": "https://career.rememberapp.co.kr/job/posting/363682"
-   },
-   {
-    "company": "티맵모빌리티",
-    "title": "Automotive Cybersecurity Manager",
-    "group": "enterprise",
-    "terms": [
-     "3년+",
-     "중구 SK-C타워",
-     "상시"
-    ],
-    "due": "상시 · 원티드 405542",
-    "note": "★ 경계 · 보안 경력 3년+ 충족이나 ISO/SAE 21434 기반 차량 사이버보안 프로세스·SW 취약점 분석·시큐어 코딩 필수 + 영어 고객 커뮤니케이션 → 자동차 도메인 색채",
-    "star": "★",
-    "link": "https://www.wanted.co.kr/wd/405542"
-   },
-   {
-    "company": "컬리",
-    "title": "개인정보보호 담당자",
-    "group": "enterprise",
-    "terms": [
-     "6~11년",
-     "강남",
-     "상시"
-    ],
-    "due": "상시 · 리멤버 329540",
-    "note": "★ 경계 · 개인정보보호 실무 6년+ 경계 — 개인정보 라이프사이클 컴플라이언스, 처리방침·위수탁사 점검, ISMS-P 이해",
-    "star": "★",
-    "link": "https://career.rememberapp.co.kr/job/posting/329540"
-   },
-   {
-    "company": "에스앤아이코퍼레이션",
-    "title": "정보보안 (클라우드·IT 인프라 보안)",
-    "group": "enterprise",
-    "terms": [
-     "5~20년",
-     "강서 마곡",
-     "~2027-01-10"
-    ],
-    "due": "~2027-01-10",
-    "note": "★ 경계 · 원티드 405524 · 정보보안 5년+ 경계 — AWS 보안 운영·계정·권한, CNAPP·WAF, 취약점 진단·CVE·침해사고 대응, 신규 서비스·생성형 AI 보안성 검토, ISMS 유지 (LG 분할 계열)",
-    "star": "★",
-    "link": "https://www.wanted.co.kr/wd/405524"
-   },
-   {
-    "company": "맨파워써치",
-    "title": "정보보호담당자 / 대리~과장급",
-    "group": "enterprise",
-    "terms": [
-     "5~12년",
-     "강남",
-     "~2027-01-12"
-    ],
-    "due": "~2027-01-12",
-    "note": "★ 경계 · 리멤버 363632 · 정보보호 실무 5년+ 경계 — ISMS 인증 취득·사후관리, 정보보호 관리체계 운영, 개인정보보호, 접근권한·취약점 조치·사고 대응, 사내 IT 운영",
-    "star": "★",
-    "link": "https://career.rememberapp.co.kr/job/posting/363632"
-   },
-   {
-    "company": "노타(Nota)",
-    "title": "[Technical Operations] Infrastructure Platform Engineer",
-    "group": "enterprise",
-    "terms": [
-     "4년+",
-     "강남 파르나스타워",
-     "상시"
-    ],
-    "due": "상시 · 12/29 등재 · 요건 2년+→4년+ 변경",
-    "note": "★★ 유지 · 리멤버 363505 · 원티드 405465 · Kubernetes 기반 Platform 설계·구축·운영, Ansible·Terraform IaC와 CI/CD 자동화, Python/Go 인프라 툴 개발, Linux·Network·Storage 트러블슈팅 · 12/30 요건 4년+로 상향(여전히 충족) · On-call·국내외 출장 필수",
-    "star": "★★",
-    "link": "https://career.rememberapp.co.kr/job/posting/363505"
-   },
-   {
-    "company": "CJ올리브영",
-    "title": "AI/SaaS 보안 및 접근권한 담당자",
-    "group": "enterprise",
-    "terms": [
-     "3년+",
-     "용산",
-     "상시"
-    ],
-    "due": "상시 · 12/29 등재",
-    "note": "★★ 유지 · 원티드 405373 · 생성형 AI·SaaS 보안성 검토와 사용 기준 수립, 계정·접근권한(SSO·MFA·OAuth) 관리, 이상징후 모니터링과 대응, 로그 분석 · 12/30 active 확인",
-    "star": "★★",
-    "link": "https://www.wanted.co.kr/wd/405373"
-   },
-   {
-    "company": "레브잇(올웨이즈)",
-    "title": "DevOps Engineer",
-    "group": "enterprise",
-    "terms": [
-     "3년+",
-     "관악",
-     "상시"
-    ],
-    "due": "상시 · 12/29 등재",
-    "note": "★★ 유지 · 원티드 405486 · AWS EKS 운영·노드 오토스케일링·HPA/KEDA·무중단 배포, Terraform·GitOps PR 단위 인프라 변경, 메트릭·트레이스·로그 장애 분석, Kotlin/TS/Python 코드 PR, 온콜, AI 에이전트 자동화 · 12/30 active 확인",
-    "star": "★★",
-    "link": "https://www.wanted.co.kr/wd/405486"
-   },
-   {
-    "company": "패스트파이브(파이브클라우드)",
-    "title": "Solutions Architect",
-    "group": "enterprise",
-    "terms": [
-     "4~10년",
-     "강남 삼성",
-     "상시"
-    ],
-    "due": "상시 · 12/29 등재",
-    "note": "★★ 유지 · 원티드 405392 · AWS 설계·구축 4~10년, AWS Associate 이상 자격 필수(유효 3종 보유), 클라우드 비용 산정·최적화 리포트·제안서, 고객 미팅 기술 요구사항 분석, 벤더 SA 협업·세미나 발표 · 12/30 active 확인",
-    "star": "★★",
-    "link": "https://www.wanted.co.kr/wd/405392"
    },
    {
     "company": "교원그룹",
@@ -272,7 +258,7 @@
      "~2027-01-10 23:00"
     ],
     "due": "~2027-01-10 23:00",
-    "note": "★★ 유지 · 리멤버 363126 · 정보보호 법·규제 대응, 보안 이슈 모니터링, 사전 보안성 검토, ISMS/ISMS-P 관리·운영 · 12/31 published 확인",
+    "note": "★★ 유지 · 리멤버 363126 · 정보보호 법·규제 대응, 보안 이슈 모니터링, 사전 보안성 검토, ISMS/ISMS-P 관리·운영 · 01/01 published 확인",
     "star": "★★",
     "link": "https://career.rememberapp.co.kr/job/posting/363126"
    },
@@ -286,23 +272,51 @@
      "~2027-01-27 23:59"
     ],
     "due": "~2027-01-27 23:59",
-    "note": "★★ 유지 · 리멤버 363037 · 퍼블릭 클라우드(AWS·Azure·GCP) 인프라 운영·모니터링·VM 유지보수·네트워크 모니터링·운영 개선·자동화, AI 인프라 운영 · 12/31 published 확인",
+    "note": "★★ 유지 · 리멤버 363037 · 퍼블릭 클라우드(AWS·Azure·GCP) 인프라 운영·모니터링·VM 유지보수·네트워크 모니터링·운영 개선·자동화, AI 인프라 운영 · 01/01 published 확인",
     "star": "★★",
     "link": "https://career.rememberapp.co.kr/job/posting/363037"
    },
    {
-    "company": "카카오뱅크",
-    "title": "모의해킹 및 취약점분석 담당자 Red Team",
-    "group": "fintech",
+    "company": "원익에이치앤엑스",
+    "title": "[원익H&X] 정보보안 담당자 (3~7년차)",
+    "group": "enterprise",
     "terms": [
-     "2~10년",
-     "성남 분당",
-     "~2027-01-14 23:30"
+     "3~7년",
+     "강남",
+     "~2027-01-31 23:59"
     ],
-    "due": "~2027-01-14 23:30",
-    "note": "참고 · 리멤버 363134 · 경력 요건 충족·금융권 신규이나 웹·모바일 모의해킹·PoC 색채 · JD에 AI Agentic 자율형 모의해킹 도구 운영 포함 · 12/31 published 확인",
+    "due": "~2027-01-31 23:59 (연장)",
+    "note": "★ 유지 · 리멤버 358106 · 마감 12/31 → 01/31 연장 · DLP·NAC·계정/접근통제·백신 운영·정책 고도화, SIEM 로그 분석·탐지·대응, ISMS-P 인증 대응",
     "star": "★",
-    "link": "https://career.rememberapp.co.kr/job/posting/363134"
+    "link": "https://career.rememberapp.co.kr/job/posting/358106"
+   },
+   {
+    "company": "노타(Nota)",
+    "title": "[Technical Operations] Infrastructure Platform Engineer",
+    "group": "enterprise",
+    "terms": [
+     "4년+",
+     "강남 파르나스타워",
+     "상시"
+    ],
+    "due": "상시 · 리멤버 363505 · 원티드 405465",
+    "note": "★★ 유지 · Kubernetes 기반 Platform 설계·구축·운영, Ansible·Terraform IaC와 CI/CD 자동화, Python/Go 인프라 툴 개발, Linux·Network·Storage 트러블슈팅 · On-call·국내외 출장 필수 · 01/01 published 확인",
+    "star": "★★",
+    "link": "https://career.rememberapp.co.kr/job/posting/363505"
+   },
+   {
+    "company": "CJ올리브영",
+    "title": "AI/SaaS 보안 및 접근권한 담당자",
+    "group": "enterprise",
+    "terms": [
+     "3년+",
+     "용산",
+     "상시"
+    ],
+    "due": "상시 · 원티드 405373",
+    "note": "★★ 유지 · 생성형 AI·SaaS 보안성 검토와 사용 기준 수립, 계정·접근권한(SSO·MFA·OAuth) 관리, 이상징후 모니터링과 대응, 로그 분석 · 01/01 active 확인",
+    "star": "★★",
+    "link": "https://www.wanted.co.kr/wd/405373"
    },
    {
     "company": "토스(토스뱅크)",
@@ -319,141 +333,21 @@
     "link": "https://www.linkedin.com/jobs/view/4505528540"
    },
    {
-    "company": "카카오픽코마",
-    "title": "DevOps엔지니어",
+    "company": "라포랩스",
+    "title": "DevOps Engineer",
     "group": "enterprise",
     "terms": [
-     "3~10년",
-     "판교",
+     "6~12년",
+     "강남",
      "상시"
     ],
-    "due": "상시 · 12/24 등재",
-    "note": "★★ 유지 · 원티드 404935 · AWS 멀티 계정·네트워크 아키텍처(IDC 연동)·Terraform/Ansible IaC·Python/Shell 자동화·Linux/네트워크·관측 · 12/31 active 확인",
-    "star": "★★",
-    "link": "https://www.wanted.co.kr/wd/404935"
+    "due": "상시 · 원티드 405669",
+    "note": "★ 경계 유지 · 리멤버 363782 · 원티드 405669 · 6년+ 1년 3개월 부족 — AWS·EKS/GKE·Istio, Terraform·ArgoCD GitOps, Karpenter, FinOps, Victoria·Grafana, Ray Serve·K8s Operator, 인프라 보안 오너십 · JD 정면 일치",
+    "star": "★",
+    "link": "https://www.wanted.co.kr/wd/405669"
    }
   ],
   "urgent": [
-   {
-    "company": "비즈테크아이",
-    "title": "어플리케이션 아키텍트(클라우드·컨테이너)",
-    "terms": [
-     "3~5년",
-     "서울",
-     "충족"
-    ],
-    "due": "D-0 (12/31) 23:00",
-    "dueDate": "2026-12-31",
-    "link": "https://career.rememberapp.co.kr/job/posting/358413"
-   },
-   {
-    "company": "비즈테크아이",
-    "title": "서버 인프라 엔지니어(TA/SM)",
-    "terms": [
-     "3~13년",
-     "서울",
-     "충족"
-    ],
-    "due": "D-0 (12/31) 23:00",
-    "dueDate": "2026-12-31",
-    "link": "https://career.rememberapp.co.kr/job/posting/358387"
-   },
-   {
-    "company": "리더스시스템즈",
-    "title": "NVIDIA Omniverse 인프라 엔지니어 (Kubernetes / Linux)",
-    "terms": [
-     "3년+",
-     "서울",
-     "충족"
-    ],
-    "due": "D-0 (12/31) 23:59",
-    "dueDate": "2026-12-31",
-    "link": "https://career.rememberapp.co.kr/job/posting/358161"
-   },
-   {
-    "company": "원익에이치앤엑스",
-    "title": "[원익H&X] 정보보안 담당자 (3~7년차)",
-    "terms": [
-     "3~7년",
-     "서울",
-     "충족"
-    ],
-    "due": "D-0 (12/31) 23:59",
-    "dueDate": "2026-12-31",
-    "link": "https://career.rememberapp.co.kr/job/posting/358106"
-   },
-   {
-    "company": "부드러운돌멩이",
-    "title": "전자금융 정보보안전문가",
-    "terms": [
-     "3~10년",
-     "서울",
-     "충족"
-    ],
-    "due": "D-0 (12/31) 23:59",
-    "dueDate": "2026-12-31",
-    "link": "https://career.rememberapp.co.kr/job/posting/323262"
-   },
-   {
-    "company": "롯데이노베이트",
-    "title": "[보안] 취약점진단 수행 직무 경력",
-    "terms": [
-     "2~10년",
-     "금천",
-     "충족"
-    ],
-    "due": "D-0 (12/31) 23:59",
-    "dueDate": "2026-12-31",
-    "link": "https://career.rememberapp.co.kr/job/posting/360787"
-   },
-   {
-    "company": "롯데이노베이트",
-    "title": "[보안직무] 관제,CERT분석",
-    "terms": [
-     "2~10년",
-     "금천",
-     "충족"
-    ],
-    "due": "D-0 (12/31) 23:59",
-    "dueDate": "2026-12-31",
-    "link": "https://career.rememberapp.co.kr/job/posting/360790"
-   },
-   {
-    "company": "롯데이노베이트",
-    "title": "[보안] SOC 운영 인프라 운영",
-    "terms": [
-     "3~6년",
-     "금천",
-     "충족"
-    ],
-    "due": "D-0 (12/31) 23:59",
-    "dueDate": "2026-12-31",
-    "link": "https://career.rememberapp.co.kr/job/posting/360803"
-   },
-   {
-    "company": "가비아",
-    "title": "클라우드 엔지니어",
-    "terms": [
-     "2~7년",
-     "서울",
-     "충족"
-    ],
-    "due": "D-0 (12/31) 23:59",
-    "dueDate": "2026-12-31",
-    "link": "https://www.wanted.co.kr/wd/403174"
-   },
-   {
-    "company": "가비아",
-    "title": "보안 엔지니어 (SOC운영/정보보안)",
-    "terms": [
-     "1~4년",
-     "서울",
-     "충족"
-    ],
-    "due": "D-0 (12/31) 23:59",
-    "dueDate": "2026-12-31",
-    "link": "https://www.wanted.co.kr/wd/403175"
-   },
    {
     "company": "오케이포스",
     "title": "인프라운영팀 보안 및 IT기획 담당자",
@@ -462,7 +356,7 @@
      "강남",
      "충족"
     ],
-    "due": "D-3 (01/03) 23:59",
+    "due": "D-2 (01/03) 23:59",
     "dueDate": "2027-01-03",
     "link": "https://career.rememberapp.co.kr/job/posting/361467"
    },
@@ -474,168 +368,245 @@
      "강남",
      "충족"
     ],
-    "due": "D-3 (01/03) 23:59",
+    "due": "D-2 (01/03) 23:59",
     "dueDate": "2027-01-03",
     "link": "https://www.wanted.co.kr/wd/404730"
+   },
+   {
+    "company": "지신",
+    "title": "[ML Application] MLOps Engineer",
+    "terms": [
+     "3~10년",
+     "강남",
+     "충족"
+    ],
+    "due": "D-3 (01/04) 23:59",
+    "dueDate": "2027-01-04",
+    "link": "https://career.rememberapp.co.kr/job/posting/359913"
+   },
+   {
+    "company": "에너자이",
+    "title": "ML Platform(Infra) Engineer",
+    "terms": [
+     "3~10년",
+     "강남",
+     "경계"
+    ],
+    "due": "D-2 (01/03) 23:59",
+    "dueDate": "2027-01-03",
+    "link": "https://career.rememberapp.co.kr/job/posting/359869"
    },
    {
     "company": "인포그랩",
     "title": "DevOps 엔지니어 (금융권 CI/CD 플랫폼, 계약직)",
     "terms": [
      "3년+",
-     "서울",
+     "성남 분당",
      "참고"
     ],
-    "due": "D-3 (01/03) 23:59",
+    "due": "D-2 (01/03) 23:59",
     "dueDate": "2027-01-03",
     "link": "https://career.rememberapp.co.kr/job/posting/359565"
    },
    {
-    "company": "크몽",
-    "title": "정보보안 담당자",
+    "company": "삼양데이타시스템",
+    "title": "삼양그룹 보안 시스템 운영 (계약직)",
     "terms": [
-     "5~8년",
-     "서울",
+     "3~7년",
+     "종로",
+     "참고"
+    ],
+    "due": "D-2 (01/03) 23:59",
+    "dueDate": "2027-01-03",
+    "link": "https://career.rememberapp.co.kr/job/posting/358439"
+   },
+   {
+    "company": "롯데이노베이트",
+    "title": "[바이오로직스IS팀] 보안솔루션 운영",
+    "terms": [
+     "4~6년",
+     "인천 연수구",
+     "참고"
+    ],
+    "due": "D-3 (01/04) 23:59",
+    "dueDate": "2027-01-04",
+    "link": "https://career.rememberapp.co.kr/job/posting/362283"
+   },
+   {
+    "company": "롯데이노베이트",
+    "title": "[바이오로직스IS팀] 인프라 운영",
+    "terms": [
+     "3~6년",
+     "인천 연수구",
+     "참고"
+    ],
+    "due": "D-3 (01/04) 23:59",
+    "dueDate": "2027-01-04",
+    "link": "https://career.rememberapp.co.kr/job/posting/362281"
+   },
+   {
+    "company": "LG유플러스",
+    "title": "[정보보안센터] 침해사고 예방 및 대응",
+    "terms": [
+     "5년+",
+     "강서 마곡",
      "경계"
     ],
-    "due": "D-3 (01/03) 23:59",
-    "dueDate": "2027-01-03",
-    "link": "https://career.rememberapp.co.kr/job/posting/362078"
+    "due": "D-3 (01/04) 23:00",
+    "dueDate": "2027-01-04",
+    "link": "https://career.rememberapp.co.kr/job/posting/311172"
+   },
+   {
+    "company": "D&O",
+    "title": "[LG그룹 D&O] 본사 개인정보보호 담당 경력사원",
+    "terms": [
+     "5년+(본문 2년+)",
+     "강서",
+     "경계"
+    ],
+    "due": "D-3 (01/04) 23:59",
+    "dueDate": "2027-01-04",
+    "link": "https://career.rememberapp.co.kr/job/posting/362425"
+   },
+   {
+    "company": "서브원",
+    "title": "전사 Network 매니저",
+    "terms": [
+     "5~12년",
+     "종로",
+     "경계"
+    ],
+    "due": "D-3 (01/04) 23:59",
+    "dueDate": "2027-01-04",
+    "link": "https://career.rememberapp.co.kr/job/posting/359093"
    }
   ]
  },
  "events": [
   {
-   "id": "e16",
-   "date": "2026-12-31",
-   "title": "고향사랑기부 2차 마감",
-   "note": "D-0 · 오늘 마감 · 10만 원 남음 · 네이버페이 2만P 조건 · 실부담 6,000원",
-   "tag": "혜택"
-  },
-  {
-   "id": "e17",
-   "date": "2026-12-31",
-   "title": "연말정산 준비 마감",
-   "note": "D-0 · 오늘 마감 · 기부·카드·의료비 증빙 모으기",
-   "tag": "혜택"
-  },
-  {
-   "id": "e45",
-   "date": "2026-12-31",
-   "title": "롯데이노베이트 보안 3건 재공고 마감",
-   "note": "D-0 · 3~6년 SOC운영 인프라(360803) · 2~10년 취약점진단(360787) · 2~10년 관제/CERT(360790) · 금천 · 12/31 published 확인",
-   "tag": "마감"
-  },
-  {
-   "id": "e83",
-   "date": "2026-12-31",
-   "title": "12/31 신규 타깃 6건 마감 — MCM·원익H&X·부드러운돌멩이·비즈테크아이 2건·리더스시스템즈",
-   "note": "D-0 · 23:00~23:59 · 요건 충족 5건 — 원익H&X 정보보안(358106) · 부드러운돌멩이 전자금융 정보보안(323262) · 비즈테크아이 서버 인프라 TA/SM(358387)·앱 아키텍트(358413) · 리더스시스템즈 NVIDIA Omniverse 인프라(358161) · MCM 350957은 상시 전환 · 12/31 published 확인",
-   "tag": "마감"
-  },
-  {
-   "id": "e84",
-   "date": "2026-12-31",
-   "title": "가비아 클라우드 엔지니어·보안 엔지니어 SOC 마감",
-   "note": "D-0 · 23:59 · 클라우드 엔지니어 2~7년(403174)·보안 엔지니어 SOC 1~4년(403175) · 12/31 active 확인",
-   "tag": "마감"
-  },
-  {
    "id": "e58",
    "date": "2027-01-03",
    "title": "오케이포스 보안·IT기획 담당자 마감",
-   "note": "D-3 23:59 · 3~8년 충족 · 강남 · 12/13 400840 재공고 · 인프라운영팀 보안 및 IT기획 · 12/31 published 확인",
+   "note": "D-2 23:59 · 3~8년 충족 · 강남 · 12/13 400840 재공고 · 인프라운영팀 보안 및 IT기획 · 01/01 published 확인",
    "tag": "마감"
   },
   {
    "id": "e61",
    "date": "2027-01-03",
    "title": "카카오뱅크 Boost 플랫폼 엔지니어 3건 마감",
-   "note": "D-3 23:59 · 판교 · 서류발표 01-08 · 25명 미만 · Kubernetes(3년+ 충족) · 관찰가능성(5년+ 경계) · 공용 플랫폼(3년+, Kafka·Redis 필수 경계)",
+   "note": "D-2 23:59 · 판교 · 서류발표 01-08 · 25명 미만 · Kubernetes(3년+ 충족) · 관찰가능성(5년+ 경계) · 공용 플랫폼(3년+, Kafka·Redis 필수 경계)",
    "tag": "마감"
   },
   {
    "id": "e73",
    "date": "2027-01-03",
    "title": "수퍼게이트 클라우드 플랫폼 엔지니어 마감 (재공고)",
-   "note": "D-3 23:59 · 3년+ 충족 · 강남 · 원티드 404730 재공고 · Docker/K8s·Python/Go/Shell 자동화 · 12/31 active 확인",
+   "note": "D-2 23:59 · 3년+ 충족 · 강남 · 원티드 404730 재공고 · Docker/K8s·Python/Go/Shell 자동화 · 01/01 active 확인",
+   "tag": "마감"
+  },
+  {
+   "id": "e95",
+   "date": "2027-01-03",
+   "title": "에너자이 ML Platform(Infra) Engineer 마감 (NEW·경계)",
+   "note": "D-2 23:59 · 3~10년 · 강남 · GPU 서버(NVIDIA·CUDA) 필수, Docker/K8s·모니터링·Python/Shell 자동화 · 리멤버 359869 · 01/01 published 확인",
    "tag": "마감"
   },
   {
    "id": "e54",
    "date": "2027-01-04",
    "title": "LG유플러스 정보보안센터 침해사고 예방·대응 마감",
-   "note": "D-4 23:00 · 5년+ · 개인정보보호 관리체계 5년 이상 요건(개인정보 트랙) · 12/17 별개 ID 361612(~01-06, 5년+) 추가 게시 · 12/31 published 확인",
+   "note": "D-3 23:00 · 5년+ · 개인정보보호 관리체계 5년 이상 요건(개인정보 트랙) · 12/17 별개 ID 361612(~01-06, 5년+) 추가 게시 · 01/01 published 확인",
    "tag": "마감"
+  },
+  {
+   "id": "e96",
+   "date": "2027-01-04",
+   "title": "지신 [ML Application] MLOps Engineer 마감 (NEW)",
+   "note": "D-3 23:59 · 3~10년 충족 · 강남 · Docker·K8s·Python·CI/CD, 온프렘·에어갭 제조 현장 · 리멤버 359913 · 01/01 published 확인",
+   "tag": "마감"
+  },
+  {
+   "id": "e97",
+   "date": "2027-01-04",
+   "title": "롯데이노베이트 바이오로직스IS 보안솔루션·인프라 운영 마감 (NEW·참고)",
+   "note": "D-3 23:59 · 보안솔루션 운영 4~6년(362283) · 인프라 운영 3~6년(362281) · 인천 연수구 · 01/01 published 확인",
+   "tag": "마감"
+  },
+  {
+   "id": "e99",
+   "date": "2027-01-04",
+   "title": "위기브 1:1 문의 답변 확인 (담양 네이버페이 2만P)",
+   "note": "01/04(월) 오전 재조회 예정 · 12/31 17:35 접수(답변대기, 내부번호 00026118) · 고객센터 1660-2888 평일 10:00~17:00",
+   "tag": "확인"
   },
   {
    "id": "e55",
    "date": "2027-01-05",
    "title": "아타드 클라우드·DevOps 엔지니어 마감",
-   "note": "D-5 · 1년+ · 서초 · AWS/K8s/Terraform · 요건 충족(다운레벨 소지)",
+   "note": "D-4 · 1년+ · 서초 · AWS/K8s/Terraform · 요건 충족(다운레벨 소지)",
    "tag": "마감"
   },
   {
    "id": "e74",
    "date": "2027-01-05",
    "title": "롯데이노베이트 카드IS팀 인프라 운영 마감",
-   "note": "D-5 23:59 · 3~7년 · 종로 · 서버/스토리지·OS(AIX/Linux/Windows)·가상화·Shell · 리멤버 362548 · 12/31 published 확인",
+   "note": "D-4 23:59 · 3~7년 · 종로 · 서버/스토리지·OS(AIX/Linux/Windows)·가상화·Shell · 리멤버 362548 · 01/01 published 확인",
    "tag": "마감"
   },
   {
    "id": "e77",
    "date": "2027-01-05",
    "title": "롯데이노베이트 멤버스IS 보안운영 마감",
-   "note": "D-5 23:59 · 3~6년 충족 · 중구 · 보안/내부감사 대응·계정/권한·보안 통제·로그 분석 · 리멤버 362591 · 12/31 published 확인",
+   "note": "D-4 23:59 · 3~6년 충족 · 중구 · 보안/내부감사 대응·계정/권한·보안 통제·로그 분석 · 리멤버 362591 · 01/01 published 확인",
    "tag": "마감"
   },
   {
    "id": "e62",
    "date": "2027-01-06",
    "title": "LG유플러스 CTO 4건·정보보안센터 4건 마감",
-   "note": "D-6 23:00 · 강서 마곡 · CTO SRE·클라우드 인프라·클라우드 자동화·DevOps 3년+ 충족 / AI 보안·침해사고 대응 5년+ 경계 · 디바이스 모의해킹(2년+) · 무선망 보안(신입~경력)",
+   "note": "D-5 23:00 · 강서 마곡 · CTO SRE·클라우드 인프라·클라우드 자동화·DevOps 3년+ 충족 / AI 보안·침해사고 대응 5년+ 경계 · 디바이스 모의해킹(2년+) · 무선망 보안(신입~경력)",
    "tag": "마감"
   },
   {
    "id": "e76",
    "date": "2027-01-06",
    "title": "케이뱅크 SRE·엔드포인트 보안 마감",
-   "note": "D-6 23:30 · 중구 · SRE(3~13년·k8s 운영 3년+·GitOps/IaC·CNI/Service Mesh) 충족 / 엔드포인트 보안(3~10년·EDR·DLP) 충족 · 리멤버 362638·362637 · 12/31 published 확인",
+   "note": "D-5 23:30 · 중구 · SRE(3~13년·k8s 운영 3년+·GitOps/IaC·CNI/Service Mesh) 충족 / 엔드포인트 보안(3~10년·EDR·DLP) 충족 · 리멤버 362638·362637 · 01/01 published 확인",
    "tag": "마감"
   },
   {
    "id": "e39",
    "date": "2027-01-08",
    "title": "무하유 DevOps 재공고 마감",
-   "note": "D-8 · 3년+ · 성동 · EKS/on-prem K8s·IaC·FinOps",
+   "note": "D-7 · 3년+ · 성동 · EKS/on-prem K8s·IaC·FinOps",
    "tag": "마감"
   },
   {
    "id": "e78",
    "date": "2027-01-08",
    "title": "브레이브모바일(숨고) Security Engineer 마감",
-   "note": "D-8 23:30 · 3년+ 충족 · 강남 · MDM/UEM(Kandji·Intune)·ZeroTrust·Okta/AD — 사내 IT·엔드포인트 운영 색채 · 리멤버 362865·원티드 404964 · 12/31 published 확인",
+   "note": "D-7 23:30 · 3년+ 충족 · 강남 · MDM/UEM(Kandji·Intune)·ZeroTrust·Okta/AD — 사내 IT·엔드포인트 운영 색채 · 리멤버 362865·원티드 404964 · 01/01 published 확인",
    "tag": "마감"
   },
   {
    "id": "e56",
    "date": "2027-01-10",
    "title": "토스플레이스 Security Engineer·Researcher 마감",
-   "note": "D-10 · 5~15년 · 서초 신논현 · 보안관제/CERT 5년+ 결 · 경계",
+   "note": "D-9 · 5~15년 · 서초 신논현 · 보안관제/CERT 5년+ 결 · 경계",
    "tag": "마감"
   },
   {
    "id": "e86",
    "date": "2027-01-10",
    "title": "교원그룹 정보보안기획 마감 (재공고·NEW)",
-   "note": "D-10 23:00 · 4~12년 충족 · 종로 · ISMS/ISMS-P·법규 대응·사전 보안성 검토 · 12/31 published 확인",
+   "note": "D-9 23:00 · 4~12년 충족 · 종로 · ISMS/ISMS-P·법규 대응·사전 보안성 검토 · 01/01 published 확인",
    "tag": "마감"
   },
   {
    "id": "e93",
    "date": "2027-01-10",
    "title": "플리토 정보보안 정책 담당자·Lead 마감 (NEW)",
-   "note": "23:59 · 정책 담당자 3년+ 충족(363807 — 개인정보·ISMS-P·ISO27001·SOC2 정책) / Lead 클라우드 보안 8년+ 경계(363808) · 강남 · 12/31 published 확인",
+   "note": "23:59 · 정책 담당자 3년+ 충족(363807 — 개인정보·ISMS-P·ISO27001·SOC2 정책) / Lead 클라우드 보안 8년+ 경계(363808) · 강남 · 01/01 published 확인",
    "tag": "마감"
   },
   {
@@ -649,14 +620,14 @@
    "id": "e41",
    "date": "2027-01-11",
    "title": "피에프씨테크놀로지스 3건 마감 (연장)",
-   "note": "D-11 23:59 · DevOps 5년+·DevOps Lead 7년+·Security IR 3년+ · 연장분",
+   "note": "D-10 23:59 · DevOps 5년+·DevOps Lead 7년+·Security IR 3년+ · 연장분",
    "tag": "마감"
   },
   {
    "id": "e94",
    "date": "2027-01-12",
    "title": "맨파워써치 정보보호담당자 대리~과장급 마감 (NEW·경계)",
-   "note": "5~12년 경계 · 강남 · ISMS 인증·정보보호 관리체계·개인정보보호·사내 IT 운영 · 리멤버 363632 · 12/31 published 확인",
+   "note": "5~12년 경계 · 강남 · ISMS 인증·정보보호 관리체계·개인정보보호·사내 IT 운영 · 리멤버 363632 · 01/01 published 확인",
    "tag": "마감"
   },
   {
@@ -670,105 +641,112 @@
    "id": "e46",
    "date": "2027-01-14",
    "title": "채널톡 CISO 지원 마감",
-   "note": "23:30 · 5년+·정보보호/IT 10년 요건 경계 · 마감 12/31 → 01/14 연장 · 12/31 published 확인",
+   "note": "23:30 · 5년+·정보보호/IT 10년 요건 경계 · 마감 12/31 → 01/14 연장 · 01/01 published 확인",
    "tag": "마감"
   },
   {
    "id": "e49",
    "date": "2027-01-14",
    "title": "채널톡 보안정책 담당자 마감",
-   "note": "23:59 · 강남 · ISMS·ISO27001·SaaS 데이터 흐름 · 마감 01/12 → 01/14 연장 · 12/31 published 확인",
+   "note": "23:59 · 강남 · ISMS·ISO27001·SaaS 데이터 흐름 · 마감 01/12 → 01/14 연장 · 01/01 published 확인",
    "tag": "마감"
   },
   {
    "id": "e85",
    "date": "2027-01-14",
    "title": "채널톡 Forward Deployed Engineer 마감 (연장)",
-   "note": "23:59 · 연차 표기 없음 · 강남 · 12/04 안내분 · 마감 01/01 → 01/14 연장 · AX 과제 발굴·설계·구현·AI PoC 현장 적용 · 리멤버 359030 · 12/31 published 확인",
+   "note": "23:59 · 연차 표기 없음 · 강남 · 12/04 안내분 · 마감 01/01 → 01/14 연장 · AX 과제 발굴·설계·구현·AI PoC 현장 적용 · 리멤버 359030 · 01/01 published 확인",
    "tag": "마감"
   },
   {
    "id": "e87",
    "date": "2027-01-14",
    "title": "카카오뱅크 Red Team (모의해킹·취약점분석) 마감",
-   "note": "D-14 23:30 · 2~10년 충족 · 성남 분당 · 모의해킹·PoC 색채·JD에 AI Agentic 자율형 모의해킹 도구 · 리멤버 363134 · 참고 · 12/31 published 확인",
+   "note": "D-13 23:30 · 2~10년 충족 · 성남 분당 · 모의해킹·PoC 색채·JD에 AI Agentic 자율형 모의해킹 도구 · 리멤버 363134 · 참고 · 01/01 published 확인",
    "tag": "마감"
   },
   {
    "id": "e23",
    "date": "2027-01-15",
    "title": "채널톡 DevOps 2건 마감 (재공고)",
-   "note": "D-15 23:59 · 352558 closed → 361492 DevOps(3~10년)·361493 On-Premises(4~10년) 재공고 · 요건 충족",
+   "note": "D-14 23:59 · 352558 closed → 361492 DevOps(3~10년)·361493 On-Premises(4~10년) 재공고 · 요건 충족",
    "tag": "마감"
   },
   {
    "id": "e89",
    "date": "2027-01-18",
    "title": "씨젠 정보보호 담당자 마감 (NEW·경계)",
-   "note": "D-18 23:59 · 5~10년 경계 · 송파 · 정보시스템 취약점 진단·분석, 클라우드 이해, 보안시스템 구축·운영, 로그 분석·위협 대응 · 리멤버 363428 · 12/31 published 확인",
+   "note": "D-17 23:59 · 5~10년 경계 · 송파 · 정보시스템 취약점 진단·분석, 클라우드 이해, 보안시스템 구축·운영, 로그 분석·위협 대응 · 리멤버 363428 · 01/01 published 확인",
    "tag": "마감"
   },
   {
    "id": "e90",
    "date": "2027-01-20",
    "title": "카카오게임즈 서비스보안 담당자 마감 (NEW·경계)",
-   "note": "D-20 23:59 · 보안 취약점 점검·모의해킹 5년+ 경계 · 성남 분당 · 소스코드 취약점 진단·AI 활용 정보보안 · 리멤버 363556 · 12/31 published 확인",
+   "note": "D-19 23:59 · 보안 취약점 점검·모의해킹 5년+ 경계 · 성남 분당 · 소스코드 취약점 진단·AI 활용 정보보안 · 리멤버 363556 · 01/01 published 확인",
    "tag": "마감"
   },
   {
    "id": "e88",
    "date": "2027-01-27",
    "title": "비즈테크아이 클라우드 운영 담당자 마감 (NEW)",
-   "note": "D-27 23:59 · 2~10년(클라우드 운영 2년+) 충족 · 마포 · AWS·Azure·GCP 운영·모니터링·자동화·AI 인프라 · 리멤버 363037 · 12/31 published 확인",
+   "note": "D-26 23:59 · 2~10년(클라우드 운영 2년+) 충족 · 마포 · AWS·Azure·GCP 운영·모니터링·자동화·AI 인프라 · 리멤버 363037 · 01/01 published 확인",
    "tag": "마감"
   },
   {
    "id": "e91",
    "date": "2027-01-27",
    "title": "웅진 보안솔루션 운영·클라우드아키텍트 마감 (NEW)",
-   "note": "D-27 23:59 · 중구 · 보안솔루션 운영 3년+ 충족(405313) / 클라우드아키텍트 보안·거버넌스 5년+ 경계(405311) / 보안진단 5년+ 경계(405312) · 12/31 active 확인",
+   "note": "D-26 23:59 · 중구 · 보안솔루션 운영 3년+ 충족(405313) / 클라우드아키텍트 보안·거버넌스 5년+ 경계(405311) / 보안진단 5년+ 경계(405312) · 01/01 active 확인",
    "tag": "마감"
   },
   {
    "id": "e40",
    "date": "2027-01-28",
    "title": "SK inc.(AX) AI Security 마감",
-   "note": "D-28 · 5년+ 경계 · 분당",
+   "note": "D-27 · 5년+ 경계 · 분당",
    "tag": "마감"
   },
   {
    "id": "e60",
    "date": "2027-01-28",
    "title": "채널톡 Security Engineer 마감 (재공고·NEW)",
-   "note": "23:59 · 3~8년 충족 · 12/30 349137 closed(13:40) → 12/30 새 ID 363658 재공고 · AWS 보안(IAM·VPC)·GuardDuty·Security Hub·Terraform IaC·CI/CD SAST/DAST/SCA·사고 대응·ISMS-P · 12/31 published 확인",
+   "note": "23:59 · 3~8년 충족 · 12/30 349137 closed(13:40) → 12/30 새 ID 363658 재공고 · AWS 보안(IAM·VPC)·GuardDuty·Security Hub·Terraform IaC·CI/CD SAST/DAST/SCA·사고 대응·ISMS-P · 01/01 published 확인",
    "tag": "마감"
   },
   {
    "id": "e63",
    "date": "2027-01-31",
    "title": "테이텀 FDE (AI Solution Architect) 마감",
-   "note": "D-31 23:59 · 강남 · 연차 숫자 요건 없음 · IT 인프라·SW 개발 실무, 고객 기술 문제 구조화·제안",
+   "note": "D-30 23:59 · 강남 · 연차 숫자 요건 없음 · IT 인프라·SW 개발 실무, 고객 기술 문제 구조화·제안",
+   "tag": "마감"
+  },
+  {
+   "id": "e98",
+   "date": "2027-01-31",
+   "title": "원익H&X 정보보안 담당자 마감 (연장)",
+   "note": "D-30 23:59 · 3~7년 충족 · 강남 · 마감 12/31 → 01/31 연장 · DLP·NAC·SIEM·ISMS-P · 리멤버 358106 · 01/01 published 확인",
    "tag": "마감"
   },
   {
    "id": "e42",
    "date": "2027-02-01",
    "title": "플라잎 DevOps Engineer 마감",
-   "note": "D-32 · 2~7년 · 분당 정자 · Linux 배포·CI/CD·Bash/Python · 요건 여유",
+   "note": "D-31 · 2~7년 · 분당 정자 · Linux 배포·CI/CD·Bash/Python · 요건 여유",
    "tag": "마감"
   },
   {
    "id": "e51",
    "date": "2027-02-28",
    "title": "토스 InfoSec(Global)·Security Audit 마감",
-   "note": "D-59 · 1~15년 · 3~15년 · 강남 · 정책 트랙 / 감사 트랙",
+   "note": "D-58 · 1~15년 · 3~15년 · 강남 · 정책 트랙 / 감사 트랙",
    "tag": "마감"
   },
   {
    "id": "e92",
    "date": "2027-02-28",
    "title": "인포유앤컴퍼니 AI FDE (Full-stack) 마감 (NEW·경계)",
-   "note": "D-59 23:30 · 3~10년 충족이나 LLM/RAG·Python 백엔드·React/TS 개발·고객사 상주 → 개발 색채 경계 · 성동 · 리멤버 363459 · 12/31 published 확인",
+   "note": "D-58 23:30 · 3~10년 충족이나 LLM/RAG·Python 백엔드·React/TS 개발·고객사 상주 → 개발 색채 경계 · 성동 · 리멤버 363459 · 01/01 published 확인",
    "tag": "마감"
   },
   {
@@ -782,31 +760,31 @@
  "news": [
   {
    "tag": "날씨",
-   "icon": "🌨️",
-   "title": "잠실 흐림 0°(체감 1°) — 오후 2~4시 눈(최대 51%) · 밤 -8° 강풍 · 1/1 -13~-6° 한파 · 송파 PM10 35·PM2.5 27 보통",
-   "body": "오늘(12/31 목) 잠실은 **흐림**, 09:59 현재 **0°(체감 1°)**에요. 낮 최고 3°, **오후 2~4시 눈 예보(최대 51%)**가 있고요. 밤부터 급격히 추워져 **22시 -6° → 23시 -7° → 자정 -8°**, 북서풍도 강해집니다. **내일 1/1(금)은 -13~-6° 한파**에 맑음. 1/2 -10~-3°, 1/3 -12~-2°, 1/4 눈 가능성. 미세먼지는 **송파구 PM10 35㎍/㎥ 보통 · PM2.5 27㎍/㎥ 보통**(09:00)이에요. 오후 눈이 그친 뒤 밤 추위에 대비해 따뜻하게 입으세요.",
-   "foot": "Apple Weather · AirKorea(송파구) · 잠실 12/31 09:59"
+   "icon": "🥶",
+   "title": "잠실 맑음 한파 -13°/-6° — 현재 -11°(체감 -15°) · 해돋이 07:46 · 송파 PM10 26·PM2.5 9 좋음",
+   "body": "오늘(1/1 금·신정) 잠실은 **맑음**, 10:01 현재 **-11°(체감 -15°)**에요. 아침 최저 **-13°**, 낮 최고 **-6°**, 북서풍 17km/h로 체감이 더 낮습니다. **해돋이 07:46 · 일몰 17:23**. 내일 1/2(토) -10~-4° 맑음, 1/3(일) -11~-1° 눈발 34%, 1/4(월) -6~0° 눈발 43% 전망. 미세먼지는 **송파구 PM10 26㎍/㎥ 좋음 · PM2.5 9㎍/㎥ 좋음**(01/01 00:00, AirKorea). 한파니 외출 시 목도리·장갑 꼭 챙기세요.",
+   "foot": "Apple Weather · AirKorea(송파구) · 잠실 01/01 10:01"
   },
   {
    "tag": "이직",
    "icon": "🟢",
-   "title": "목요일 신규 요건 충족 6건 — 채널톡 보안 재공고·노타 Security Engineer·피아스페이스·42dot GPU 인프라·플리토 보안정책·신성통상 개인정보",
-   "body": "**채널톡 Security Engineer 재공고**(리멤버 363658 · 3~8년 · ~2027-01-28) ★★ — 12/30 349137 closed 후 새 ID, AWS 보안(IAM·VPC)·GuardDuty·Security Hub·Terraform IaC·CI/CD SAST/DAST/SCA·사고 대응·ISMS-P. **노타 Security Engineer**(363667·원티드 405582 · 4년+ · 상시 · 강남 파르나스타워) ★★ — Secure SDLC, Access Control·Hardening, Zero Trust(MDM·SASE)·DLP, AI 제품(Agent)·LLM Threat Modeling·Prompt Injection 차단, AI 활용 Security Automation. **피아스페이스 기술 보안 엔지니어**(원티드 405533 · 3~7년 · 상시 · 서초 서울AI허브) ★★ — AI 인프라 접근통제·네트워크 분리·IAM/VPN/Firewall/Endpoint 운영·자동화, 로그 모니터링, 고객사 감사 대응. **42dot AI Infrastructure Engineer**(링크드인 4507527685 · 연차 미명시 · 성남 · 12/30) ★★ — Kubernetes+Slurm 수천 GPU 클러스터 운영, Python/Shell 자동화. **플리토 정보보안 정책 담당자**(363807 · 3년+ · ~01-10 · 강남) ★, **신성통상 굿웨어몰 정보보안팀 개인정보 담당자**(363783 · 2년+ · 상시 · 강동) ★. 경계: 라포랩스 DevOps(363782/405669 · 6년+), SK일렉링크 Information Security(363682 · 5년+), 티맵모빌리티 Automotive Cybersecurity(405542), 컬리 개인정보보호(329540 · 6년+), S&I 정보보안(405524 · 5년+), 맨파워써치 정보보호담당자(363632 · 5년+).",
-   "foot": "12/31 10:00 스캔 · 리멤버 18 / 원티드 179 / 링크드인 22(카드 40 · Forward Deployed·Cloud Engineer 429)"
+   "title": "신정 신규 요건 충족 1건 — 아정네트웍스 보안시스템 운영 · D-3 안에 새로 포착된 지신 MLOps(D-3)·에너자이 GPU 인프라(D-2)",
+   "body": "**아정네트웍스(아정당) 보안시스템 운영 담당자**(원티드 405758 · 3~7년 · 상시 · 강남) ★ — EDR·DLP·NAC 중 하나 이상 구축·운영, Windows·macOS 단말 트러블슈팅. **지신 [ML Application] MLOps Engineer**(리멤버 359913 · 3~10년 · ~01/04 D-3 · 강남) ★ — Docker·K8s·Python·CI/CD, 온프렘·에어갭 제조 현장. **에너자이 ML Platform(Infra) Engineer**(리멤버 359869 · 3~10년 · ~01/03 D-2 · 강남) ★ 경계 — GPU 서버(NVIDIA·CUDA) 필수. 경계: 아정네트웍스 클라우드 보안 405764·네트워크 보안 405762(본문 5년+), 아로아랩스 FDE 405725(웹 개발 필수), 토스증권 Network Security Engineer 4429347080(12/31 429 이월분 상세 확보 — Fortinet 방화벽·VPN·DDoS 운영).",
+   "foot": "01/01 10:00 스캔 · 리멤버 신규 타깃 1 / 원티드 신규 140 · 타깃 10 / 링크드인 카드 30 · 신규 13(DevOps·Cloud Security·Solutions Architect·Forward Deployed 429)"
   },
   {
    "tag": "마감",
    "icon": "⏰",
-   "title": "오늘(12/31 D-0) 요건 충족 10건 마감 · 채널톡 349137은 재공고 전환 · 채널톡 FDE·CISO·보안정책 01/14 연장 · 노타 인프라 4년+로 상향",
-   "body": "**오늘(12/31 D-0) 마감 요건 충족 10건**: 비즈테크아이 앱 아키텍트(3~5년)·서버 인프라 TA/SM(3~13년), 리더스시스템즈 NVIDIA Omniverse 인프라(3년+), 원익H&X 정보보안(3~7년), 부드러운돌멩이 전자금융 정보보안(3~10년), 롯데이노베이트 취약점진단·관제CERT·SOC 인프라 3건, 가비아 클라우드·SOC 2건 — 전부 published/active 확인. **조건 변경**: 채널톡 Security Engineer 349137이 12/30 13:40 **closed** → 새 ID 363658(~01/28) 재공고 / 채널톡 FDE 359030(01/01→**01/14**), CISO 335934(12/31→**01/14**), 보안정책 360961(01/12→**01/14**) 연장 / 노타 Infrastructure Platform Engineer 363505·405465 요건 **2년+→4년+** 상향(여전히 충족) / 이솔 358887·한국온체인 309031·349630 closed. **01/01·01/02는 비어 있고, D-3 01/03**은 오케이포스 361467(3~8년 충족)·수퍼게이트 404730(3년+ 충족)·인포그랩 359565(계약직)·크몽 362078(5~8년 경계)·카카오뱅크 Boost 3건. **429 미확인**: HYBE Security Engineer(클라우드 보안) 4506518081, AIA생명 AI & Cloud Security Specialist 4506504194, 토스증권 Network Security Engineer(5년 미만) 4429347080.",
-   "foot": "12/31 09:50~10:00 원문 확인 · 리멤버·원티드"
+   "title": "12/31 D-0 9건 종료 · 원익H&X 01/31 연장 · 크몽 closed · 오늘·내일 비어 있음 → 01/03(D-2) 6건 · 01/04(D-3) 3건",
+   "body": "**12/31(D-0) 요건 충족 10건 중 9건 종료** — 비즈테크아이 2건, 리더스시스템즈, 부드러운돌멩이, 롯데이노베이트 3건, 가비아 2건 모두 `closed`. **원익H&X 정보보안 358106은 12/31 → 01/31 23:59 연장**, **크몽 362078은 조기 `closed`**. 오늘(01/01 D-0)·내일(01/02 D-1)은 타깃 없음. **01/03(D-2)**: 오케이포스 361467(3~8년)·수퍼게이트 404730(3년+)·지신 MLOps 359913·에너자이 359869(경계)·인포그랩 359565(계약직)·삼양데이타 358439(계약직). **01/04(D-3)**: 롯데이노베이트 바이오로직스IS 362283·362281, LG유플러스 침해사고 311172(5년+ 경계), D&O 362425, 서브원 359093. 429 미확인 이월: HYBE 4506518081, AIA생명 4506504194·4506501167.",
+   "foot": "01/01 09:50~10:05 원문 확인 · 리멤버·원티드·링크드인"
   },
   {
    "tag": "일정",
-   "icon": "🎁",
-   "title": "오늘 마감 — 고향사랑기부 2차 10만 원(D-0) · 연말정산 증빙 D-0",
-   "body": "**고향사랑기부 2차 10만 원이 오늘(12/31) 마감**이에요. 세액공제 44,000원 + 답례품 3만 원 + 네이버페이 2만 원이면 실부담 6,000원. 올해 세액공제 받으려면 오늘 안에 넣어야 하고, **연말정산 증빙(기부·카드·의료비)**도 오늘까지 모아두면 좋아요. 오후 2~4시 눈 예보(최대 51%)에 밤 -8°, 내일 -13° 한파니 외출과 귀가 시간을 넉넉히 잡으세요.",
-   "foot": "2026-12-31 기준 · 비서실 일정"
+   "icon": "📮",
+   "title": "위기브 1:1 문의(담양 네이버페이 2만P) — 01/04(월) 오전 답변 확인·재조회 예정 · 고향사랑기부 2차 마감(12/31) 경과",
+   "body": "**위기브 1:1 문의**(담양군 네이버페이 20,000P 미수신, 12/31 17:35 접수 · `답변대기`)는 신정·주말이 지나 **01/04(월) 오전**에 답변이 달렸는지 확인할 차례예요. 고객센터 1660-2888도 01/04 10:00 이후 통화 가능. **고향사랑기부 2차**(10만 원)는 12/31 마감으로 지났고, 연말정산 증빙도 마감됐어요. 오늘은 한파(-13°/-6°)니 약속 없으면 집에서 따뜻하게 쉬세요.",
+   "foot": "2027-01-01 기준 · 비서실 일정"
   }
  ],
  "benefits": [
@@ -821,7 +799,7 @@
    "icon": "🏛️",
    "title": "고향사랑기부 2차",
    "value": "6,000원",
-   "state": "오늘 마감(12/31)",
+   "state": "마감(12/31)",
    "detail": "10만 원 기부 → 세액공제 44,000원 + 답례품 3만 원 + 네이버페이 2만 원 = 실부담 6,000원. 답례품은 전남광주 남구 오브제 vs 청양 아로마케어"
   },
   {
